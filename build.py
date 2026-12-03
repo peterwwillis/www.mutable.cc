@@ -58,7 +58,7 @@ PROJECT_SECTIONS = [
     ("programming", "Programming"),
     ("hobbies", "Hobbies"),
 ]
-PROJECT_GROUP_ORDER = ["Shell", "Python", "Perl", "C", "Helm", "Other"]
+PROJECT_GROUP_ORDER = ["Shell", "Python", "Go", "Perl", "C", "Helm", "Other"]
 
 CV_URL = (
     "https://raw.githubusercontent.com/peterwwillis/peterwwillis.github.io"
