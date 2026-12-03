@@ -30,7 +30,7 @@ check: deps
 
 serve: build
 	@echo "Serving on http://127.0.0.1:8000  (Ctrl+C to stop)"
-	cd $(OUTPUT) && $(PYTHON) -m http.server 8000 --bind 127.0.0.1
+	$(PYTHON) -m http.server 8000 --bind 127.0.0.1 --directory $(OUTPUT)
 
 cv-pull: deps
 	$(PYTHON) build.py --pull-cv
