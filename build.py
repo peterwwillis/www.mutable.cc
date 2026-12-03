@@ -25,8 +25,8 @@ from html import escape, unescape
 from html.parser import HTMLParser
 from pathlib import Path
 
-import markdown
 from jinja2 import Environment, FileSystemLoader, StrictUndefined, select_autoescape
+from markdown_it import MarkdownIt
 from markupsafe import Markup
 
 ROOT = Path(__file__).resolve().parent
@@ -162,12 +162,36 @@ def read_document(path: Path, allowed: set[str]) -> tuple[dict, str]:
 # --------------------------------------------------------------------------
 
 
+# CommonMark, the same rules the browser editor (Vditor/Lute) uses. That way
+# nested lists and loose items look the same while editing and after a build.
+MARKDOWN = (
+    MarkdownIt("commonmark", {"html": True}).enable("table").enable("strikethrough")
+)
+
+HEADING = re.compile(r"<h([2-4])>(.*?)</h\1>", re.S)
+
+
+def add_heading_ids(fragment: str) -> str:
+    """Give markdown headings an id so they can be linked to."""
+    seen: dict[str, int] = {}
+
+    def replace(match: re.Match) -> str:
+        level, inner = match.group(1), match.group(2)
+        slug = anchor(plain_text(inner))
+        if not slug:
+            return match.group(0)
+        if slug in seen:
+            seen[slug] += 1
+            slug = f"{slug}-{seen[slug]}"
+        else:
+            seen[slug] = 0
+        return f'<h{level} id="{slug}">{inner}</h{level}>'
+
+    return HEADING.sub(replace, fragment)
+
+
 def markdown_to_html(text: str) -> str:
-    converter = markdown.Markdown(
-        extensions=["extra", "sane_lists", "toc"],
-        extension_configs={"toc": {"permalink": False}},
-    )
-    return converter.convert(text)
+    return add_heading_ids(MARKDOWN.render(text))
 
 
 def plain_text(fragment: str) -> str:
