@@ -192,33 +192,33 @@ First let's look at some Configuration Management examples.
 
 ### VM configuration management
 
-  - **Deploying WordPress on a Linux VM with [Puppet](https://www.puppet.com/)**
-    1. Deploy a Puppet server and set it up to serve files.
-    2. Make some Puppet configs that will install Linux packages, configure the OS, set up a start-up script for your app, run your app, and restart it when it stops.
-    3. Make some Puppet configs that will install a specific version of your app and create its config files, and edit the aforementioned startup script to override memory settings.
-    4. Also add Puppet configs to configure logrotate so your app doesn't fill up the disk.
-    5. Create an autoscaling group to deploy an instance for your app. Configure it to pass the configuration needed to pull the right Puppet configs, including any keys or other auto info needed for the Puppet server.
-    6. Deploy instance and wait for Puppet to download & install packages, configure the OS, configure the app, and start the app.
-    7. Three months later: fix the logrotate Puppet configs once your disks fill up and stop the app from working (or restarting)
-    8. Three months later: fix the app-start Puppet configs to detect a corrupted RPM database once Puppet fails to reload your app's configs because the Puppet agent is hung because it can't refresh packages because the RPM database index got corrupted.
+- **Deploying WordPress on a Linux VM with [Puppet](https://www.puppet.com/)**
 
-  - **To rollback:**
-    1. Update the Puppet configs to pin a new version of the app
-    2. Issue a command over SSH to reload puppet on the instances (or wait 15 minutes and hope it happens automatically)
-    3. Puppet agent on the host pulls the new version of your app and configuration
-    4. Login to the host when the app doesn't start and find out that the new version of your app depends on new OS packages.
-    5. Edit Puppet configs to install newer dependencies with the newer version of the app.
-    6. Issue command to reload puppet on the instances.
-    7. Wait for the box to finish installing new packages, pull new version of your app, and run it.
+  1. Deploy a Puppet server and set it up to serve files.
+  2. Make some Puppet configs that will install Linux packages, configure the OS, set up a start-up script for your app, run your app, and restart it when it stops.
+  3. Make some Puppet configs that will install a specific version of your app and create its config files, and edit the aforementioned startup script to override memory settings.
+  4. Also add Puppet configs to configure logrotate so your app doesn't fill up the disk.
+  5. Create an autoscaling group to deploy an instance for your app. Configure it to pass the configuration needed to pull the right Puppet configs, including any keys or other auto info needed for the Puppet server.
+  6. Deploy instance and wait for Puppet to download & install packages, configure the OS, configure the app, and start the app.
+  7. Three months later: fix the logrotate Puppet configs once your disks fill up and stop the app from working (or restarting)
+  8. Three months later: fix the app-start Puppet configs to detect a corrupted RPM database once Puppet fails to reload your app's configs because the Puppet agent is hung because it can't refresh packages because the RPM database index got corrupted.
+- **To rollback:**
 
+  1. Update the Puppet configs to pin a new version of the app
+  2. Issue a command over SSH to reload puppet on the instances (or wait 15 minutes and hope it happens automatically)
+  3. Puppet agent on the host pulls the new version of your app and configuration
+  4. Login to the host when the app doesn't start and find out that the new version of your app depends on new OS packages.
+  5. Edit Puppet configs to install newer dependencies with the newer version of the app.
+  6. Issue command to reload puppet on the instances.
+  7. Wait for the box to finish installing new packages, pull new version of your app, and run it.
 
 ### Container configuration management
 
-  - **Deploying your app as a container with Puppet**
-    1. Do everything above that you did for the VM, but add the Docker OS package.
-    2. When the VM runs out of disk space from Docker's cache filling it up, login to the host and manually clear the cache.
-    3. Edit the Puppet configs to add a cron job to periodically clear out the Docker cache.
-    4. Run Puppet agent update on the host to apply the cron job changes.
+- **Deploying your app as a container with Puppet**
+  1. Do everything above that you did for the VM, but add the Docker OS package.
+  2. When the VM runs out of disk space from Docker's cache filling it up, login to the host and manually clear the cache.
+  3. Edit the Puppet configs to add a cron job to periodically clear out the Docker cache.
+  4. Run Puppet agent update on the host to apply the cron job changes.
 
 <hr />
 
@@ -226,36 +226,36 @@ That was a bit complicated. How about with Immutable Infrastructure?
 
 ### VM immutable infrastructure
 
-  -  **A Linux VM has WordPress running. Your site currently works.**
-    1. Create an autoscaling group.
-    2. Snapshot the VM using [Packer](https://www.packer.io/).
-    3. Update the autoscaling group to use the AMI of the snapshot you just made.
-    4. Refresh the instances on the autoscaling group.
+- **A Linux VM has WordPress running. Your site currently works.**
 
-  - **If the server has a problem:** refresh the autoscaling instances. You'll have a brand new instance that works the same as the first one.
+  1. Create an autoscaling group.
+  2. Snapshot the VM using [Packer](https://www.packer.io/).
+  3. Update the autoscaling group to use the AMI of the snapshot you just made.
+  4. Refresh the instances on the autoscaling group.
 
-  - **Rollback is the same as deployment:**
-    1. Update the autoscaling group with the AMI of the previous snapshot.
-    2. Refresh the instances on the autoscaling group.
+- **If the server has a problem:** refresh the autoscaling instances. You'll have a brand new instance that works the same as the first one.
+- **Rollback is the same as deployment:**
+
+  1. Update the autoscaling group with the AMI of the previous snapshot.
+  2. Refresh the instances on the autoscaling group.
 
 ### Container immutable infrastructure
 
-  - **Deploying your app as a container.**
-    1. Create a load balancer.
-    2. Create a Docker container containing your application code and a web server.
-    3. Test your code in this container.
-    4. Deploy this container to a container orchestrator, like Kubernetes, Nomad, or AWS ECS.
-    5. Point the load balancer at the deployed container.
-    6. If the app ever fails or has an issue, just start a new container, pass the traffic to the new container, and kill the old container.
+- **Deploying your app as a container.**
 
-  - **Rollback is the same as deployment:**
-    1. Deploy a new container using the last tagged container image
-    2. Point the load balancer at the new container
-    3. Kill the old container
+  1. Create a load balancer.
+  2. Create a Docker container containing your application code and a web server.
+  3. Test your code in this container.
+  4. Deploy this container to a container orchestrator, like Kubernetes, Nomad, or AWS ECS.
+  5. Point the load balancer at the deployed container.
+  6. If the app ever fails or has an issue, just start a new container, pass the traffic to the new container, and kill the old container.
+- **Rollback is the same as deployment:**
 
+  1. Deploy a new container using the last tagged container image
+  2. Point the load balancer at the new container
+  3. Kill the old container
 
 <hr />
-
 
 ## The Results
 
