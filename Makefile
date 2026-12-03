@@ -1,15 +1,17 @@
 OUTPUT ?= _site
+EDIT_PORT ?= 8001
 VENV ?= .venv
 PYTHON ?= $(VENV)/bin/python
 PIP ?= $(VENV)/bin/pip
 
-.PHONY: help deps build check serve cv-pull clean
+.PHONY: help deps build check serve edit cv-pull clean
 
 help:
 	@echo "Targets:"
 	@echo "  build     Build the site into $(OUTPUT)"
 	@echo "  check     Build, then check tag balance and local links"
 	@echo "  serve     Build, then serve the site on http://127.0.0.1:8000"
+	@echo "  edit      Local browser editor for blog posts on http://127.0.0.1:$(EDIT_PORT)"
 	@echo "  cv-pull   Refresh content/cv/cv.html from the CV repository"
 	@echo "  deps      Create $(VENV) and install Python dependencies"
 	@echo "  clean     Remove $(OUTPUT) and $(VENV)"
@@ -31,6 +33,9 @@ check: deps
 serve: build
 	@echo "Serving on http://127.0.0.1:8000  (Ctrl+C to stop)"
 	$(PYTHON) -m http.server 8000 --bind 127.0.0.1 --directory $(OUTPUT)
+
+edit: deps
+	$(PYTHON) editor.py --port $(EDIT_PORT)
 
 cv-pull: deps
 	$(PYTHON) build.py --pull-cv

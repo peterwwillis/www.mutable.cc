@@ -22,6 +22,23 @@ make clean          # removes _site/ and .venv/
 
 Rebuild and reload the browser to see changes.
 
+## Editing in the browser
+
+```sh
+make edit          # http://127.0.0.1:8001/editor/
+```
+
+Pick a post on the left, edit it in the middle, and the right pane shows the
+real built page. Save (or `Ctrl+S`) writes `content/blog/<slug>.md` and rebuilds
+`_site`. "New" creates a draft with today's date.
+
+- Three modes: **Instant** (Typora-like), **WYSIWYG**, and **Markdown**.
+- The server listens on loopback only. No accounts, no network.
+- If the port is taken: `make edit EDIT_PORT=8002`.
+- The editor is [Vditor](https://github.com/Vanessa219/vditor) (MIT), vendored
+  under `editor/vendor/` so it works offline. It is not part of the published
+  site.
+
 ## Adding a blog post
 
 Create one markdown file in `content/blog/`. The file name becomes the URL:
@@ -116,6 +133,7 @@ content/          markdown you write
   cv/             pulled CV content
 templates/        Jinja2 templates
 static/           style.css and theme.js
+editor/           local browser editor (editor.py + vendored Vditor)
 _site/            build output (not committed)
 ```
 

@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Blog editor &mdash; mutable.cc</title>
+  <link rel="stylesheet" href="/static/style.css">
+  <link rel="stylesheet" href="/editor/vendor/vditor/dist/index.css">
+  <link rel="stylesheet" href="/editor/app.css">
+  <script src="/static/theme.js"></script>
+  <script src="/editor/vendor/vditor/dist/index.min.js"></script>
+  <script src="/editor/app.js" defer></script>
+</head>
+<body class="editor">
+  <header class="bar">
+    <strong class="title">Blog editor</strong>
+    <span id="status" class="status" role="status"></span>
+    <span class="spacer"></span>
+    <button type="button" data-theme-set="light">Light</button>
+    <button type="button" data-theme-set="dark">Dark</button>
+  </header>
+
+  <div class="editor-grid">
+    <aside class="posts">
+      <div class="new">
+        <input id="new-title" type="text" placeholder="New post title" aria-label="New post title">
+        <button id="new-button" type="button">New</button>
+      </div>
+      <ul id="post-list"></ul>
+    </aside>
+
+    <section class="main">
+      <form class="meta" id="meta" onsubmit="return false;">
+        <label class="wide">Title <input id="f-title" type="text" required></label>
+        <label>Date <input id="f-date" type="date" required></label>
+        <label class="wide">Summary <input id="f-summary" type="text"></label>
+        <details class="wide">
+          <summary>More fields</summary>
+          <div class="more">
+            <label>Music <input id="f-music" type="text"></label>
+            <label>YouTube ID <input id="f-youtube-id" type="text"></label>
+            <label>YouTube title <input id="f-youtube-title" type="text"></label>
+            <label class="check"><input id="f-draft" type="checkbox"> Draft (kept out of the site)</label>
+          </div>
+        </details>
+        <div class="actions wide">
+          <button id="save" type="button" class="primary">Save</button>
+          <span class="hint">Ctrl+S saves</span>
+          <span class="slug">URL <code id="slug">&mdash;</code></span>
+          <span class="modes" role="group" aria-label="Editing mode">
+            <button type="button" data-mode="ir">Instant</button>
+            <button type="button" data-mode="wysiwyg">WYSIWYG</button>
+            <button type="button" data-mode="sv">Markdown</button>
+          </span>
+        </div>
+      </form>
+
+      <div id="vditor" class="vditor-host"></div>
+    </section>
+
+    <section class="preview">
+      <div class="preview-head">
+        <span>Preview</span>
+        <button id="reload-preview" type="button">Reload</button>
+      </div>
+      <iframe id="preview" title="Built page preview"></iframe>
+    </section>
+  </div>
+</body>
+</html>

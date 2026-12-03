@@ -115,33 +115,34 @@ def _value(raw: str):
     return _unquote(raw)
 
 
-def read_document(path: Path, allowed: set[str]) -> tuple[dict, str]:
-    """Split a markdown file into (front matter, body)."""
-    text = path.read_text(encoding="utf-8")
+def parse_document(
+    text: str, where: Path | str, allowed: set[str]
+) -> tuple[dict, str]:
+    """Split markdown text into (front matter, body)."""
     lines = text.splitlines()
     if not lines or lines[0].strip() != "---":
-        fail(path, "missing front matter: the first line must be '---'")
+        fail(where, "missing front matter: the first line must be '---'")
     end = None
     for index, line in enumerate(lines[1:], start=1):
         if line.strip() == "---":
             end = index
             break
     if end is None:
-        fail(path, "front matter is not closed: add a second '---' line")
+        fail(where, "front matter is not closed: add a second '---' line")
 
     meta: dict = {}
     for offset, line in enumerate(lines[1:end], start=2):
         if not line.strip() or line.lstrip().startswith("#"):
             continue
         if line[:1].isspace():
-            fail(path, f"line {offset}: indented values are not supported")
+            fail(where, f"line {offset}: indented values are not supported")
         if ":" not in line:
-            fail(path, f"line {offset}: expected 'key: value', got {line!r}")
+            fail(where, f"line {offset}: expected 'key: value', got {line!r}")
         key, raw = line.split(":", 1)
         key = key.strip()
         if key not in allowed:
             fail(
-                path,
+                where,
                 f"line {offset}: unknown key '{key}'. Allowed: "
                 + ", ".join(sorted(allowed)),
             )
@@ -149,6 +150,10 @@ def read_document(path: Path, allowed: set[str]) -> tuple[dict, str]:
 
     body = "\n".join(lines[end + 1:]).strip()
     return meta, body + "\n" if body else ""
+
+
+def read_document(path: Path, allowed: set[str]) -> tuple[dict, str]:
+    return parse_document(path.read_text(encoding="utf-8"), path, allowed)
 
 
 # --------------------------------------------------------------------------
@@ -256,11 +261,13 @@ def allowed_keys(kind: str) -> set[str]:
 def load_markdown_dir(directory: Path) -> list[Path]:
     """List the markdown files in one content directory, and nothing else."""
     for child in sorted(directory.iterdir()):
+        if child.name.startswith("."):
+            continue  # editor swap files, .DS_Store, and the like
         if child.is_dir():
             fail(child, f"no subdirectories here; put .md files in {directory.name}/")
         if child.suffix != ".md":
             fail(child, "only .md files belong in content/")
-    return sorted(directory.glob("*.md"))
+    return [path for path in sorted(directory.glob("*.md")) if not path.name.startswith(".")]
 
 
 def blank_page(url: str, title: str) -> dict:
@@ -339,6 +346,8 @@ def load_site() -> tuple[list[dict], list[dict], list[dict]]:
             projects.append(project)
 
     for child in sorted(CONTENT.iterdir()):
+        if child.name.startswith("."):
+            continue
         if child.is_file() and child.suffix != ".md":
             fail(child, "unexpected file in content/ (only .md files belong here)")
         if child.is_dir() and child.name not in known_dirs:
