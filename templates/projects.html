@@ -4,6 +4,7 @@
 <h1>{{ heading }}</h1>
 {{ body }}
 
+<div class="project-sections">
 {% for section in project_sections %}
 <h2>{{ section.title }}</h2>
 {% for group in section.groups %}
@@ -19,4 +20,5 @@
 </ul>
 {% endfor %}
 {% endfor %}
+</div>
 {% endblock %}

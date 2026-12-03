@@ -15,6 +15,7 @@
   --border: rgba(88, 110, 117, 0.3);
   --rule: rgba(88, 110, 117, 0.18);
   --code-bg: rgba(88, 110, 117, 0.1);
+  --link-strong: #0f6e86;
   --sidebar-width: 210px;
   --measure: 760px;
 }
@@ -30,6 +31,7 @@ html[data-theme="dark"] {
   --border: rgba(147, 161, 161, 0.35);
   --rule: rgba(147, 161, 161, 0.22);
   --code-bg: rgba(147, 161, 161, 0.14);
+  --link-strong: #6cb0f5;
 }
 
 * {
@@ -344,15 +346,47 @@ tbody tr:last-child td {
 
 /* ---- projects ---------------------------------------------------------- */
 
+/* The /projects/ list steps inwards: section, then group, then projects. */
+
+.project-sections {
+  margin-top: 1.5rem;
+}
+
+.project-sections h2 {
+  margin: 2.2rem 0 0.4rem;
+  padding-bottom: 0.35rem;
+  border-bottom: 2px solid var(--rule);
+  color: var(--accent);
+  font-size: 1rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.project-sections h3 {
+  margin: 1.4rem 0 0.35rem 1.1rem;
+  color: var(--heading);
+  font-family: "Inconsolata", ui-monospace, monospace;
+  font-size: 0.9rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.project-sections h3::before {
+  content: "\25B8\00a0";
+  color: var(--accent);
+}
+
 .project-list {
-  margin: 0;
+  margin: 0 0 0 2.2rem;
   padding: 0;
   list-style: none;
 }
 
 .project-list li {
+  position: relative;
   margin: 0;
-  padding: 0.5rem 0;
+  padding: 0.4rem 0 0.4rem 1.05rem;
   border-bottom: 1px solid var(--rule);
 }
 
@@ -360,21 +394,31 @@ tbody tr:last-child td {
   border-bottom: 0;
 }
 
+.project-list li::before {
+  content: "\2022";
+  position: absolute;
+  left: 0.15rem;
+  top: 0.4rem;
+  color: var(--accent);
+}
+
 .project-title {
-  color: var(--heading);
-  font-family: "Roboto", system-ui, sans-serif;
+  color: var(--link-strong);
+  font-family: "Inconsolata", ui-monospace, monospace;
+  font-size: 0.98rem;
   font-weight: 700;
-  text-decoration: none;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 2px;
 }
 
 .project-title:hover {
   color: var(--link-hover);
-  text-decoration: underline;
 }
 
 .project-status {
   margin-left: 0.5rem;
-  font-size: 0.75rem;
+  font-size: 0.72rem;
   letter-spacing: 0.06em;
   text-transform: uppercase;
   opacity: 0.7;
