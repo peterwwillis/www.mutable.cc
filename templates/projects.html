@@ -11,11 +11,13 @@
     {% for section in project_sections %}
     <li>
       <a href="#{{ section.anchor }}">{{ section.title }}</a>
+      {% if section.show_groups %}
       <ul>
         {% for group in section.groups %}
         <li><a href="#{{ group.anchor }}">{{ group.name }}</a></li>
         {% endfor %}
       </ul>
+      {% endif %}
     </li>
     {% endfor %}
   </ul>
@@ -23,20 +25,24 @@
 {% endif %}
 
 <div class="project-sections">
-{% for section in project_sections %}
-<h2 id="{{ section.anchor }}">{{ section.title }}</h2>
-{% for group in section.groups %}
-<h3 id="{{ group.anchor }}">{{ group.name }}</h3>
-<ul class="project-list">
-  {% for project in group.projects %}
-  <li>
-    <a class="project-title" href="{{ project.url }}">{{ project.title }}</a>
-    {% if project.status %}<span class="project-status">{{ project.status }}</span>{% endif %}
-    {% if project.summary %}<p class="project-summary">{{ project.summary }}</p>{% endif %}
-  </li>
+  {% for section in project_sections %}
+  <section class="project-section{% if not section.show_groups %} project-section--flat{% endif %}">
+    <h2 id="{{ section.anchor }}">{{ section.title }}</h2>
+    {% for group in section.groups %}
+    {% if section.show_groups %}
+    <h3 id="{{ group.anchor }}">{{ group.name }}</h3>
+    {% endif %}
+    <ul class="project-list">
+      {% for project in group.projects %}
+      <li>
+        <a class="project-title" href="{{ project.url }}">{{ project.title }}</a>
+        {% if project.status %}<span class="project-status">{{ project.status }}</span>{% endif %}
+        {% if project.summary %}<p class="project-summary">{{ project.summary }}</p>{% endif %}
+      </li>
+      {% endfor %}
+    </ul>
+    {% endfor %}
+  </section>
   {% endfor %}
-</ul>
-{% endfor %}
-{% endfor %}
 </div>
 {% endblock %}

@@ -437,6 +437,11 @@ tbody tr:last-child td {
   list-style: none;
 }
 
+/* A section without group headings lists its projects one step in, not two. */
+.project-section--flat .project-list {
+  margin-left: 1.1rem;
+}
+
 .project-list li {
   position: relative;
   margin: 0;

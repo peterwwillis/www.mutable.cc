@@ -55,9 +55,10 @@ NAV = [
 
 # Projects are grouped by section, then by this order of groups.
 PROJECT_SECTIONS = [
-    ("programming", "Programming"),
-    ("hobbies", "Hobbies"),
+    {"key": "programming", "title": "Programming", "show_groups": True},
+    {"key": "hobbies", "title": "Hobbies / DIY", "show_groups": False},
 ]
+SECTION_KEYS = [section["key"] for section in PROJECT_SECTIONS]
 PROJECT_GROUP_ORDER = ["Shell", "Python", "Go", "Perl", "C", "Helm", "Other"]
 
 CV_URL = (
@@ -335,14 +336,14 @@ def load_site() -> tuple[list[dict], list[dict], list[dict]]:
             if path.name == "index.md":
                 continue
             project = make_page(path, f"/projects/{path.stem}/", "project")
-            if project["section"] not in [key for key, _ in PROJECT_SECTIONS]:
+            if project["section"] not in SECTION_KEYS:
                 fail(
                     path,
                     "missing or unknown 'section'. Allowed: "
-                    + ", ".join(key for key, _ in PROJECT_SECTIONS),
+                    + ", ".join(SECTION_KEYS),
                 )
-            if not project["group"]:
-                fail(path, "missing 'group' (for example: Shell, Python, Hobbies)")
+            if not project["group"] and shows_groups(project["section"]):
+                fail(path, "missing 'group' (for example: Shell, Python, Helm)")
             projects.append(project)
 
     for child in sorted(CONTENT.iterdir()):
@@ -380,21 +381,36 @@ def anchor(text: str) -> str:
     return re.sub(r"[^a-z0-9]+", "-", text.lower()).strip("-")
 
 
+def shows_groups(section_key: str) -> bool:
+    for section in PROJECT_SECTIONS:
+        if section["key"] == section_key:
+            return bool(section["show_groups"])
+    return True
+
+
 def group_projects(projects: list[dict]) -> list[dict]:
     sections = []
-    for key, title in PROJECT_SECTIONS:
+    for config in PROJECT_SECTIONS:
+        key = config["key"]
+        title = config["title"]
+        show_groups = bool(config["show_groups"])
         groups: dict[str, list[dict]] = {}
         for project in projects:
             if project["section"] != key:
                 continue
-            groups.setdefault(str(project["group"]), []).append(project)
-        order = {name: index for index, name in enumerate(PROJECT_GROUP_ORDER)}
-        names = sorted(groups, key=lambda name: (order.get(name, 99), name))
+            bucket = str(project["group"]) if show_groups else ""
+            groups.setdefault(bucket, []).append(project)
+        if show_groups:
+            order = {name: index for index, name in enumerate(PROJECT_GROUP_ORDER)}
+            names = sorted(groups, key=lambda name: (order.get(name, 99), name))
+        else:
+            names = sorted(groups)
         sections.append(
             {
                 "key": key,
                 "title": title,
                 "anchor": anchor(key),
+                "show_groups": show_groups,
                 "groups": [
                     {
                         "name": name,
