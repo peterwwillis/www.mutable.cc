@@ -376,6 +376,10 @@ def load_site() -> tuple[list[dict], list[dict], list[dict]]:
 # --------------------------------------------------------------------------
 
 
+def anchor(text: str) -> str:
+    return re.sub(r"[^a-z0-9]+", "-", text.lower()).strip("-")
+
+
 def group_projects(projects: list[dict]) -> list[dict]:
     sections = []
     for key, title in PROJECT_SECTIONS:
@@ -390,9 +394,11 @@ def group_projects(projects: list[dict]) -> list[dict]:
             {
                 "key": key,
                 "title": title,
+                "anchor": anchor(key),
                 "groups": [
                     {
                         "name": name,
+                        "anchor": f"{anchor(key)}-{anchor(name)}",
                         "projects": sorted(
                             groups[name], key=lambda item: item["title"].lower()
                         ),

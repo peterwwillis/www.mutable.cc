@@ -4,11 +4,29 @@
 <h1>{{ heading }}</h1>
 {{ body }}
 
+{% if project_sections %}
+<nav class="toc" aria-label="On this page">
+  <strong class="toc-title">On this page</strong>
+  <ul>
+    {% for section in project_sections %}
+    <li>
+      <a href="#{{ section.anchor }}">{{ section.title }}</a>
+      <ul>
+        {% for group in section.groups %}
+        <li><a href="#{{ group.anchor }}">{{ group.name }}</a></li>
+        {% endfor %}
+      </ul>
+    </li>
+    {% endfor %}
+  </ul>
+</nav>
+{% endif %}
+
 <div class="project-sections">
 {% for section in project_sections %}
-<h2>{{ section.title }}</h2>
+<h2 id="{{ section.anchor }}">{{ section.title }}</h2>
 {% for group in section.groups %}
-<h3>{{ group.name }}</h3>
+<h3 id="{{ group.anchor }}">{{ group.name }}</h3>
 <ul class="project-list">
   {% for project in group.projects %}
   <li>

@@ -43,6 +43,12 @@ html {
   -webkit-text-size-adjust: 100%;
 }
 
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
 body {
   margin: 0;
   padding: 2rem 1.25rem 3rem;
@@ -348,8 +354,56 @@ tbody tr:last-child td {
 
 /* The /projects/ list steps inwards: section, then group, then projects. */
 
+.toc {
+  margin: 1.5rem 0 0;
+  padding: 0.6rem 0.85rem;
+  border: 1px solid var(--border);
+  border-left: 3px solid var(--accent);
+  border-radius: 4px;
+  background: var(--code-bg);
+  font-size: 0.88rem;
+}
+
+.toc-title {
+  color: var(--heading);
+  font-family: "Roboto", system-ui, sans-serif;
+  font-size: 0.72rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.toc ul {
+  margin: 0.35rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.toc > ul > li > a {
+  color: var(--link-strong);
+  font-family: "Roboto", system-ui, sans-serif;
+  font-weight: 700;
+}
+
+.toc ul ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.1rem 1rem;
+  margin: 0.2rem 0 0 1rem;
+}
+
+.toc ul ul a {
+  font-size: 0.82rem;
+}
+
 .project-sections {
   margin-top: 1.5rem;
+}
+
+/* Leave a little air above a heading when a table-of-contents link jumps
+   to it. */
+.project-sections h2,
+.project-sections h3 {
+  scroll-margin-top: 1rem;
 }
 
 .project-sections h2 {
