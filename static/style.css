@@ -198,13 +198,27 @@ ol {
   padding-left: 1.4rem;
 }
 
+/* One gap size inside lists. A paragraph in a list item must not add its own
+   1rem, or a sub-list gets a large gap above it and none below. */
 li {
-  margin-bottom: 0.3rem;
+  margin: 0;
 }
 
-li ul,
-li ol {
-  margin: 0.3rem 0 0;
+li + li {
+  margin-top: 0.45rem;
+}
+
+li > p {
+  margin: 0 0 0.45rem;
+}
+
+li > p:last-child {
+  margin-bottom: 0;
+}
+
+li > ul,
+li > ol {
+  margin: 0.45rem 0 0;
 }
 
 a {
