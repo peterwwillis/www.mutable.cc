@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ doc_title }}</title>
+  <meta name="description" content="{{ site.description }}">
+  <link rel="alternate" type="application/atom+xml" title="{{ site.title }}" href="/feed.xml">
+  <link rel="stylesheet" href="/static/style.css">
+  <script src="/static/theme.js"></script>
+</head>
+<body>
+  <div class="layout">
+    <aside class="sidebar">
+      <nav class="menu" aria-label="Site">
+        <ul>
+          {% for item in nav %}
+          <li{% if item.active %} class="active"{% endif %}>
+            <a href="{{ item.href }}"{% if item.active %} aria-current="page"{% endif %}>{{ item.title }}</a>
+          </li>
+          {% endfor %}
+        </ul>
+        <div class="theme" role="group" aria-label="Colour theme">
+          <button type="button" data-theme-set="light">Light</button>
+          <button type="button" data-theme-set="dark">Dark</button>
+        </div>
+      </nav>
+    </aside>
+    <main class="content">
+{% block body %}{% endblock %}
+      <footer>&copy; {{ copyright }} by mutable.cc.</footer>
+    </main>
+  </div>
+</body>
+</html>

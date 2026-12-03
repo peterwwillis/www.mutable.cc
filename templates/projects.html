@@ -1,0 +1,22 @@
+{% extends "base.html" %}
+
+{% block body %}
+<h1>{{ heading }}</h1>
+{{ body }}
+
+{% for section in project_sections %}
+<h2>{{ section.title }}</h2>
+{% for group in section.groups %}
+<h3>{{ group.name }}</h3>
+<ul class="project-list">
+  {% for project in group.projects %}
+  <li>
+    <a class="project-title" href="{{ project.url }}">{{ project.title }}</a>
+    {% if project.status %}<span class="project-status">{{ project.status }}</span>{% endif %}
+    {% if project.summary %}<p class="project-summary">{{ project.summary }}</p>{% endif %}
+  </li>
+  {% endfor %}
+</ul>
+{% endfor %}
+{% endfor %}
+{% endblock %}

@@ -1,0 +1,24 @@
+{% extends "base.html" %}
+
+{% block body %}
+<article class="post">
+  <h1>{{ heading }}</h1>
+  <p class="post-meta">
+    {{ page.date }}
+    &middot; <span title="{{ page.words }} words at 238 words per minute">{{ page.reading }} min read</span>
+    {% if page.music %}&middot; listening to <i>{{ page.music }}</i>{% endif %}
+  </p>
+
+  {% if page.youtube_id %}
+  <iframe class="video"
+          src="https://www.youtube.com/embed/{{ page.youtube_id }}"
+          title="{{ page.youtube_title or 'Video' }}"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+          allowfullscreen></iframe>
+  {% endif %}
+
+{{ body }}
+</article>
+
+<p class="backlink"><a href="/blog/">&larr; All posts</a></p>
+{% endblock %}

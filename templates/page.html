@@ -1,0 +1,22 @@
+{% extends "base.html" %}
+
+{% block body %}
+{% if heading %}<h1>{{ heading }}</h1>{% endif %}
+{{ body }}
+
+{% if latest_posts %}
+<section class="latest">
+  <h2>Latest posts</h2>
+  <ul class="post-list">
+    {% for post in latest_posts %}
+    <li>
+      <a class="post-title" href="{{ post.url }}">{{ post.title }}</a>
+      <span class="post-meta">{{ post.date }} &middot; {{ post.reading }} min read</span>
+      {% if post.summary %}<p class="post-summary">{{ post.summary }}</p>{% endif %}
+    </li>
+    {% endfor %}
+  </ul>
+  <p class="more"><a href="/blog/">All posts &rarr;</a></p>
+</section>
+{% endif %}
+{% endblock %}

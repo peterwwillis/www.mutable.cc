@@ -1,0 +1,506 @@
+/* mutable.cc site styles.
+   One file, two themes. The theme is set by static/theme.js as
+   <html data-theme="light|dark">. */
+
+@import url("https://fonts.googleapis.com/css?family=Merriweather:400,700,400italic|Roboto:700|Inconsolata:400,700");
+
+:root {
+  --bg: #daeef3;
+  --panel: #f1fbfe;
+  --ink: #657b83;
+  --heading: #586e75;
+  --link: #2a99b6;
+  --link-hover: #33bbdf;
+  --accent: #169bbd;
+  --border: rgba(88, 110, 117, 0.3);
+  --rule: rgba(88, 110, 117, 0.18);
+  --code-bg: rgba(88, 110, 117, 0.1);
+  --sidebar-width: 210px;
+  --measure: 760px;
+}
+
+html[data-theme="dark"] {
+  --bg: #002b36;
+  --panel: #073642;
+  --ink: #839496;
+  --heading: #93a1a1;
+  --link: #268bd2;
+  --link-hover: #6cb0f5;
+  --accent: #2aa198;
+  --border: rgba(147, 161, 161, 0.35);
+  --rule: rgba(147, 161, 161, 0.22);
+  --code-bg: rgba(147, 161, 161, 0.14);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  background: var(--bg);
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  padding: 2rem 1.25rem 3rem;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: "Merriweather", Georgia, serif;
+  font-size: 16px;
+  line-height: 1.55;
+}
+
+/* ---- layout ------------------------------------------------------------ */
+
+.layout {
+  display: grid;
+  grid-template-columns: var(--sidebar-width) minmax(0, var(--measure));
+  gap: 2rem;
+  align-items: start;
+  justify-content: center;
+  max-width: calc(var(--sidebar-width) + var(--measure) + 2rem);
+  margin: 0 auto;
+}
+
+/* ---- sidebar ----------------------------------------------------------- */
+
+.sidebar {
+  position: sticky;
+  top: 2rem;
+}
+
+.menu {
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  padding: 0.75rem;
+  background: var(--panel);
+}
+
+.menu ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.menu li + li {
+  margin-top: 0.1rem;
+}
+
+.menu a {
+  display: block;
+  padding: 0.3rem 0.5rem;
+  border-radius: 4px;
+  color: var(--heading);
+  font-family: "Roboto", system-ui, sans-serif;
+  font-size: 0.9rem;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.menu a:hover {
+  background: var(--code-bg);
+  color: var(--link-hover);
+}
+
+.menu li.active a {
+  background: var(--code-bg);
+  color: var(--accent);
+  box-shadow: inset 3px 0 0 var(--accent);
+}
+
+.menu .theme {
+  display: flex;
+  gap: 0.35rem;
+  margin-top: 0.6rem;
+  padding-top: 0.6rem;
+  border-top: 1px solid var(--rule);
+}
+
+.menu .theme button {
+  flex: 1 1 0;
+  padding: 0.25rem 0.1rem;
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  background: transparent;
+  color: var(--ink);
+  font-family: "Roboto", system-ui, sans-serif;
+  font-size: 0.75rem;
+  cursor: pointer;
+}
+
+.menu .theme button:hover,
+.menu .theme button[aria-pressed="true"] {
+  border-color: var(--link);
+  color: var(--link-hover);
+}
+
+/* ---- content ----------------------------------------------------------- */
+
+.content {
+  min-width: 0;
+  padding: 1.5rem 2rem 1rem;
+  border-radius: 6px;
+  background: var(--panel);
+  overflow-wrap: break-word;
+}
+
+.content h1 {
+  margin: 0 0 1rem;
+  color: var(--accent);
+  font-family: "Roboto", system-ui, sans-serif;
+  font-size: 1.9rem;
+  font-weight: 700;
+  line-height: 1.25;
+}
+
+h2,
+h3,
+h4 {
+  margin: 2rem 0 0.75rem;
+  color: var(--heading);
+  font-family: "Roboto", system-ui, sans-serif;
+  font-weight: 700;
+  line-height: 1.35;
+}
+
+h2 {
+  font-size: 1.25rem;
+}
+
+h3 {
+  font-size: 1.05rem;
+}
+
+h4 {
+  font-size: 0.95rem;
+}
+
+p,
+ul,
+ol,
+blockquote,
+pre,
+table {
+  margin: 0 0 1rem;
+}
+
+ul,
+ol {
+  padding-left: 1.4rem;
+}
+
+li {
+  margin-bottom: 0.3rem;
+}
+
+li ul,
+li ol {
+  margin: 0.3rem 0 0;
+}
+
+a {
+  color: var(--link);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 2px;
+}
+
+a:hover {
+  color: var(--link-hover);
+}
+
+strong {
+  color: var(--heading);
+}
+
+hr {
+  margin: 1.75rem 0;
+  border: 0;
+  border-top: 1px solid var(--rule);
+}
+
+blockquote {
+  margin: 1rem 0;
+  padding: 0.1rem 0 0.1rem 0.9rem;
+  border-left: 3px solid var(--border);
+}
+
+blockquote p {
+  margin: 0;
+}
+
+code {
+  padding: 0.1em 0.3em;
+  border-radius: 3px;
+  background: var(--code-bg);
+  color: var(--heading);
+  font-family: "Inconsolata", ui-monospace, monospace;
+  font-size: 0.92em;
+}
+
+pre {
+  padding: 0.9rem 1rem;
+  border-radius: 5px;
+  background: var(--code-bg);
+  overflow-x: auto;
+}
+
+pre code {
+  padding: 0;
+  background: none;
+  font-size: 0.9rem;
+  line-height: 1.45;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+table {
+  border-collapse: collapse;
+  width: 100%;
+  font-size: 0.92rem;
+}
+
+th,
+td {
+  padding: 0.45rem 0.6rem;
+  border-bottom: 1px solid var(--rule);
+  text-align: left;
+  vertical-align: top;
+}
+
+th {
+  color: var(--heading);
+  border-bottom-width: 2px;
+}
+
+tbody tr:last-child td {
+  border-bottom: 0;
+}
+
+/* ---- blog -------------------------------------------------------------- */
+
+.post-meta {
+  margin: 0 0 1.25rem;
+  font-size: 0.85rem;
+  opacity: 0.85;
+}
+
+.post-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.post-list li {
+  margin: 0;
+  padding: 0.7rem 0;
+  border-bottom: 1px solid var(--rule);
+}
+
+.post-list li:last-child {
+  border-bottom: 0;
+}
+
+.post-title {
+  color: var(--heading);
+  font-family: "Roboto", system-ui, sans-serif;
+  font-size: 1.02rem;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.post-title:hover {
+  color: var(--link-hover);
+  text-decoration: underline;
+}
+
+.post-list .post-meta {
+  margin-left: 0.6rem;
+  font-size: 0.8rem;
+}
+
+.post-summary {
+  margin: 0.3rem 0 0;
+  font-size: 0.92rem;
+}
+
+.latest {
+  margin-top: 2rem;
+}
+
+.more {
+  margin-top: 1rem;
+}
+
+.video {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  margin: 0 0 1.25rem;
+  border: 0;
+}
+
+/* ---- projects ---------------------------------------------------------- */
+
+.project-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.project-list li {
+  margin: 0;
+  padding: 0.5rem 0;
+  border-bottom: 1px solid var(--rule);
+}
+
+.project-list li:last-child {
+  border-bottom: 0;
+}
+
+.project-title {
+  color: var(--heading);
+  font-family: "Roboto", system-ui, sans-serif;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.project-title:hover {
+  color: var(--link-hover);
+  text-decoration: underline;
+}
+
+.project-status {
+  margin-left: 0.5rem;
+  font-size: 0.75rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  opacity: 0.7;
+}
+
+.project-summary {
+  margin: 0.2rem 0 0;
+  font-size: 0.92rem;
+}
+
+.project-meta {
+  margin-bottom: 1.25rem;
+  font-size: 0.85rem;
+}
+
+.backlink {
+  margin-top: 1.5rem;
+  font-size: 0.9rem;
+}
+
+.content footer {
+  margin-top: 2.5rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--rule);
+  font-size: 0.8rem;
+}
+
+/* ---- narrow screens ---------------------------------------------------- */
+
+@media (max-width: 860px) {
+  body {
+    padding: 1rem 0.85rem 2rem;
+  }
+
+  .layout {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+    max-width: var(--measure);
+  }
+
+  .sidebar {
+    position: static;
+  }
+
+  .menu {
+    padding: 0.55rem 0.6rem;
+  }
+
+  .menu ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.15rem 0.25rem;
+  }
+
+  .menu li + li {
+    margin-top: 0;
+  }
+
+  .menu a {
+    padding: 0.22rem 0.45rem;
+    font-size: 0.85rem;
+  }
+
+  .menu .theme {
+    max-width: 12rem;
+    margin-top: 0.45rem;
+    padding-top: 0.45rem;
+  }
+
+  .content {
+    padding: 1.25rem 1.15rem 1rem;
+  }
+
+  .content h1 {
+    font-size: 1.55rem;
+  }
+}
+
+@media (max-width: 620px) {
+  .post-list .post-meta {
+    display: block;
+    margin-left: 0;
+    margin-top: 0.15rem;
+  }
+}
+
+@media (max-width: 420px) {
+  .menu .theme {
+    max-width: none;
+  }
+}
+
+/* ---- print ------------------------------------------------------------- */
+
+@media print {
+  body {
+    padding: 0;
+    background: #fff;
+    color: #000;
+  }
+
+  .sidebar {
+    display: none;
+  }
+
+  .layout {
+    display: block;
+  }
+
+  .content {
+    padding: 0;
+    background: none;
+  }
+
+  a {
+    color: #000;
+    text-decoration: none;
+  }
+
+  h2,
+  h3 {
+    page-break-after: avoid;
+  }
+
+  li,
+  tr {
+    page-break-inside: avoid;
+  }
+}

@@ -1,9 +1,0 @@
-{% macro render_blog_post_preview(post, from_index=false) %}
-  <div class="blog-post">
-  {% if from_index %}
-    <b><a href="{{ post|url }}">{{ post.title }}</a></b> {% if post.pub_date %} (by <b>mutable.cc</b> on {{ post.pub_date }}) {% endif %}
-  {% else %}
-    <b>{{ post.title }}</b> {% if post.pub_date %} (by <b>mutable.cc</b> on {{ post.pub_date }}) {% endif %}
-  {% endif %}
-  </div>
-{% endmacro %}

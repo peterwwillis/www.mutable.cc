@@ -1,0 +1,20 @@
+{% extends "base.html" %}
+
+{% block body %}
+<h1>{{ heading }}</h1>
+{{ body }}
+
+{% if posts %}
+<ul class="post-list">
+  {% for post in posts %}
+  <li>
+    <a class="post-title" href="{{ post.url }}">{{ post.title }}</a>
+    <span class="post-meta">{{ post.date }} &middot; {{ post.reading }} min read</span>
+    {% if post.summary %}<p class="post-summary">{{ post.summary }}</p>{% endif %}
+  </li>
+  {% endfor %}
+</ul>
+{% else %}
+<p>No posts yet.</p>
+{% endif %}
+{% endblock %}

@@ -1,1 +1,2 @@
-.github/actions/lektor/requirements.txt
+jinja2>=3.1,<4
+markdown>=3.5,<4

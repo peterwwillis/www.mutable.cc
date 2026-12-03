@@ -1,0 +1,16 @@
+{% extends "base.html" %}
+
+{% block body %}
+<h1>{{ heading }}</h1>
+<p class="project-meta">
+  {% if page.group %}{{ page.group }}{% endif %}
+  {% if page.status %} &middot; {{ page.status }}{% endif %}
+  {% if page.project_url %} &middot; <a href="{{ page.project_url }}">{{ page.project_url }}</a>{% endif %}
+</p>
+
+{% if page.summary %}<p class="project-lede">{{ page.summary }}</p>{% endif %}
+
+{{ body }}
+
+<p class="backlink"><a href="/projects/">&larr; All projects</a></p>
+{% endblock %}

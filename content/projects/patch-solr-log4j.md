@@ -1,0 +1,7 @@
+---
+title: patch-solr-log4j
+url: https://github.com/pwillis-els/patch-solr-log4j
+section: programming
+group: Shell
+summary: <s>If</s> When Log4j vulnerability comes back, patch it quickly.
+---

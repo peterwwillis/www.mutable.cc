@@ -5,34 +5,119 @@
 This is [my personal site / blog](https://mutable.cc/).
 
 - CDN by CloudFlare
-- Hosted on Google Pages
-- Content edited & generated statically by [Lektor](https://www.getlektor.com/)
-- Deployed with Google Actions
+- Hosted on GitHub Pages
+- Built from markdown with a small Python script (`build.py`)
+- Deployed with GitHub Actions
 
+## Building
 
-## Development / Editing Content
+You need Python 3 and Make. Everything else is installed into `.venv/`:
 
-To edit content:
+```sh
+make build          # writes the site to _site/
+make check          # builds, then checks tags and local links
+make serve          # builds, then serves on http://127.0.0.1:8000
+make clean          # removes _site/ and .venv/
+```
 
-1. Install Git, Make, Docker
-2. Check out this Git repo
-3. Run `make docker-lektor-server` and wait for all the building to finish
-4. Open a browser to [http://127.0.0.1:5000/](http://127.0.0.1:5000)
-5. Browse and edit the site
-   1. To create a new blog post,
-      1. Go to the Blog page and click the pencil in the top righthand corner of the page
-      2. On the new "Edit Blog" page, click "Add Page"
-      3. Put in the title of the new blog entry and click "Add Child Page"
-      4. Fill out the Title, Date, and Body, and click "Save Changes"
+Rebuild and reload the browser to see changes.
 
+## Adding a blog post
 
-## Deployment / Publishing
+Create one markdown file in `content/blog/`. The file name becomes the URL:
 
-To publish content:
+```
+content/blog/my-new-post.md   ->   /blog/my-new-post/
+```
 
-1. Follow the above instructions to edit some content
-2. Find the new files that have been created in [lektor/](./lektor/).
-   1. `git add` any new files/directories
-   2. `git commit -a`
-   3. `git push`
-3. The [GitHub Action deploy workflow](.github/workflows/deploy.yml) will take care of the rest
+Start the file with front matter:
+
+```markdown
+---
+title: My new post
+date: 2026-01-31
+summary: One line for the blog index. Optional.
+---
+
+The body, in normal markdown.
+```
+
+| Key | Needed | Meaning |
+| --- | --- | --- |
+| `title` | yes | Page heading and post list title |
+| `date` | yes | `YYYY-MM-DD`. Sorts the blog list |
+| `summary` | no | One line under the title in lists. Defaults to the first paragraph |
+| `music` | no | Shows "listening to" under the title |
+| `youtube_id` | no | Embeds a video at the top of the post |
+| `youtube_title` | no | Title for that video |
+| `draft` | no | `true` keeps the post out of the build |
+
+Post lists and `feed.xml` are generated. Reading time is counted at build time.
+
+## Adding a project
+
+Create one markdown file in `content/projects/`:
+
+```markdown
+---
+title: my-project
+url: https://github.com/me/my-project
+section: programming
+group: Python
+summary: What it does, in one line.
+---
+
+Optional longer text. This becomes the project page.
+```
+
+`section` is `programming` or `hobbies`. `group` is the heading it sits under
+(for example `Python`, `Shell`, `Garden`). The `/projects/` page groups and
+sorts them for you.
+
+## Adding a page
+
+Create `content/<name>.md` for `/name/`, or `content/<section>/<name>.md` for
+`/<section>/<name>/`. Front matter uses `title`, and the same body rules as
+above. Raw HTML is allowed in the body.
+
+The sidebar menu is the `NAV` list at the top of `build.py`.
+
+## The CV page
+
+`/cv/` is built from `content/cv/cv.html`, which is a copy of the CV site's
+page body. To update it:
+
+```sh
+make cv-pull
+```
+
+That fetches `peterwwillis.github.io` and keeps its content. The file is
+checked in, so a build always works without network access. GitHub Actions
+also runs this before each deploy, with `continue-on-error: true`.
+
+## Publishing
+
+1. Edit or add files under `content/`
+2. `git add` any new files
+3. `git commit` and `git push`
+4. The [deploy workflow](.github/workflows/deploy.yml) builds and publishes
+
+The site is served from the artifact built in CI. Nothing is written to a
+`gh-pages` branch.
+
+## Layout
+
+```
+build.py          the whole generator
+content/          markdown you write
+  blog/           posts
+  projects/       one file per project
+  knowledge/      notes (new)
+  cv/             pulled CV content
+templates/        Jinja2 templates
+static/           style.css and theme.js
+_site/            build output (not committed)
+```
+
+Images and other files belong in `static/`. The build refuses anything in
+`content/` that is not a `.md` file.
