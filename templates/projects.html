@@ -6,10 +6,9 @@
 
 {% if project_tags %}
 <nav class="tag-cloud" aria-label="Filter projects by tag">
-  <span class="tag-cloud-title">Filter by tag</span>
-  <button type="button" class="tag" data-tag="" aria-pressed="true">All <span class="tag-count">{{ projects|length }}</span></button>
+  <button type="button" class="tag" data-tag="" aria-pressed="true">all({{ projects|length }})</button>
   {% for tag in project_tags %}
-  <button type="button" class="tag" data-tag="{{ tag.name }}" aria-pressed="false">{{ tag.name }} <span class="tag-count">{{ tag.count }}</span></button>
+  <button type="button" class="tag" data-tag="{{ tag.name }}" aria-pressed="false">{{ tag.name }}({{ tag.count }})</button>
   {% endfor %}
 </nav>
 <p class="tag-status" id="tag-status" aria-live="polite"></p>
