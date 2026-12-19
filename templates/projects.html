@@ -4,6 +4,17 @@
 <h1>{{ heading }}</h1>
 {{ body }}
 
+{% if project_tags %}
+<nav class="tag-cloud" aria-label="Filter projects by tag">
+  <span class="tag-cloud-title">Filter by tag</span>
+  <button type="button" class="tag" data-tag="" aria-pressed="true">All <span class="tag-count">{{ projects|length }}</span></button>
+  {% for tag in project_tags %}
+  <button type="button" class="tag" data-tag="{{ tag.name }}" aria-pressed="false">{{ tag.name }} <span class="tag-count">{{ tag.count }}</span></button>
+  {% endfor %}
+</nav>
+<p class="tag-status" id="tag-status" aria-live="polite"></p>
+{% endif %}
+
 {% if project_sections %}
 <nav class="toc" aria-label="On this page">
   <strong class="toc-title">On this page</strong>
@@ -34,7 +45,7 @@
     {% endif %}
     <ul class="project-list">
       {% for project in group.projects %}
-      <li>
+      <li data-tags="{{ project.tags | join(' ') }}">
         <a class="project-title" href="{{ project.url }}">{{ project.title }}</a>
         {% if project.status %}<span class="project-status">{{ project.status }}</span>{% endif %}
         {% if project.summary %}<p class="project-summary">{{ project.summary }}</p>{% endif %}
@@ -45,4 +56,5 @@
   </section>
   {% endfor %}
 </div>
+<script src="/static/tags.js"></script>
 {% endblock %}

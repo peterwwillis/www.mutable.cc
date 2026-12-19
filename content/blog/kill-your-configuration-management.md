@@ -4,6 +4,7 @@ date: 2023-02-05
 summary: Why Configuration Management is an anti-pattern, and what to do instead
 youtube_id: 1zGaTE2AmsU
 youtube_title: Intelligent Drum & Bass - Selected Works (1994-2000)
+tags: [devops, operations]
 ---
 
 Working in IT Operations for nearly two decades, I haven't seen many transformational practices. We mostly re-learn the same lessons people've been learning since IT became a thing.

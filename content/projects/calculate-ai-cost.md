@@ -4,6 +4,7 @@ url: https://codeberg.org/mutablecc/calculate-ai-cost
 section: programming
 group: Python
 summary: A small tool to compare the cost of AI inference.
+tags: [ai, pricing, web]
 ---
 
 Answer a few questions about your budget, the models you want and how much

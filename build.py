@@ -88,7 +88,16 @@ POST_KEYS = {
     "youtube_id",
     "youtube_title",
 }
-PROJECT_KEYS = {"title", "url", "summary", "section", "group", "status", "draft"}
+PROJECT_KEYS = {
+    "title",
+    "url",
+    "summary",
+    "section",
+    "group",
+    "status",
+    "tags",
+    "draft",
+}
 
 
 class BuildError(Exception):
@@ -244,6 +253,28 @@ def parse_date(value, where: Path) -> date:
         fail(where, f"bad date {value!r}; use YYYY-MM-DD")
 
 
+def clean_tags(value) -> list[str]:
+    """Tags are short lowercase words, with no repeats and no empty entries."""
+    tags: list[str] = []
+    for raw in value or []:
+        tag = str(raw).strip().lower()
+        if tag and tag not in tags:
+            tags.append(tag)
+    return tags
+
+
+def collect_tags(items: list[dict]) -> list[dict]:
+    """Count each tag across the items. Most used tags come first."""
+    counts: dict[str, int] = {}
+    for item in items:
+        for tag in item["tags"]:
+            counts[tag] = counts.get(tag, 0) + 1
+    return [
+        {"name": name, "count": count}
+        for name, count in sorted(counts.items(), key=lambda pair: (-pair[1], pair[0]))
+    ]
+
+
 def make_page(path: Path, url: str, kind: str) -> dict:
     meta, body = read_document(path, allowed_keys(kind))
     title = meta.get("title")
@@ -272,7 +303,7 @@ def make_page(path: Path, url: str, kind: str) -> dict:
         "summary": clean_summary(meta["summary"])
         if meta.get("summary")
         else first_paragraph(body_html),
-        "tags": meta.get("tags") or [],
+        "tags": clean_tags(meta.get("tags")),
         "music": meta.get("music"),
         "youtube_id": meta.get("youtube_id"),
         "youtube_title": meta.get("youtube_title"),
@@ -547,6 +578,9 @@ def build_site(output: Path) -> None:
             posts=posts,
             latest_posts=posts[:5] if page["url"] == "/" else [],
             project_sections=sections,
+            project_tags=collect_tags(projects),
+            post_tags=collect_tags(posts),
+            projects=projects,
         )
         write_file(output_path(output, page["url"]), render(env, template, context))
 

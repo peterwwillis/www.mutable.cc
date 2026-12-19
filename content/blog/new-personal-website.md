@@ -3,6 +3,7 @@ title: New personal website
 date: 2022-10-16
 youtube_id: 4UuCgIi3Dgk
 youtube_title: Pi π Soundtrack [Full Album] (1998) HQ]
+tags: [meta, web]
 ---
 
 So, this is my new personal site. It's been a long time coming.

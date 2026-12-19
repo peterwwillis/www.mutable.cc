@@ -4,4 +4,5 @@ url: https://github.com/psypete/public-bin/blob/public-bin/src/system/auth_login
 section: programming
 group: Perl
 summary: User authentication for OpenVPN.
+tags: [authentication, security]
 ---

@@ -376,6 +376,67 @@ tbody tr:last-child td {
   opacity: 0.85;
 }
 
+/* ---- tag cloud ---------------------------------------------------------- */
+
+.tag-cloud {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.4rem;
+  margin: 1.25rem 0 0.75rem;
+}
+
+.tag-cloud-title {
+  margin-right: 0.2rem;
+  color: var(--heading);
+  font-family: "Roboto", system-ui, sans-serif;
+  font-size: 0.85rem;
+  font-weight: 700;
+}
+
+.tag {
+  padding: 0.2rem 0.6rem;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  background: transparent;
+  color: var(--ink);
+  font-family: "Roboto", system-ui, sans-serif;
+  font-size: 0.8rem;
+  cursor: pointer;
+}
+
+.tag:hover {
+  border-color: var(--link);
+  color: var(--link-hover);
+}
+
+.tag[aria-pressed="true"] {
+  border-color: var(--accent);
+  background: var(--code-bg);
+  color: var(--accent);
+}
+
+.tag-count {
+  color: var(--ink);
+  font-size: 0.72rem;
+  opacity: 0.75;
+}
+
+.tag-status {
+  margin: 0 0 1rem;
+  color: var(--ink);
+  font-size: 0.85rem;
+  font-style: italic;
+}
+
+.tag-status:empty {
+  display: none;
+}
+
+[hidden] {
+  display: none !important;
+}
+
 /* ---- projects ---------------------------------------------------------- */
 
 /* The /projects/ list steps inwards: section, then group, then projects. */

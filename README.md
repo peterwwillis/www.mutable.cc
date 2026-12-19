@@ -64,6 +64,7 @@ The body, in normal markdown.
 | `title` | yes | Page heading and post list title |
 | `date` | yes | `YYYY-MM-DD`. Sorts the blog list |
 | `summary` | no | One line under the title in lists. Defaults to the first paragraph |
+| `tags` | no | List for the tag cloud on `/blog/`, for example `[devops, web]` |
 | `music` | no | Shows "listening to" under the title |
 | `youtube_id` | no | Embeds a video at the top of the post |
 | `youtube_title` | no | Title for that video |
@@ -82,6 +83,7 @@ url: https://github.com/me/my-project
 section: programming
 group: Python
 summary: What it does, in one line.
+tags: [example, tools]
 ---
 
 Optional longer text. This becomes the project page.
@@ -89,7 +91,8 @@ Optional longer text. This becomes the project page.
 
 `section` is `programming` or `hobbies`. `group` is the heading it sits under
 (for example `Python`, `Shell`, `Garden`). The `/projects/` page groups and
-sorts them for you.
+sorts them for you. `tags` is an optional list for the tag cloud that filters
+the projects page.
 
 ## Adding a page
 

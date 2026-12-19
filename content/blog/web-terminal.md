@@ -1,6 +1,7 @@
 ---
 title: Using a terminal in a browser
 date: 2022-10-30
+tags: [cloud, web]
 ---
 
 I'm interested in trying out more Cloud Native development practices. The first step I'd like to take, is to be able to spin up an arbitrary environment in some Cloud-based hosting, and use a terminal from it. I hope to build on this to enable more rapid software development, without having to set up or maintain a development environment.
