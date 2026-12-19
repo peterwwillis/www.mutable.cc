@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI subscription picker</title>
+<link rel="stylesheet" href="/static/calculate-ai-cost/style.css">
+</head>
+<body>
+
+<header class="masthead">
+  <div>
+    <h1>Which AI subscription should you buy?</h1>
+    <p class="lede">Answer a few questions. The list re-ranks as you go.</p>
+  </div>
+  <button type="button" id="reset" class="reset">Reset</button>
+</header>
+
+<div class="data-warning" id="data-warnings" hidden>
+  <p class="data-warning-head"><strong>Data gaps in this build</strong>
+    <span id="data-warning-count"></span>
+    <button type="button" id="data-warning-toggle" class="mini">Show all</button></p>
+  <ul class="data-warning-list" id="data-warning-list"></ul>
+</div>
+
+<p class="query" id="query" aria-live="polite"></p>
+
+<main class="layout">
+
+  <form class="controls" id="controls" autocomplete="off">
+
+    <fieldset class="step">
+      <legend><span class="stepno">1</span> Monthly budget</legend>
+      <div class="chips" id="budget-chips"></div>
+      <label class="number-field">
+        <span>Or a custom maximum</span>
+        <span class="input-wrap"><span class="prefix">$</span>
+          <input type="number" id="budget-input" min="0" step="1" placeholder="any">
+        </span>
+      </label>
+    </fieldset>
+
+    <fieldset class="step">
+      <legend><span class="stepno">2</span> Model families you want</legend>
+      <p class="hint">Selecting a family puts all of its models in use in step 3.
+        Click it again to take them out. Pick none to allow every family.</p>
+      <div class="chips" id="family-chips"></div>
+    </fieldset>
+
+    <fieldset class="step">
+      <legend><span class="stepno">3</span> Models</legend>
+      <p class="hint">A filled chip is a model you can use. Click one to leave it
+        out. Picking a family in step 2 fills that family in here.</p>
+      <div class="picker-tools">
+        <input type="search" id="use-search" class="search"
+               placeholder="Find a model&hellip;" aria-label="Find a model to use">
+        <button type="button" id="use-all" class="mini">Any</button>
+      </div>
+      <p class="picker-note" id="use-count"></p>
+      <div class="model-picker" id="use-chips"></div>
+
+      <div class="leave-block">
+        <h4 class="leave-head">Left out
+          <button type="button" id="leave-clear" class="mini">Put all back</button>
+        </h4>
+        <p class="picker-note" id="leave-count"></p>
+        <div class="leave-chips" id="leave-chips"></div>
+      </div>
+    </fieldset>
+
+    <fieldset class="step">
+      <legend><span class="stepno">4</span> How strong must the model be?</legend>
+      <p class="hint">A model reaches a tier on any one of these measures:
+        coding index &ge; <span id="legend-index">74 / 63 / 50</span>,
+        SWE-bench Verified &ge; <span id="legend-swe">95% / 85% / 75%</span>,
+        or Terminal-Bench &ge; <span id="legend-terminal">60%</span>.
+        The chosen tier is a floor: weaker models are ignored, including when
+        working out capacity and value.</p>
+      <div class="chips" id="strength-chips"></div>
+      <label class="toggle">
+        <input type="checkbox" id="flash-only">
+        <span>Needs a <b>strong</b> flash model
+          <em>Models with "flash" in the name that also reach the strong tier.
+          This one re-sorts the list on purpose: a plan whose big allowance
+          comes from a cheap weak model loses that allowance, so its tokens
+          per dollar falls.</em></span>
+      </label>
+    </fieldset>
+
+    <fieldset class="step">
+      <legend><span class="stepno">5</span> How much work per month?</legend>
+      <p class="hint">Minimum capacity per month. One benchmark request is
+        <span id="legend-request-tokens">61,000</span> tokens; results show
+        tokens. Capacity is the allowance of a single model that meets your
+        model picks, or of a shared plan quota.</p>
+      <div class="chips" id="capacity-chips"></div>
+      <label class="toggle">
+        <input type="checkbox" id="published-only">
+        <span>Hide plans with no published capacity
+          <em>keeps only published quotas and credits you can convert</em></span>
+      </label>
+    </fieldset>
+
+    <fieldset class="step">
+      <legend><span class="stepno">6</span> Rank by</legend>
+      <label class="select-field">
+        <select id="sort-select"></select>
+      </label>
+    </fieldset>
+
+  </form>
+
+  <section class="results" aria-labelledby="results-heading">
+    <div class="results-head">
+      <h2 id="results-heading">Results</h2>
+      <p id="count" class="count"></p>
+    </div>
+    <ol class="plan-list" id="plan-list"></ol>
+    <div id="unranked"></div>
+    <p id="hidden" class="hidden-note"></p>
+    <details class="assumptions">
+      <summary>What the numbers mean</summary>
+      <ul id="assumption-list"></ul>
+    </details>
+  </section>
+
+</main>
+
+<script src="/static/calculate-ai-cost/data.js"></script>
+<script src="/static/calculate-ai-cost/app.js"></script>
+</body>
+</html>

@@ -519,6 +519,22 @@ tbody tr:last-child td {
   font-size: 0.85rem;
 }
 
+/* The AI cost wizard is a full page in static/calculate-ai-cost/. It sits in
+   an iframe so its own styles cannot touch the site, and wizard-embed.js
+   sets the height to fit the page inside. */
+.wizard-embed {
+  margin: 1.5rem 0;
+}
+
+.wizard-frame {
+  display: block;
+  width: 100%;
+  height: 1200px;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  background: #0f1115;
+}
+
 .backlink {
   margin-top: 1.5rem;
   font-size: 0.9rem;
