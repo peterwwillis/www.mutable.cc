@@ -22,6 +22,10 @@
   - Prove it: `ss -ltn | grep -q ':8000' || echo free`
   - Do not use `pkill -f "http.server 8000"` in the same command that starts
     the server: the pattern matches your own shell and kills it.
+  - **Exception: after website edits, start `make serve` and give the user the
+    preview link (http://127.0.0.1:8000/...). Leave that server running so the
+    user can look at the result.** Stop it only when the user says to, or when
+    you start a new one.
 
 - **Do not delete `.pi/tasks/`.** The harness writes background task state
   there; a missing directory breaks new background tasks.
