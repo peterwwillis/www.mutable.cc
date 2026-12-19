@@ -5,9 +5,10 @@ description: Copy the AI subscription picker wizard from the calculate-ai-cost r
 
 # Sync the AI cost wizard into this site
 
-The project page `/projects/calculate-ai-cost/` shows the wizard from
-`https://codeberg.org/mutablecc/calculate-ai-cost`. The wizard files are copied
-into this repo, not linked to Codeberg. This skill copies them again.
+The project page `/projects/calculate-ai-cost/` shows the wizard from the local
+checkout at `~/git/PERSONAL/calculate-ai-cost/wizard/`. The wizard files are
+copied into this repo, not linked to that checkout. This skill copies them
+again.
 
 ## Where things live here
 
@@ -27,18 +28,18 @@ wizard markup into the site template.
 
 ## Update the copy
 
-1. Get the upstream repo in a scratch directory outside this repo:
+1. Update the local checkout of the wizard's repo (pull it first so the copy is
+   not stale):
 
    ```sh
-   git clone https://codeberg.org/mutablecc/calculate-ai-cost ~/.cache/tmp/ai-cost-<session-id>/repo
-   # If you already cloned it:
-   # git -C ~/.cache/tmp/ai-cost-<session-id>/repo pull
+   git -C ~/git/PERSONAL/calculate-ai-cost pull
    ```
 
 2. Copy only the runtime files from `wizard/`:
 
    ```sh
-   cp <clone>/wizard/{index.html,app.js,data.js,style.css} static/calculate-ai-cost/
+   cp ~/git/PERSONAL/calculate-ai-cost/wizard/{index.html,app.js,data.js,style.css} \
+     static/calculate-ai-cost/
    ```
 
    Do not copy `wizard/DESIGN.md`, the upstream tests, or the data sources.
@@ -67,7 +68,7 @@ wizard markup into the site template.
    page must still work without `fetch()`: upstream `DESIGN.md` requires
    `window.WIZARD_DATA` from `data.js` and no network requests.
 
-5. Check what the wizard page expects. `wizard/DESIGN.md` in the upstream repo
+5. Check what the wizard page expects. `~/git/PERSONAL/calculate-ai-cost/wizard/DESIGN.md`
    is the design contract. If it says the payload shape or DOM ids changed,
    check that `static/wizard-embed.js` still finds the iframe
    (`ai-cost-wizard-frame`) and that `content/projects/calculate-ai-cost.md`
