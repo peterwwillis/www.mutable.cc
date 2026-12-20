@@ -6,9 +6,9 @@ description: Copy the AI subscription picker wizard from the calculate-ai-cost r
 # Sync the AI cost wizard into this site
 
 The wizard is a standalone page at `/projects/calculate-ai-cost/wizard.html`.
-It comes from the local checkout at `~/git/PERSONAL/calculate-ai-cost/wizard/`
-and is copied into this repo, not linked to that checkout. This skill copies it
-again.
+It comes from the calculate-ai-cost repo (local checkout at
+`~/git/PERSONAL/calculate-ai-cost`). The wizard files are copied into this
+repo, not linked to that checkout. This skill copies them again.
 
 ## Where things live here
 
@@ -28,26 +28,31 @@ inline it into the site template or embed it in an iframe.
 
 ## Update the copy
 
-1. Update the local checkout of the wizard's repo (pull it first so the copy is
-   not stale):
+1. Fetch the latest commit from the calculate-ai-cost repo's remote. Do not
+   run `git pull` in that checkout: the user may have unfinished work there,
+   and a pull would change the working tree.
 
    ```sh
-   git -C ~/git/PERSONAL/calculate-ai-cost pull
+   git -C ~/git/PERSONAL/calculate-ai-cost fetch origin
    ```
 
-2. Copy only the runtime files from `wizard/`:
+2. Extract only the runtime files from the fetched `origin/main` branch into
+   this repo's `wizard/` directory:
 
    ```sh
-   cp ~/git/PERSONAL/calculate-ai-cost/wizard/{index.html,app.js,data.js,style.css} \
-     wizard/
+   mkdir -p wizard
+   for file in index.html app.js data.js style.css; do
+     git -C ~/git/PERSONAL/calculate-ai-cost show "origin/main:wizard/$file" \
+       > "wizard/$file"
+   done
    ```
 
    Do not copy `wizard/DESIGN.md`, the upstream tests, or the data sources.
    Upstream `data.js` is generated from `data/*.json` by upstream `make wizard`.
    Never hand-edit `data.js`.
 
-3. If upstream added a new runtime file, copy it too and add its name to
-   `WIZARD_ASSETS` in `build.py` (`copy_wizard`). Check with:
+3. If upstream added a new runtime file, add its name to the extraction loop
+   and to `WIZARD_ASSETS` in `build.py` (`copy_wizard`). Check with:
 
    ```sh
    grep -n 'href="\|src="' wizard/index.html
