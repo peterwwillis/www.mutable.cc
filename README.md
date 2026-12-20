@@ -136,7 +136,6 @@ content/          markdown you write
   cv/             pulled CV content
 templates/        Jinja2 templates
 static/           style.css and theme.js
-wizard/           AI subscription picker copied from calculate-ai-cost
 editor/           local browser editor (editor.py + vendored Vditor)
 _site/            build output (not committed)
 ```

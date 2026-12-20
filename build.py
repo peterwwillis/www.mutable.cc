@@ -67,14 +67,6 @@ CV_URL = (
 )
 CV_DEST = CONTENT / "cv" / "cv.html"
 
-# The AI subscription picker is a standalone page, copied from the
-# calculate-ai-cost repo into wizard/. The build puts it beside the project
-# page as wizard.html. Its own styles and scripts stay out of the site theme.
-WIZARD_SRC = ROOT / "wizard"
-WIZARD_URL = "/projects/calculate-ai-cost/"
-WIZARD_ASSETS = ("app.js", "data.js", "style.css")
-ASSET_LINK = re.compile(r'(href|src)="([^"]*)"')
-
 WORDS_PER_MINUTE = 238
 
 PAGE_KEYS = {"title", "show_heading", "include", "draft"}
@@ -515,28 +507,6 @@ def render(env: Environment, template: str, context: dict) -> str:
     return env.get_template(template).render(**context)
 
 
-def copy_wizard(output: Path) -> None:
-    """Copy the standalone wizard to /projects/calculate-ai-cost/wizard.html."""
-    if not WIZARD_SRC.is_dir():
-        fail(WIZARD_SRC, "missing wizard/ directory")
-    dest = output / "projects" / "calculate-ai-cost"
-    dest.mkdir(parents=True, exist_ok=True)
-    for name in WIZARD_ASSETS:
-        source = WIZARD_SRC / name
-        if not source.is_file():
-            fail(source, "missing wizard file")
-        shutil.copyfile(source, dest / name)
-
-    def absolute_link(match: re.Match) -> str:
-        attr, value = match.group(1), match.group(2)
-        if value.startswith(("/", "#")) or "://" in value or value.startswith("mailto:"):
-            return match.group(0)
-        return f'{attr}="{WIZARD_URL}{value}"'
-
-    page = (WIZARD_SRC / "index.html").read_text(encoding="utf-8")
-    write_file(dest / "wizard.html", ASSET_LINK.sub(absolute_link, page))
-
-
 def build_site(output: Path) -> None:
     pages, posts, projects = load_site()
     env = Environment(
@@ -600,8 +570,6 @@ def build_site(output: Path) -> None:
 
     if STATIC.is_dir():
         shutil.copytree(STATIC, output / "static")
-
-    copy_wizard(output)
 
     if posts:
         feed_posts = [
