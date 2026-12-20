@@ -4,7 +4,7 @@ url: https://github.com/peterwwillis/calculate-ai-cost
 section: programming
 group: Python
 summary: A small tool to compare the cost of AI inference.
-tags: [ai, pricing, web]
+tags: [ai, web, python]
 ---
 
 Answer a few questions about your budget, the models you want and how much

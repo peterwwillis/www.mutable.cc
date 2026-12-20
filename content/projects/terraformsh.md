@@ -5,5 +5,5 @@ section: programming
 group: Shell
 status: active
 summary: A wrapper for Terraform to provide hierarchical, DRY terraform configs, and sane best-practices. Simpler than Terragrunt.
-tags: [devops, terraform]
+tags: [devops, terraform, shell]
 ---

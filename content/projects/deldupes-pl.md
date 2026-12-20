@@ -4,5 +4,5 @@ url: https://github.com/psypete/public-bin/blob/public-bin/src/system/deldupes.p
 section: programming
 group: Perl
 summary: Delete duplicate files
-tags: [files, storage]
+tags: [storage, perl]
 ---

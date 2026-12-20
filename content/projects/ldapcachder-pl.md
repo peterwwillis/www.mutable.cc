@@ -4,5 +4,5 @@ url: https://github.com/psypete/public-bin/blob/public-bin/src/networking/ldapca
 section: programming
 group: Perl
 summary: A rudimentary LDAP proxy. Caches and pools connections to an LDAP server so you don't hit connection limits.
-tags: [networking, proxy]
+tags: [networking, proxy, perl]
 ---

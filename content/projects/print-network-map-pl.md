@@ -4,5 +4,5 @@ url: https://github.com/psypete/public-bin/blob/public-bin/src/networking/print_
 section: programming
 group: Perl
 summary: Given an NMAP XML file, print a list of all the routes and hosts found.
-tags: [networking]
+tags: [networking, perl]
 ---

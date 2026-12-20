@@ -4,5 +4,5 @@ url: https://github.com/psypete/public-bin/blob/public-bin/src/pop3download/pop3
 section: programming
 group: Perl
 summary: A POP3 and IMAPv4 mail fetcher. Like Fetchmail, but less buggy.
-tags: [email]
+tags: [email, perl]
 ---

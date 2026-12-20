@@ -4,5 +4,5 @@ url: https://github.com/psypete/public-bin/blob/public-bin/src/security/twoman.s
 section: programming
 group: Shell
 summary: An example of a two-man authentication file crypto system.
-tags: [encryption, security]
+tags: [encryption, security, shell]
 ---
