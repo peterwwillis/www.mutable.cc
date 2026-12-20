@@ -357,6 +357,7 @@ h2 { font-size: 15px; margin: 0; text-transform: uppercase;
 .badge.est { color: var(--warn); border-color: #4a3c18; background: #241f10; }
 .badge.pub { color: var(--good); border-color: #1e4230; background: #10241a; }
 .badge.warn { color: var(--warn); border-color: #4a3c18; }
+.badge.free { color: var(--good); border-color: #1e4230; background: #10241a; }
 
 .models { display: flex; flex-wrap: wrap; gap: 5px; margin-bottom: 10px; }
 
@@ -379,6 +380,24 @@ h2 { font-size: 15px; margin: 0; text-transform: uppercase;
 .model.supply {
   border-color: var(--accent);
   box-shadow: 0 0 0 1px #2f5568 inset;
+}
+
+.free-model {
+  font-size: 12px;
+  border: 1px solid #1e4230;
+  border-radius: 6px;
+  padding: 2px 7px;
+  color: var(--good);
+  background: #10241a;
+  white-space: nowrap;
+}
+
+.free-models { align-items: center; }
+
+.free-label {
+  font-size: 11px;
+  color: var(--muted);
+  margin-right: 2px;
 }
 
 .chip.partial {
@@ -679,6 +698,31 @@ details.notes a { color: var(--accent); }
 .assumptions { margin-top: 28px; font-size: 12.5px; color: var(--muted); }
 .assumptions summary { cursor: pointer; }
 .assumptions ul { margin: 10px 0 0; padding-left: 18px; line-height: 1.6; }
+
+/* Collapsed "how this picker scores and sorts" box, above the controls. */
+.about {
+  margin: 0 0 14px;
+  font-size: 13px;
+  color: var(--muted);
+  border: 1px solid #26333a;
+  border-radius: 8px;
+  padding: 10px 14px;
+  background: #131b20;
+}
+.about summary { cursor: pointer; color: var(--text); font-weight: 600; }
+.about-body { margin-top: 8px; }
+.about-body h4 {
+  margin: 12px 0 4px;
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--muted);
+}
+.about-body ul { margin: 0; padding-left: 18px; line-height: 1.6; }
+.about-body li { margin-bottom: 4px; }
+.about-body b { color: var(--text); }
+.about-source { margin: 12px 0 0; }
+.about-source a { color: var(--accent); }
 
 :focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 

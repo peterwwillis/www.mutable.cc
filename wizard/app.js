@@ -73,11 +73,45 @@
   ];
   var MAX_MODEL_CHIPS = 6;
 
+  /* Name of the score the strength filter and the strength sort use. */
+  function strengthName() {
+    var prof = profile();
+    if (prof.length > 1) return 'benchmark mean';
+    return categoryWord(prof[0]);
+  }
+
+  /* Short word for the active benchmark category, used in sentences:
+     "no coding benchmark", "best reasoning score". */
+  function strengthLabel() {
+    if (state.categories.length > 1) return 'benchmark';
+    if (!state.categories.length) return 'generic';
+    return categoryById(state.categories[0]).label.split(' &')[0].toLowerCase();
+  }
+
+  function categoryWord(cat) {
+    if (cat.id === 'coding') return 'coding index';
+    return cat.label.split(' &')[0].toLowerCase() + ' score';
+  }
+
+  /* "no coding benchmark" / "no benchmark in the selected categories" */
+  function missingScore(kind) {
+    if (state.categories.length > 1) {
+      return kind === 'benchmark'
+        ? 'no benchmark in the selected categories'
+        : 'no score in the selected categories';
+    }
+    return 'no ' + strengthLabel() + ' ' + kind;
+  }
+
+  function metricLabel(metric) {
+    if (metric === 'strength') return strengthLabel() + ' score';
+    return METRIC_LABEL[metric];
+  }
+
   var METRIC_LABEL = {
     overall: 'combined score',
     value: 'tokens per $1',
     capacity: 'tokens per month',
-    strength: 'coding index',
     price: 'monthly price'
   };
 
@@ -89,6 +123,7 @@
   });
 
   var state = {
+    categories: [],
     budget: null,
     families: [],
     picked: [],
@@ -129,6 +164,77 @@
     return FAMILY_LABEL[id] || 'Other';
   }
 
+  /* ---------------- benchmark categories ----------------
+   * The wizard judges model strength in the benchmark categories the user
+   * picks. With none picked it uses the generic score (the mean of a model's
+   * category scores). A model's score in a selection is the mean of its
+   * scores in those categories; a category it has no score for is skipped,
+   * never counted as zero. */
+
+  function categoryById(id) {
+    if (id === DATA.generic.id) return DATA.generic;
+    for (var i = 0; i < DATA.categories.length; i++) {
+      if (DATA.categories[i].id === id) return DATA.categories[i];
+    }
+    return null;
+  }
+
+  /* The categories the strength floor, the score displays and the strength
+   * sort use right now. */
+  function profile() {
+    var picked = state.categories.map(categoryById).filter(Boolean);
+    return picked.length ? picked : [DATA.generic];
+  }
+
+  function scoreFromZ(z) {
+    var scale = DATA.scale;
+    return Math.max(0, Math.min(100, scale.mean + scale.step * z));
+  }
+
+  /* A model's score in the active selection. One category uses its own
+   * score (the coding index for coding). Several categories average the
+   * standard scores, so the coding index is comparable with the standardised
+   * categories, and discount a model that is missing some of the selected
+   * categories: without that a model with only a coding score became its own
+   * mean in a Coding + Knowledge selection. */
+  function modelScore(model, prof) {
+    prof = prof || profile();
+    if (prof.length === 1) {
+      return model.scores ? model.scores[prof[0].id] : null;
+    }
+    var zs = [];
+    prof.forEach(function (cat) {
+      var z = model.z ? model.z[cat.id] : null;
+      if (z !== null && z !== undefined) zs.push(z);
+    });
+    if (!zs.length) return null;
+    var total = 0;
+    zs.forEach(function (z) { total += z; });
+    var mean = total / zs.length;
+    var coverage = Math.sqrt(zs.length / prof.length);
+    return scoreFromZ(mean * coverage);
+  }
+
+  function modelTier(model, prof) {
+    prof = prof || profile();
+    var best = 'unranked';
+    prof.forEach(function (cat) {
+      var tier = (model.tiers && model.tiers[cat.id]) || 'unranked';
+      if (TIER_RANK[tier] > TIER_RANK[best]) best = tier;
+    });
+    return best;
+  }
+
+  function isFlashNamed(model) {
+    return model.name.toLowerCase().indexOf(DATA.flash.name_contains) !== -1;
+  }
+
+  /* Strong flash: flash-named AND the strong tier in the active profile. */
+  function isStrongFlash(model, prof) {
+    return isFlashNamed(model) &&
+      TIER_RANK[modelTier(model, prof)] >= TIER_RANK.strong;
+  }
+
   /* ---------------- state <-> url hash ---------------- */
 
   function decodeNames(raw) {
@@ -144,6 +250,7 @@
       var bits = pair.split('=');
       var key = decodeURIComponent(bits[0] || '');
       var val = decodeURIComponent(bits[1] || '');
+      if (key === 'b' && val) state.categories = val.split(',').filter(Boolean);
       if (key === 'c') state.budget = val === '' ? null : Number(val);
       if (key === 'f' && val) state.families = val.split(',').filter(Boolean);
       if (key === 'i' && val) state.picked = decodeNames(val);
@@ -158,6 +265,7 @@
 
   function writeHash() {
     var parts = [];
+    if (state.categories.length) parts.push('b=' + state.categories.join(','));
     if (state.budget !== null) parts.push('c=' + state.budget);
     if (state.families.length) parts.push('f=' + state.families.join(','));
     if (state.picked.length) {
@@ -216,6 +324,38 @@
   function syncBudgetInput() {
     el.budgetInput.value = state.budget === null || isPresetBudget(state.budget)
       ? '' : state.budget;
+  }
+
+  /* Benchmark category chips, above the budget. "Generic" is on when no
+   * category is picked; picking any number of categories is allowed. */
+  function buildCategoryChips() {
+    el.categoryChips.innerHTML = '';
+    el.categoryChips.appendChild(chip(DATA.generic.label,
+      state.categories.length === 0, function () {
+        state.categories = [];
+        refresh();
+      }));
+    DATA.categories.forEach(function (category) {
+      var on = state.categories.indexOf(category.id) !== -1;
+      var button = chip(category.label, on, function () {
+        var index = state.categories.indexOf(category.id);
+        if (index === -1) state.categories.push(category.id);
+        else state.categories.splice(index, 1);
+        refresh();
+      });
+      button.title = category.description;
+      el.categoryChips.appendChild(button);
+    });
+    el.categoryNote.textContent = categoryNote();
+  }
+
+  function categoryNote() {
+    var prof = profile();
+    if (state.categories.length <= 1) {
+      return prof[0].label + ': ' + prof[0].description + '.';
+    }
+    return 'Mean of ' + prof.map(function (cat) { return cat.label; }).join(' + ') +
+      ': a model\u2019s score is the average of its scores in those categories.';
   }
 
   function buildFamilyChips() {
@@ -370,7 +510,8 @@
 
   function modelPickHtml(model, mode) {
     var out = isExcluded(model);
-    var score = model.index !== null ? Number(model.index).toFixed(1) : 'no score';
+    var value = modelScore(model);
+    var score = value !== null ? value.toFixed(1) : 'no score';
     var title = model.plans + ' plan' + (model.plans === 1 ? '' : 's') +
       ' offer this model; output $' +
       (model.outputPrice === null ? '?' : model.outputPrice) + '/Mtok' +
@@ -417,7 +558,7 @@
     el.useChips.innerHTML = inUse.length
       ? groupHtml(inUse)
       : '<p class="picker-empty">No model is in use with these picks. ' +
-        'Picking a family in step 2, or a model below, adds them.</p>';
+        'Picking a family in step 3, or a model below, adds them.</p>';
 
     el.useCount.textContent = inUse.length + ' of ' + DATA.models.length +
       ' models in use' + (bulkActive() ? ' \u00b7 limited by your family and model picks' : '');
@@ -434,10 +575,12 @@
   }
 
   function syncControls() {
+    buildCategoryChips();
     buildBudgetChips();
     buildFamilyChips();
     buildModelPickers();
     buildStrengthChips();
+    fillStrengthHint();
     buildCapacityChips();
     el.sortSelect.value = state.sort;
   }
@@ -460,9 +603,11 @@
   }
 
   function modelMatches(model) {
+    var prof = profile();
     if (!isIncludedByUser(model)) return false;
-    if (state.strength && TIER_RANK[model.tier] < TIER_RANK[state.strength]) return false;
-    if (state.flashOnly && !model.flash) return false;
+    if (state.strength &&
+        TIER_RANK[modelTier(model, prof)] < TIER_RANK[state.strength]) return false;
+    if (state.flashOnly && !isStrongFlash(model, prof)) return false;
     return true;
   }
 
@@ -475,6 +620,17 @@
     return best;
   }
 
+  /* Free models a plan includes on top of its paid lineup (data/plans.json
+     lineup_uncounted -> payload freeModels). */
+  function planFreeModels(plan) {
+    return plan.freeModels || [];
+  }
+
+  /* Plans that cost nothing themselves or include free models. */
+  function planOffersFree(plan) {
+    return plan.cost === 0 || planFreeModels(plan).length > 0;
+  }
+
   function evaluate(plan) {
     var row = {
       plan: plan, matching: [], capacity: null, value: null,
@@ -482,7 +638,8 @@
       shared: false, supply: null
     };
 
-    if (state.budget !== null && plan.cost > state.budget) {
+    if (state.budget !== null && plan.cost > state.budget &&
+        !(state.budget === 0 && planFreeModels(plan).length)) {
       row.reason = 'overBudget';
       return row;
     }
@@ -516,16 +673,20 @@
       return row;
     }
 
-    // Strength is the best coding index in the matching lineup (one scale, so
-    // the chips below the card agree with this number). The tier badge is the
-    // best tier the lineup reaches, because a strong SWE-bench model can be
-    // frontier-tier without topping the index.
-    var scored = row.matching.filter(function (m) { return m.index !== null; });
-    var strongest = bestBy(scored, function (m) { return m.index; });
-    row.strength = strongest ? strongest.index : null;
+    // Strength is the best score in the matching lineup under the active
+    // benchmark profile (one scale, so the chips below the card agree with
+    // this number). The tier badge is the best tier the lineup reaches.
+    var prof = profile();
+    var scored = row.matching.filter(function (m) {
+      return modelScore(m, prof) !== null;
+    });
+    var strongest = bestBy(scored, function (m) { return modelScore(m, prof); });
+    row.strength = strongest ? modelScore(strongest, prof) : null;
     row.strengthModel = strongest ? strongest.name : null;
-    var topTier = bestBy(row.matching, function (m) { return TIER_RANK[m.tier]; });
-    row.tier = topTier ? topTier.tier : plan.tier;
+    var topTier = bestBy(row.matching, function (m) {
+      return TIER_RANK[modelTier(m, prof)];
+    });
+    row.tier = topTier ? modelTier(topTier, prof) : plan.tier;
 
     if (row.capacity !== null) {
       // capacity is already tokens here, so value is tokens per $1 directly
@@ -622,11 +783,12 @@
   }
 
   function notRankedReason(row, metric) {
+    var missing = missingScore('benchmark') + ' for its models';
     if (metric === 'overall') {
-      if (row.strength === null) return 'no coding benchmark for its models';
+      if (row.strength === null) return missing;
       if (row.value === null) return 'no published or convertible capacity';
     }
-    if (metric === 'strength') return 'no coding benchmark for its models';
+    if (metric === 'strength') return missing;
     if (metric === 'capacity') return 'no published or convertible capacity';
     if (metric === 'value') {
       return row.capacity === null
@@ -638,24 +800,39 @@
 
   /* ---------------- rendering ---------------- */
 
+  /* Free models are shown by name so a Free-budget card says what is
+     actually free on a paid plan. */
+  function freeModelsHtml(row) {
+    var names = planFreeModels(row.plan);
+    if (!names.length) return '';
+    return '<div class="models free-models"><span class="free-label">Free models:</span>' +
+      names.map(function (name) {
+        return '<span class="free-model">' + esc(name) + '</span>';
+      }).join('') + '</div>';
+  }
+
   function modelChipsHtml(row) {
+    var prof = profile();
     var list = row.matching.slice().sort(function (a, b) {
-      return ((b.index === null ? -1 : b.index) - (a.index === null ? -1 : a.index)) ||
+      var scoreA = modelScore(a, prof);
+      var scoreB = modelScore(b, prof);
+      return ((scoreB === null ? -1 : scoreB) - (scoreA === null ? -1 : scoreA)) ||
         ((b.capacity || 0) - (a.capacity || 0));
     });
     var showAll = expanded[row.plan.name];
     var shown = showAll ? list : list.slice(0, MAX_MODEL_CHIPS);
     var html = shown.map(function (model) {
       var matched = modelMatches(model);
-      var score = model.index !== null ? Number(model.index).toFixed(1) : null;
+      var value = modelScore(model, prof);
+      var score = value !== null ? value.toFixed(1) : null;
       var bits = ['<b>' + esc(model.name) + '</b>'];
       bits.push(score || 'no score');
       if (model.capacity && !model.sharedCapacity) bits.push(tokens(model.capacity) + '/mo');
       var isSupply = !model.sharedCapacity && model.name === row.capacityModel;
       return '<span class="model' + (matched ? ' match' : '') +
-        (model.flash ? ' flash' : '') + (isSupply ? ' supply' : '') +
+        (isStrongFlash(model, prof) ? ' flash' : '') + (isSupply ? ' supply' : '') +
         (score ? '' : ' unscored') + '" title="' +
-        esc(familyLabel(model.family) + ' \u00b7 ' + TIER_LABEL[model.tier] +
+        esc(familyLabel(model.family) + ' \u00b7 ' + TIER_LABEL[modelTier(model, prof)] +
           (model.outputPrice !== null ? ' \u00b7 output $' + model.outputPrice + '/Mtok' : '') +
           (model.capacity ? ' \u00b7 ' + tokens(model.capacity) + '/mo' : '') +
           (isSupply ? ' \u00b7 this model supplies the allowance' : '')) +
@@ -698,8 +875,8 @@
     metrics.push({
       value: row.strength === null ? 'unscored' : fmtNumber(row.strength),
       label: row.strengthModel
-        ? 'best index \u00b7 ' + row.strengthModel
-        : 'no coding benchmark'
+        ? 'best ' + strengthName() + ' \u00b7 ' + row.strengthModel
+        : missingScore('benchmark')
     });
     return metrics.map(function (metric) {
       return '<div class="metric"><b>' + esc(metric.value) + '</b><span>' +
@@ -715,14 +892,14 @@
     if (metric === 'overall') {
       return isFinite(value) ? value.toFixed(2) + ' ' + METRIC_LABEL.overall : 'no score';
     }
-    if (metric === 'strength') return fmtNumber(value) + ' ' + METRIC_LABEL.strength;
+    if (metric === 'strength') return fmtNumber(value) + ' ' + metricLabel(metric);
     if (value === Number.POSITIVE_INFINITY) {
       return 'free' + (row.capacity === null ? ''
         : ', ' + tokens(row.capacity) + ' a month');
     }
     if (metric === 'capacity') return tokens(value);
     if (metric === 'value') return tokens(value);
-    return fmtInt(value) + ' ' + METRIC_LABEL[metric];
+    return fmtInt(value) + ' ' + metricLabel(metric);
   }
 
   /* Just the number, for a two-value comparison that states the unit once. */
@@ -779,15 +956,15 @@
           isNearTie(winner, loser, metricGetter(metric), metric === 'value')));
     if (tie) {
       if (winner.plan.cost === loser.plan.cost) {
-        return 'the same ' + METRIC_LABEL[metric] + '; ' +
+        return 'the same ' + metricLabel(metric) + '; ' +
           capacityPhrase(winner, loser);
       }
-      return 'the same ' + METRIC_LABEL[metric] + '; ' +
+      return 'the same ' + metricLabel(metric) + '; ' +
         fmtMoney(winner.plan.cost) + ' instead of ' + fmtMoney(loser.plan.cost) +
         ' a month';
     }
     return bareMetric(winner, metric) + ' vs ' + bareMetric(loser, metric) +
-      ' ' + METRIC_LABEL[metric];
+      ' ' + metricLabel(metric);
   }
 
   /* Why this plan holds this position: the number the sort used, what it is
@@ -822,18 +999,20 @@
       parts.push('allowance is a quota shared by the whole plan');
     }
     if (row.strengthModel) {
-      parts.push('best index on <b>' + esc(row.strengthModel) + '</b>');
+      parts.push('best ' + strengthLabel() + ' on <b>' +
+        esc(row.strengthModel) + '</b>');
     }
     if (!parts.length) return '';
     return '<p class="rank-why">Numbers come from: ' + parts.join('; ') + '.</p>';
   }
 
-  /* A plan can get its allowance from a model that has no coding benchmark at
-   * all. Say so, because then the headline number is not a coding number. */
+  /* A plan can get its allowance from a model that has no benchmark score in
+   * the active categories. Say so, because then the headline number is not a
+   * benchmark number. */
   function unscoredSupplyWarning(row) {
-    if (!row.supply || row.shared || row.supply.index !== null) return '';
+    if (!row.supply || row.shared || modelScore(row.supply) !== null) return '';
     var line = 'The allowance comes from ' + row.supply.name +
-      ', which has no coding score';
+      ', which has ' + missingScore('score');
     if (state.strength === null) {
       line += '. Raise the strength floor to keep such models out of the count';
     }
@@ -845,8 +1024,8 @@
   function splitModelNoteHtml(row) {
     if (row.shared || !row.capacityModel || !row.strengthModel) return '';
     if (row.capacityModel === row.strengthModel) return '';
-    return '<p class="caveat">Allowance and best index come from different ' +
-      'models: no single model here gives both.</p>';
+    return '<p class="caveat">Allowance and best ' + strengthLabel() +
+      ' come from different models: no single model here gives both.</p>';
   }
 
   function planBadgesHtml(row) {
@@ -873,6 +1052,11 @@
     }
     if (plan.lineupPartial) {
       badges.push('<span class="badge warn">lineup may be incomplete</span>');
+    }
+    if (planFreeModels(plan).length) {
+      var count = planFreeModels(plan).length;
+      badges.push('<span class="badge free">' + count +
+        ' free model' + (count === 1 ? '' : 's') + '</span>');
     }
     return '<div class="badges">' + badges.join('') + '</div>';
   }
@@ -911,11 +1095,23 @@
       body.join('<br>') + '</p></details>';
   }
 
-  function planCardHtml(row, index, ranked, metric) {
+  /* A plan that cannot rank by the active metric still gets a card when
+   * nothing can rank: the reader sees the plan and the reason instead of an
+   * empty list (the Free budget used to show no plan at all). */
+  function notRankedWhyHtml(row, metric) {
+    return '<p class="position-why"><b>Not ranked</b> \u2014 ' +
+      esc(notRankedReason(row, metric)) +
+      (row.capacity !== null ? ' \u00b7 ' + tokens(row.capacity) + '/mo' : '') +
+      (row.strength !== null ? ' \u00b7 best ' + esc(strengthName()) + ' '
+        + fmtNumber(row.strength) : '') +
+      '.</p>';
+  }
+
+  function planCardHtml(row, index, ranked, metric, unranked) {
     var plan = row.plan;
-    var isTop = index === 0;
-    return '<li class="plan' + (isTop ? ' top' : '') + '">' +
-      '<div class="rank">' + (index + 1) + '</div>' +
+    var isTop = !unranked && index === 0;
+    return '<li class="plan' + (isTop ? ' top' : '') + (unranked ? ' unranked-card' : '') + '">' +
+      '<div class="rank">' + (unranked ? '\u2013' : (index + 1)) + '</div>' +
       '<div>' +
         '<div class="title-row">' +
           '<h3>' + esc(plan.name) + '</h3>' +
@@ -923,10 +1119,12 @@
           '<span class="cost">' + (plan.cost === 0 ? 'Free'
             : fmtMoney(plan.cost) + '<small>/mo</small>') + '</span>' +
         '</div>' +
-        positionWhyHtml(row, index, ranked, metric) +
+        (unranked ? notRankedWhyHtml(row, metric)
+          : positionWhyHtml(row, index, ranked, metric)) +
         '<div class="metrics">' + metricsHtml(row) + '</div>' +
         planBadgesHtml(row) +
         (row.matching.length ? '<div class="models">' + modelChipsHtml(row) + '</div>' : '') +
+        freeModelsHtml(row) +
         provenanceHtml(row) +
         unscoredSupplyWarning(row) +
         splitModelNoteHtml(row) +
@@ -943,10 +1141,12 @@
       '<strong>' + esc(row.plan.name) + '</strong>' +
       '<p>' + esc(notRankedReason(row, metric)) +
       (row.capacity !== null ? ' \u00b7 ' + tokens(row.capacity) + '/mo' : '') +
-      (row.strength !== null ? ' \u00b7 best index ' + fmtNumber(row.strength) : '') +
+      (row.strength !== null ? ' \u00b7 best ' + strengthLabel() + ' '
+        + fmtNumber(row.strength) : '') +
       '</p>' +
       (row.matching.length
         ? '<div class="models">' + modelChipsHtml(row) + '</div>' : '') +
+      freeModelsHtml(row) +
       '</div>';
   }
 
@@ -959,7 +1159,7 @@
     }).join('');
     return '<details class="unranked-block"' + (forceOpen ? ' open' : '') + '>' +
       '<summary>Not ranked by this metric (' + rows.length +
-      '): no capacity or no coding benchmark</summary>' + items +
+      '): no capacity or ' + esc(missingScore('benchmark')) + '</summary>' + items +
       '</details>';
   }
 
@@ -985,8 +1185,12 @@
 
   function describeQuery() {
     var parts = [];
+    parts.push(state.categories.length
+      ? 'benchmarks: ' + profile().map(function (cat) { return cat.label; }).join(' + ')
+      : 'any benchmark (generic)');
     parts.push(state.budget === null ? 'Any budget'
-      : state.budget === 0 ? 'Free plans' : 'Up to ' + fmtMoney(state.budget) + ' a month');
+      : state.budget === 0 ? 'Free plans and free models'
+      : 'Up to ' + fmtMoney(state.budget) + ' a month');
     if (state.families.length) {
       parts.push('using ' + state.families.map(familyLabel).join(' or '));
     }
@@ -1027,6 +1231,18 @@
     return null;
   }
 
+  /* Nothing ranks: list every matching plan, cheapest first, each card
+   * carrying its own reason. */
+  function fallbackCardsHtml(rows, metric) {
+    return rows.slice().sort(function (a, b) {
+      return (a.plan.cost - b.plan.cost) ||
+        ((b.capacity || 0) - (a.capacity || 0)) ||
+        a.plan.name.localeCompare(b.plan.name);
+    }).map(function (row, index, list) {
+      return planCardHtml(row, index, list, metric, true);
+    }).join('');
+  }
+
   function emptyStateHtml(included) {
     if (!included.length) {
       return 'No plan matches all of these filters. Relax the budget or the ' +
@@ -1034,7 +1250,7 @@
     }
     var suggestion = suggestedSort(included);
     return 'None of the ' + included.length + ' matching plans can be ranked by ' +
-      'this metric. They are listed under the results.' +
+      'this metric. They are listed below, cheapest first, with the reason.' +
       (suggestion
         ? '<button type="button" class="empty-action" data-sort="' +
           suggestion.option.value + '">Rank by ' +
@@ -1065,12 +1281,25 @@
       unranked.length + ' not ranked',
       excluded.length + ' hidden by filters'
     ].join(' \u00b7 ') + ' \u00b7 ' + sortOption().label;
+    var noRank = !ranked.length && unranked.length > 0;
+    /* Free plans are mostly without a published quota, so under the Free
+     * budget the "Not ranked" block would hide half of them. When every
+     * matching plan is free or includes free models, list all of them as
+     * cards instead. */
+    var allFree = included.length > 0 && included.every(function (row) {
+      return planOffersFree(row.plan);
+    });
+    var extraCards = (noRank || allFree) && unranked.length
+      ? fallbackCardsHtml(unranked, metric) : '';
     el.planList.innerHTML = ranked.length
       ? ranked.map(function (row, index) {
           return planCardHtml(row, index, ranked, metric);
-        }).join('')
-      : '<li class="empty">' + emptyStateHtml(included) + '</li>';
-    el.unranked.innerHTML = renderUnranked(unranked, metric, ranked.length === 0);
+        }).join('') + extraCards
+      : '<li class="empty">' + emptyStateHtml(included) + '</li>' +
+        (noRank ? fallbackCardsHtml(unranked, metric) : '');
+    // the cards above already list these plans with their reason
+    el.unranked.innerHTML = noRank || allFree
+      ? '' : renderUnranked(unranked, metric, false);
     el.hidden.textContent = hiddenNoteHtml(excluded);
     writeHash();
   }
@@ -1161,9 +1390,9 @@
 
     el.reset.addEventListener('click', function () {
       state = {
-        budget: null, families: [], picked: [], excluded: [], strength: null,
-        flashOnly: false, minCapacity: null, publishedOnly: false,
-        sort: 'overall'
+        categories: [], budget: null, families: [], picked: [], excluded: [],
+        strength: null, flashOnly: false, minCapacity: null,
+        publishedOnly: false, sort: 'overall'
       };
       expanded = {};
       el.budgetInput.value = '';
@@ -1178,9 +1407,10 @@
   }
 
   function cacheElements() {
-    ['controls', 'budget-chips', 'budget-input', 'family-chips', 'use-search',
+    ['controls', 'category-chips', 'category-note', 'budget-chips',
+      'budget-input', 'family-chips', 'use-search',
       'use-all', 'use-chips', 'use-count', 'leave-chips', 'leave-count',
-      'leave-clear', 'strength-chips',
+      'leave-clear', 'strength-chips', 'strength-hint',
       'flash-only', 'capacity-chips', 'published-only', 'sort-select',
       'query', 'count', 'plan-list', 'unranked', 'hidden', 'reset',
       'data-warnings', 'data-warning-count', 'data-warning-toggle',
@@ -1191,25 +1421,18 @@
       });
   }
 
-  /* The legend states the tier floors and the request size. They come from the
-     payload so the page cannot drift from data/assumptions.json. */
-  function fillLegend() {
-    var order = ['frontier', 'strong', 'capable'];
-    var tiers = order.map(function (name) { return DATA.tiers[name]; });
-    var text = function (key, suffix) {
-      return tiers.map(function (tier) {
-        return tier[key] === null ? null : tier[key] + (suffix || '');
-      }).filter(Boolean).join(' / ');
-    };
-    var set = function (id, value) {
-      var node = document.getElementById(id);
-      if (node && value) node.textContent = value;
-    };
-    set('legend-index', text('coding_index'));
-    set('legend-swe', text('swe_verified', '%'));
-    set('legend-terminal', text('terminal_bench', '%'));
-    set('legend-request-tokens',
-        DATA.benchmarkRequestTokens.toLocaleString('en-US'));
+  /* The strength hint states the tier rule of the active benchmark profile and
+     the request size. Both come from the payload, so the page cannot drift
+     from data/assumptions.json. */
+  function fillStrengthHint() {
+    var rules = profile().map(function (cat) { return cat.legend; }).join('; ');
+    el.strengthHint.textContent = 'A model reaches a tier when: ' + rules +
+      '. The chosen tier is a floor: weaker models are ignored, including when ' +
+      'working out capacity and value.';
+    var node = document.getElementById('legend-request-tokens');
+    if (node) {
+      node.textContent = DATA.benchmarkRequestTokens.toLocaleString('en-US');
+    }
   }
 
   /* Generation-time data audit: every gap the build could not fill, shown
@@ -1234,6 +1457,35 @@
     }
   }
 
+  /* The "How this picker scores and sorts" box quotes the same numbers as the
+     payload: the score scale, the tier floors, the coding rule and the
+     request size. */
+  function fillAbout() {
+    var set = function (id, value) {
+      var node = document.getElementById(id);
+      if (node && value !== null && value !== undefined) {
+        node.textContent = value;
+      }
+    };
+    var scale = DATA.scale;
+    if (scale) {
+      set('about-scale', scale.mean + ' + ' + scale.step + ' \u00d7 z');
+    }
+    var floors = DATA.generic ? DATA.generic.floors : null;
+    if (floors) {
+      set('about-floor-frontier', floors.frontier);
+      set('about-floor-strong', floors.strong);
+      set('about-floor-capable', floors.capable);
+    }
+    var coding = null;
+    DATA.categories.forEach(function (cat) {
+      if (cat.id === 'coding') coding = cat;
+    });
+    if (coding) set('about-coding-rule', coding.legend);
+    set('about-request-tokens',
+        DATA.benchmarkRequestTokens.toLocaleString('en-US'));
+  }
+
   function fillAssumptions() {
     var list = document.getElementById('assumption-list');
     list.innerHTML = DATA.assumptions.map(function (line) {
@@ -1245,8 +1497,8 @@
 
   function init() {
     cacheElements();
-    fillLegend();
     fillDataWarnings();
+    fillAbout();
     readHash();
     // A shared link can name a model that the data no longer has; drop it so
     // the pickers and the filter cannot disagree.

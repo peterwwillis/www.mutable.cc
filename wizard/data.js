@@ -27,13 +27,6 @@ window.WIZARD_DATA = {
    "kind": "no-benchmark",
    "provider": "",
    "plan": "",
-   "model": "Claude Haiku 5.5",
-   "detail": "evidence D, no measured or estimated coding score; used by: OpenCode Go, OpenCode Go"
-  },
-  {
-   "kind": "no-benchmark",
-   "provider": "",
-   "plan": "",
    "model": "Dola Seed 2.0",
    "detail": "evidence D, no measured or estimated coding score; unused"
   },
@@ -41,50 +34,8 @@ window.WIZARD_DATA = {
    "kind": "no-benchmark",
    "provider": "",
    "plan": "",
-   "model": "GLM-5",
-   "detail": "evidence D, no measured or estimated coding score; used by: Alibaba Cloud Studio Pro"
-  },
-  {
-   "kind": "no-benchmark",
-   "provider": "",
-   "plan": "",
-   "model": "GPT-6.2 Astra",
-   "detail": "evidence D, no measured or estimated coding score; used by: ChatGPT Plus, ChatGPT Pro $100, ChatGPT Pro $200"
-  },
-  {
-   "kind": "no-benchmark",
-   "provider": "",
-   "plan": "",
-   "model": "GPT-6.2 Sol",
-   "detail": "evidence D, no measured or estimated coding score; used by: ChatGPT Plus, ChatGPT Pro $100, ChatGPT Pro $200"
-  },
-  {
-   "kind": "no-benchmark",
-   "provider": "",
-   "plan": "",
-   "model": "GPT-6.3 Astra",
-   "detail": "evidence D, no measured or estimated coding score; used by: ChatGPT Plus, ChatGPT Pro $100, ChatGPT Pro $200"
-  },
-  {
-   "kind": "no-benchmark",
-   "provider": "",
-   "plan": "",
    "model": "GPT-OSS 20B",
    "detail": "evidence D, no measured or estimated coding score; used by: Regolo Boost, Regolo Boost, Regolo Core, Regolo Core, Regolo Pro, Regolo Pro, Regolo Scale, Regolo Scale"
-  },
-  {
-   "kind": "no-benchmark",
-   "provider": "",
-   "plan": "",
-   "model": "Gemini 4 Argon",
-   "detail": "evidence D, no measured or estimated coding score; used by: OpenCode Go, OpenCode Go"
-  },
-  {
-   "kind": "no-benchmark",
-   "provider": "",
-   "plan": "",
-   "model": "Grok 4.7",
-   "detail": "evidence D, no measured or estimated coding score; used by: OpenCode Go, OpenCode Go"
   },
   {
    "kind": "no-benchmark",
@@ -113,20 +64,6 @@ window.WIZARD_DATA = {
    "plan": "",
    "model": "LongCat 2.5",
    "detail": "evidence D, no measured or estimated coding score; used by: OpenCode Go, OpenCode Go"
-  },
-  {
-   "kind": "no-benchmark",
-   "provider": "",
-   "plan": "",
-   "model": "MiniMax M2.5",
-   "detail": "evidence D, no measured or estimated coding score; used by: Alibaba Cloud Studio Pro"
-  },
-  {
-   "kind": "no-benchmark",
-   "provider": "",
-   "plan": "",
-   "model": "MiniMax M4",
-   "detail": "evidence D, no measured or estimated coding score; used by: MiniMax Build, MiniMax Explore, MiniMax Go, MiniMax Scale, OpenCode Go, OpenCode Go"
   },
   {
    "kind": "no-benchmark",
@@ -181,13 +118,6 @@ window.WIZARD_DATA = {
    "kind": "no-benchmark",
    "provider": "",
    "plan": "",
-   "model": "Qwen4 Max",
-   "detail": "evidence D, no measured or estimated coding score; used by: OpenCode Go, OpenCode Go"
-  },
-  {
-   "kind": "no-benchmark",
-   "provider": "",
-   "plan": "",
    "model": "Seed-Code",
    "detail": "evidence D, no measured or estimated coding score; used by: BytePlus Lite, BytePlus Pro"
   },
@@ -204,20 +134,6 @@ window.WIZARD_DATA = {
    "plan": "",
    "model": "Step 5",
    "detail": "evidence D, no measured or estimated coding score; used by: OpenCode Go, OpenCode Go, StepFun Flash Max, StepFun Flash Mini, StepFun Flash Plus, StepFun Flash Pro"
-  },
-  {
-   "kind": "no-benchmark",
-   "provider": "",
-   "plan": "",
-   "model": "Step 5 Preview",
-   "detail": "evidence D, no measured or estimated coding score; used by: StepFun Flash Max, StepFun Flash Mini, StepFun Flash Plus, StepFun Flash Pro"
-  },
-  {
-   "kind": "no-lineup",
-   "provider": "anthropic",
-   "plan": "Claude Free",
-   "model": "",
-   "detail": "lineup not published (Free tier: variable usage of older Claude models; no published quota; no Claude Code); model comparison impossible for this plan"
   },
   {
    "kind": "no-lineup",
@@ -266,7 +182,7 @@ window.WIZARD_DATA = {
    "provider": "github-copilot",
    "plan": "GitHub Copilot Free",
    "model": "",
-   "detail": "lineup not published (Free tier: 50 chat/agent requests plus 2,000 completions per month); model comparison impossible for this plan"
+   "detail": "lineup not published (Free tier: 50 chat/agent requests plus 2,000 completions per month; GitHub docs (retrieved 2026-12-19): Copilot Free has auto model selection only, no fixed model lineup (auto picks across families subject to plan restrictions)); model comparison impossible for this plan"
   },
   {
    "kind": "no-lineup",
@@ -298,27 +214,6 @@ window.WIZARD_DATA = {
   },
   {
    "kind": "no-lineup",
-   "provider": "openrouter",
-   "plan": "OpenRouter Free",
-   "model": "",
-   "detail": "lineup not published (Free tier: 50 free-model requests/day (1,000/day with $10 lifetime credits); free-model variants only); model comparison impossible for this plan"
-  },
-  {
-   "kind": "no-lineup",
-   "provider": "openrouter",
-   "plan": "OpenRouter Free ($10+ credits)",
-   "model": "",
-   "detail": "lineup not published (no basis); model comparison impossible for this plan"
-  },
-  {
-   "kind": "no-lineup",
-   "provider": "routing-run",
-   "plan": "routing.run Basic",
-   "model": "",
-   "detail": "lineup not published (routing.run pricing page (retrieved 2026-12-15): 29 models from 12 labs at 30-80% under list; the exact catalog is at api.routing.run/v1/pricing); model comparison impossible for this plan"
-  },
-  {
-   "kind": "no-lineup",
    "provider": "standard-compute",
    "plan": "Standard Compute Economy",
    "model": "",
@@ -337,6 +232,20 @@ window.WIZARD_DATA = {
    "plan": "Standard Compute Standard",
    "model": "",
    "detail": "lineup not published (no basis); model comparison impossible for this plan"
+  },
+  {
+   "kind": "no-model-rate-limit",
+   "provider": "anthropic",
+   "plan": "Claude Free",
+   "model": "Claude Haiku 5.5",
+   "detail": "in the lineup but the plan publishes no limit for it"
+  },
+  {
+   "kind": "no-model-rate-limit",
+   "provider": "anthropic",
+   "plan": "Claude Free",
+   "model": "Claude Sonnet 5.5",
+   "detail": "in the lineup but the plan publishes no limit for it"
   },
   {
    "kind": "no-model-rate-limit",
@@ -886,13 +795,6 @@ window.WIZARD_DATA = {
   },
   {
    "kind": "no-rate-limit",
-   "provider": "routing-run",
-   "plan": "routing.run Basic",
-   "model": "",
-   "detail": "quota basis 'variable_usage' publishes no numeric allowance; not comparable on capacity"
-  },
-  {
-   "kind": "no-rate-limit",
    "provider": "standard-compute",
    "plan": "Standard Compute Economy",
    "model": "",
@@ -948,12 +850,85 @@ window.WIZARD_DATA = {
   "name_contains": "flash",
   "min_tier": "strong"
  },
+ "categories": [
+  {
+   "id": "coding",
+   "label": "Coding",
+   "description": "Writing, editing and repairing real code (coding index; also SWE-bench Verified or Terminal-Bench)",
+   "floors": {
+    "frontier": 74,
+    "strong": 63,
+    "capable": 50
+   },
+   "legend": "coding index \u2265 74 / 63 / 50, SWE-bench Verified \u2265 95% / 85% / 75%, or Terminal-Bench \u2265 60%"
+  },
+  {
+   "id": "reasoning",
+   "label": "Reasoning",
+   "description": "Problem solving that cannot be answered from memory: decision theory, conceptual arguments, chess and mystery puzzles, trick questions, ARC-AGI-2",
+   "floors": {
+    "frontier": 62,
+    "strong": 53,
+    "capable": 46
+   },
+   "legend": "reasoning score \u2265 62 / 53 / 46"
+  },
+  {
+   "id": "math",
+   "label": "Math",
+   "description": "Competition and research mathematics: mock AIME, FrontierMath tiers 1-4, Lean proof writing",
+   "floors": {
+    "frontier": 62,
+    "strong": 53,
+    "capable": 46
+   },
+   "legend": "math score \u2265 62 / 53 / 46"
+  },
+  {
+   "id": "knowledge",
+   "label": "Knowledge",
+   "description": "Graduate-level science questions (GPQA Diamond) and short-form factual accuracy (SimpleQA Verified)",
+   "floors": {
+    "frontier": 62,
+    "strong": 53,
+    "capable": 46
+   },
+   "legend": "knowledge score \u2265 62 / 53 / 46"
+  },
+  {
+   "id": "agentic",
+   "label": "Agentic & tool use",
+   "description": "Multi-step tasks in a simulated environment: professional workflows, floor plans from photos, a 3D maze game",
+   "floors": {
+    "frontier": 62,
+    "strong": 53,
+    "capable": 46
+   },
+   "legend": "agentic & tool use score \u2265 62 / 53 / 46"
+  }
+ ],
+ "generic": {
+  "id": "overall",
+  "label": "Generic",
+  "description": "mean of the model's standardised category scores",
+  "floors": {
+   "frontier": 62,
+   "strong": 53,
+   "capable": 46
+  },
+  "legend": "generic score \u2265 62 / 53 / 46 (the mean of the model's category scores)"
+ },
+ "scale": {
+  "mean": 50,
+  "step": 15,
+  "evidence": 1
+ },
  "families": [
   {
    "id": "glm",
    "label": "Z.ai GLM",
-   "models": 53,
-   "plans": 20
+   "models": 55,
+   "plans": 22
   },
   {
    "id": "openai",
@@ -994,8 +969,8 @@ window.WIZARD_DATA = {
   {
    "id": "claude",
    "label": "Anthropic Claude",
-   "models": 10,
-   "plans": 4
+   "models": 12,
+   "plans": 5
   },
   {
    "id": "llama",
@@ -1006,8 +981,8 @@ window.WIZARD_DATA = {
   {
    "id": "google",
    "label": "Google",
-   "models": 5,
-   "plans": 5
+   "models": 7,
+   "plans": 7
   },
   {
    "id": "apertus",
@@ -1072,74 +1047,234 @@ window.WIZARD_DATA = {
  ],
  "models": [
   {
-   "name": "Claude Opus 5.5",
-   "family": "claude",
-   "tier": "frontier",
-   "index": 84.6,
-   "swe": null,
-   "outputPrice": 20.0,
-   "flash": false,
-   "plans": 3
-  },
-  {
    "name": "Claude Fable 5.2",
    "family": "claude",
    "tier": "frontier",
-   "index": 84.4,
+   "index": 84.5,
    "swe": null,
    "outputPrice": 40.0,
    "flash": false,
+   "scores": {
+    "coding": 84.5,
+    "reasoning": 70.4,
+    "math": 66.0,
+    "knowledge": 68.0,
+    "agentic": 69.8,
+    "overall": 68.4
+   },
+   "z": {
+    "coding": 1.7771898467278324,
+    "reasoning": 1.3620367610526147,
+    "math": 1.06800894720952,
+    "knowledge": 1.1998919393070313,
+    "agentic": 1.3196530176659174
+   },
+   "tiers": {
+    "coding": "frontier",
+    "reasoning": "frontier",
+    "math": "frontier",
+    "knowledge": "frontier",
+    "agentic": "frontier",
+    "overall": "frontier"
+   },
+   "plans": 3
+  },
+  {
+   "name": "Claude Opus 5.5",
+   "family": "claude",
+   "tier": "frontier",
+   "index": 83.2,
+   "swe": null,
+   "outputPrice": 20.0,
+   "flash": false,
+   "scores": {
+    "coding": 83.2,
+    "reasoning": 66.3,
+    "math": 64.8,
+    "knowledge": 59.2,
+    "agentic": 59.1,
+    "overall": 63.6
+   },
+   "z": {
+    "coding": 1.6854519382342539,
+    "reasoning": 1.084401012838495,
+    "math": 0.98650431336399,
+    "knowledge": 0.6157113013694521,
+    "agentic": 0.6091252353206791
+   },
+   "tiers": {
+    "coding": "frontier",
+    "reasoning": "frontier",
+    "math": "frontier",
+    "knowledge": "strong",
+    "agentic": "strong",
+    "overall": "frontier"
+   },
    "plans": 3
   },
   {
    "name": "Claude Sonnet 5.5",
    "family": "claude",
    "tier": "frontier",
-   "index": 81.6,
+   "index": 80.0,
    "swe": null,
    "outputPrice": 10.0,
    "flash": false,
-   "plans": 3
+   "scores": {
+    "coding": 80.0,
+    "reasoning": 62.2,
+    "math": 62.8,
+    "knowledge": 52.6,
+    "agentic": 53.4,
+    "overall": 59.7
+   },
+   "z": {
+    "coding": 1.4596355480962135,
+    "reasoning": 0.8149596808476519,
+    "math": 0.8530797146757821,
+    "knowledge": 0.1709153376715036,
+    "agentic": 0.22765340377596635
+   },
+   "tiers": {
+    "coding": "frontier",
+    "reasoning": "frontier",
+    "math": "frontier",
+    "knowledge": "capable",
+    "agentic": "strong",
+    "overall": "strong"
+   },
+   "plans": 4
   },
   {
    "name": "GPT-6 Astra",
    "family": "openai",
    "tier": "frontier",
-   "index": 81.0,
+   "index": 79.6,
    "swe": null,
    "outputPrice": 50.0,
    "flash": false,
+   "scores": {
+    "coding": 79.6,
+    "reasoning": 67.2,
+    "math": 65.4,
+    "knowledge": 62.5,
+    "agentic": 61.9,
+    "overall": 64.3
+   },
+   "z": {
+    "coding": 1.431408499328958,
+    "reasoning": 1.1443319961014344,
+    "math": 1.0293863395986558,
+    "knowledge": 0.8353568901770907,
+    "agentic": 0.7905603246305557
+   },
+   "tiers": {
+    "coding": "frontier",
+    "reasoning": "frontier",
+    "math": "frontier",
+    "knowledge": "frontier",
+    "agentic": "strong",
+    "overall": "frontier"
+   },
    "plans": 3
   },
   {
    "name": "GPT-6.1 Sol",
    "family": "openai",
    "tier": "frontier",
-   "index": 76.6,
+   "index": 75.5,
    "swe": null,
    "outputPrice": 10.0,
    "flash": false,
+   "scores": {
+    "coding": 75.5,
+    "reasoning": 65.2,
+    "math": 65.7,
+    "knowledge": 61.8,
+    "agentic": 53.1,
+    "overall": 61.5
+   },
+   "z": {
+    "coding": 1.1420812494645944,
+    "reasoning": 1.01441934454552,
+    "math": 1.0465088911293028,
+    "knowledge": 0.7858878383564053,
+    "agentic": 0.20517358873250233
+   },
+   "tiers": {
+    "coding": "frontier",
+    "reasoning": "frontier",
+    "math": "frontier",
+    "knowledge": "strong",
+    "agentic": "strong",
+    "overall": "strong"
+   },
    "plans": 3
+  },
+  {
+   "name": "Gemini 4 Argon",
+   "family": "google",
+   "tier": "frontier",
+   "index": 74.5,
+   "swe": null,
+   "outputPrice": 20.0,
+   "flash": false,
+   "scores": {
+    "coding": 74.5,
+    "reasoning": 64.3,
+    "math": 61.9,
+    "knowledge": 62.9,
+    "agentic": 65.3,
+    "overall": 62.9
+   },
+   "z": {
+    "coding": 1.071513627546457,
+    "reasoning": 0.9500792053593582,
+    "math": 0.7933796504731381,
+    "knowledge": 0.8608748003973312,
+    "agentic": 1.021146421037119
+   },
+   "tiers": {
+    "coding": "frontier",
+    "reasoning": "frontier",
+    "math": "strong",
+    "knowledge": "frontier",
+    "agentic": "frontier",
+    "overall": "frontier"
+   },
+   "plans": 1
   },
   {
    "name": "Kimi K3.1 Pro",
    "family": "kimi",
    "tier": "frontier",
-   "index": 75.1,
+   "index": 71.5,
    "swe": null,
    "outputPrice": 8.1,
    "flash": false,
+   "scores": {
+    "coding": 71.5,
+    "reasoning": 58.3,
+    "math": 63.1,
+    "knowledge": null,
+    "agentic": 49.6,
+    "overall": 57.6
+   },
+   "z": {
+    "coding": 0.8598107617920443,
+    "reasoning": 0.5518286641600344,
+    "math": 0.8762818514575217,
+    "agentic": -0.028899725695525992
+   },
+   "tiers": {
+    "coding": "frontier",
+    "reasoning": "strong",
+    "math": "frontier",
+    "knowledge": "unranked",
+    "agentic": "capable",
+    "overall": "strong"
+   },
    "plans": 11
-  },
-  {
-   "name": "GPT-6.1 Terra",
-   "family": "openai",
-   "tier": "frontier",
-   "index": 74.3,
-   "swe": null,
-   "outputPrice": 5.0,
-   "flash": false,
-   "plans": 3
   },
   {
    "name": "GLM-5.3",
@@ -1149,7 +1284,30 @@ window.WIZARD_DATA = {
    "swe": 95.4,
    "outputPrice": 1.4,
    "flash": false,
-   "plans": 17
+   "scores": {
+    "coding": 65.7,
+    "reasoning": 50.6,
+    "math": 47.0,
+    "knowledge": 48.8,
+    "agentic": 50.1,
+    "overall": 50.6
+   },
+   "z": {
+    "coding": 0.45051855466684665,
+    "reasoning": 0.037861899743713914,
+    "math": -0.1988885588825331,
+    "knowledge": -0.08256693414310605,
+    "agentic": 0.005527267964504337
+   },
+   "tiers": {
+    "coding": "frontier",
+    "reasoning": "capable",
+    "math": "capable",
+    "knowledge": "capable",
+    "agentic": "capable",
+    "overall": "capable"
+   },
+   "plans": 19
   },
   {
    "name": "DeepSeek V4 Pro",
@@ -1159,6 +1317,28 @@ window.WIZARD_DATA = {
    "swe": 96.4,
    "outputPrice": 1.5791,
    "flash": false,
+   "scores": {
+    "coding": 51.9,
+    "reasoning": 43.9,
+    "math": 37.1,
+    "knowledge": 50.3,
+    "agentic": null,
+    "overall": 44.1
+   },
+   "z": {
+    "coding": -0.5233146278034518,
+    "reasoning": -0.4071902139289871,
+    "math": -0.8580369262703016,
+    "knowledge": 0.01763646979400776
+   },
+   "tiers": {
+    "coding": "frontier",
+    "reasoning": "budget",
+    "math": "budget",
+    "knowledge": "capable",
+    "agentic": "unranked",
+    "overall": "budget"
+   },
    "plans": 9
   },
   {
@@ -1169,17 +1349,119 @@ window.WIZARD_DATA = {
    "swe": null,
    "outputPrice": null,
    "flash": false,
+   "scores": {
+    "coding": null,
+    "reasoning": null,
+    "math": null,
+    "knowledge": null,
+    "agentic": null,
+    "overall": null
+   },
+   "z": {},
+   "tiers": {
+    "coding": "frontier",
+    "reasoning": "unranked",
+    "math": "unranked",
+    "knowledge": "unranked",
+    "agentic": "unranked",
+    "overall": "unranked"
+   },
    "plans": 3
   },
   {
    "name": "Qwen3.8-27B",
    "family": "qwen",
    "tier": "strong",
-   "index": 72.2,
+   "index": 73.9,
    "swe": 86.0,
    "outputPrice": 1.96,
    "flash": false,
+   "scores": {
+    "coding": 73.9,
+    "reasoning": 42.5,
+    "math": 43.7,
+    "knowledge": 37.4,
+    "agentic": 41.0,
+    "overall": 46.3
+   },
+   "z": {
+    "coding": 1.0291730543955748,
+    "reasoning": -0.5003492603853991,
+    "math": -0.4220028688554114,
+    "knowledge": -0.8379766580192688,
+    "agentic": -0.6017492502906133
+   },
+   "tiers": {
+    "coding": "strong",
+    "reasoning": "budget",
+    "math": "budget",
+    "knowledge": "budget",
+    "agentic": "budget",
+    "overall": "capable"
+   },
    "plans": 12
+  },
+  {
+   "name": "GPT-6.1 Terra",
+   "family": "openai",
+   "tier": "strong",
+   "index": 71.8,
+   "swe": null,
+   "outputPrice": 5.0,
+   "flash": false,
+   "scores": {
+    "coding": 71.8,
+    "reasoning": 61.5,
+    "math": 62.1,
+    "knowledge": 55.7,
+    "agentic": 54.5,
+    "overall": 58.6
+   },
+   "z": {
+    "coding": 0.8809810483674854,
+    "reasoning": 0.7658836255120618,
+    "math": 0.809728932673785,
+    "knowledge": 0.3798123248885177,
+    "agentic": 0.29893715736990395
+   },
+   "tiers": {
+    "coding": "strong",
+    "reasoning": "strong",
+    "math": "frontier",
+    "knowledge": "strong",
+    "agentic": "strong",
+    "overall": "strong"
+   },
+   "plans": 3
+  },
+  {
+   "name": "DeepSeek V4.1 Flash 1214",
+   "family": "deepseek",
+   "tier": "strong",
+   "index": 71.0,
+   "swe": null,
+   "outputPrice": 0.6,
+   "flash": true,
+   "scores": {
+    "coding": 71.0,
+    "reasoning": null,
+    "math": null,
+    "knowledge": null,
+    "agentic": null,
+    "overall": 58.7
+   },
+   "z": {
+    "coding": 0.8245269508329754
+   },
+   "tiers": {
+    "coding": "strong",
+    "reasoning": "unranked",
+    "math": "unranked",
+    "knowledge": "unranked",
+    "agentic": "unranked",
+    "overall": "strong"
+   },
+   "plans": 1
   },
   {
    "name": "GPT-6 Sol",
@@ -1189,7 +1471,59 @@ window.WIZARD_DATA = {
    "swe": null,
    "outputPrice": 10.0,
    "flash": false,
+   "scores": {
+    "coding": 67.5,
+    "reasoning": 59.9,
+    "math": 62.2,
+    "knowledge": 56.9,
+    "agentic": 45.2,
+    "overall": 56.0
+   },
+   "z": {
+    "coding": 0.577540274119494,
+    "reasoning": 0.6576747256936054,
+    "math": 0.8161781993368036,
+    "knowledge": 0.45680361304511363,
+    "agentic": -0.3202173743861483
+   },
+   "tiers": {
+    "coding": "strong",
+    "reasoning": "strong",
+    "math": "frontier",
+    "knowledge": "strong",
+    "agentic": "budget",
+    "overall": "strong"
+   },
    "plans": 3
+  },
+  {
+   "name": "MiniMax M4",
+   "family": "minimax",
+   "tier": "strong",
+   "index": 67.0,
+   "swe": null,
+   "outputPrice": 3.1,
+   "flash": false,
+   "scores": {
+    "coding": 67.0,
+    "reasoning": null,
+    "math": null,
+    "knowledge": null,
+    "agentic": null,
+    "overall": 55.8
+   },
+   "z": {
+    "coding": 0.5422564631604253
+   },
+   "tiers": {
+    "coding": "strong",
+    "reasoning": "unranked",
+    "math": "unranked",
+    "knowledge": "unranked",
+    "agentic": "unranked",
+    "overall": "strong"
+   },
+   "plans": 5
   },
   {
    "name": "GPT-5.5",
@@ -1199,27 +1533,128 @@ window.WIZARD_DATA = {
    "swe": null,
    "outputPrice": 30.0,
    "flash": false,
+   "scores": {
+    "coding": 66.9,
+    "reasoning": 58.7,
+    "math": 53.9,
+    "knowledge": 56.2,
+    "agentic": 48.0,
+    "overall": 54.5
+   },
+   "z": {
+    "coding": 0.5351997009686119,
+    "reasoning": 0.5804010024569869,
+    "math": 0.2580159168378226,
+    "knowledge": 0.41012528535190773,
+    "agentic": -0.1354617769019859
+   },
+   "tiers": {
+    "coding": "strong",
+    "reasoning": "strong",
+    "math": "strong",
+    "knowledge": "strong",
+    "agentic": "capable",
+    "overall": "strong"
+   },
    "plans": 3
   },
   {
-   "name": "GLM-5.4",
-   "family": "glm",
+   "name": "Qwen4 Max",
+   "family": "qwen",
    "tier": "strong",
-   "index": 64.3,
+   "index": 65.3,
    "swe": null,
-   "outputPrice": 4.4,
+   "outputPrice": 4.2749999999999995,
    "flash": false,
-   "plans": 10
+   "scores": {
+    "coding": 65.3,
+    "reasoning": 47.4,
+    "math": 53.8,
+    "knowledge": 54.5,
+    "agentic": 57.4,
+    "overall": 53.5
+   },
+   "z": {
+    "coding": 0.42229150589959125,
+    "reasoning": -0.17384524882884478,
+    "math": 0.252190138562849,
+    "knowledge": 0.2991198802284603,
+    "agentic": 0.4914126843790721
+   },
+   "tiers": {
+    "coding": "strong",
+    "reasoning": "capable",
+    "math": "strong",
+    "knowledge": "strong",
+    "agentic": "strong",
+    "overall": "strong"
+   },
+   "plans": 1
   },
   {
    "name": "Qwen3.8 Max",
    "family": "qwen",
    "tier": "strong",
-   "index": 64.1,
+   "index": 64.8,
    "swe": 85.6,
    "outputPrice": 6.0,
    "flash": false,
+   "scores": {
+    "coding": 64.8,
+    "reasoning": 47.5,
+    "math": 47.9,
+    "knowledge": 51.5,
+    "agentic": null,
+    "overall": 50.6
+   },
+   "z": {
+    "coding": 0.38700769494052245,
+    "reasoning": -0.16636194882958383,
+    "math": -0.1379527184366946,
+    "knowledge": 0.09850032101011998
+   },
+   "tiers": {
+    "coding": "strong",
+    "reasoning": "capable",
+    "math": "capable",
+    "knowledge": "capable",
+    "agentic": "unranked",
+    "overall": "capable"
+   },
    "plans": 6
+  },
+  {
+   "name": "Claude Haiku 5.5",
+   "family": "claude",
+   "tier": "strong",
+   "index": 63.6,
+   "swe": null,
+   "outputPrice": 0.5,
+   "flash": false,
+   "scores": {
+    "coding": 63.6,
+    "reasoning": 51.8,
+    "math": 55.3,
+    "knowledge": 42.4,
+    "agentic": 44.6,
+    "overall": 49.7
+   },
+   "z": {
+    "coding": 0.3023265486387577,
+    "reasoning": 0.12174010182182284,
+    "math": 0.3516034323871154,
+    "knowledge": -0.5077158493921751,
+    "agentic": -0.36320670990375503
+   },
+   "tiers": {
+    "coding": "strong",
+    "reasoning": "capable",
+    "math": "strong",
+    "knowledge": "budget",
+    "agentic": "budget",
+    "overall": "capable"
+   },
+   "plans": 2
   },
   {
    "name": "GLM-5.1",
@@ -1229,6 +1664,29 @@ window.WIZARD_DATA = {
    "swe": 76.4,
    "outputPrice": 2.9524,
    "flash": false,
+   "scores": {
+    "coding": 63.5,
+    "reasoning": 39.4,
+    "math": 38.8,
+    "knowledge": 46.0,
+    "agentic": 39.5,
+    "overall": 44.2
+   },
+   "z": {
+    "coding": 0.29526978644694385,
+    "reasoning": -0.7038792595810831,
+    "math": -0.7489313090890846,
+    "knowledge": -0.26851192911559657,
+    "agentic": -0.700806161452969
+   },
+   "tiers": {
+    "coding": "strong",
+    "reasoning": "budget",
+    "math": "budget",
+    "knowledge": "capable",
+    "agentic": "budget",
+    "overall": "budget"
+   },
    "plans": 2
   },
   {
@@ -1239,46 +1697,95 @@ window.WIZARD_DATA = {
    "swe": 76.2,
    "outputPrice": 3.41,
    "flash": false,
+   "scores": {
+    "coding": 63.4,
+    "reasoning": 43.4,
+    "math": 41.8,
+    "knowledge": 46.6,
+    "agentic": 24.3,
+    "overall": 42.8
+   },
+   "z": {
+    "coding": 0.28821302425512996,
+    "reasoning": -0.4406521896304549,
+    "math": -0.5496448816546067,
+    "knowledge": -0.2234417148302428,
+    "agentic": -1.7154738891130368
+   },
+   "tiers": {
+    "coding": "strong",
+    "reasoning": "budget",
+    "math": "budget",
+    "knowledge": "capable",
+    "agentic": "budget",
+    "overall": "budget"
+   },
    "plans": 1
-  },
-  {
-   "name": "DeepSeek V4.1 Flash 1214",
-   "family": "deepseek",
-   "tier": "strong",
-   "index": 63.0,
-   "swe": null,
-   "outputPrice": 0.6,
-   "flash": true,
-   "plans": 1
-  },
-  {
-   "name": "DeepSeek V4.1 Flash-1017",
-   "family": "deepseek",
-   "tier": "strong",
-   "index": 63.0,
-   "swe": null,
-   "outputPrice": 0.25,
-   "flash": true,
-   "plans": 8
   },
   {
    "name": "Kimi K3",
    "family": "kimi",
    "tier": "strong",
-   "index": 58.2,
+   "index": 59.1,
    "swe": 93.3,
    "outputPrice": 15.9,
    "flash": false,
+   "scores": {
+    "coding": 59.1,
+    "reasoning": 49.0,
+    "math": 53.5,
+    "knowledge": 52.9,
+    "agentic": 42.4,
+    "overall": 49.6
+   },
+   "z": {
+    "coding": -0.015227749992861294,
+    "reasoning": -0.06599298131927021,
+    "math": 0.23320776419588246,
+    "knowledge": 0.195173974999827,
+    "agentic": -0.5098427776315532
+   },
+   "tiers": {
+    "coding": "strong",
+    "reasoning": "capable",
+    "math": "strong",
+    "knowledge": "capable",
+    "agentic": "budget",
+    "overall": "capable"
+   },
    "plans": 13
   },
   {
    "name": "GLM-5.3-Flash",
    "family": "glm",
    "tier": "strong",
-   "index": 54.0,
+   "index": 52.9,
    "swe": 92.0,
    "outputPrice": 0.24,
    "flash": true,
+   "scores": {
+    "coding": 52.9,
+    "reasoning": 41.0,
+    "math": 40.8,
+    "knowledge": 52.7,
+    "agentic": 47.5,
+    "overall": 45.5
+   },
+   "z": {
+    "coding": -0.4527470058853143,
+    "reasoning": -0.5983382261376676,
+    "math": -0.6144180229900583,
+    "knowledge": 0.1817496537827371,
+    "agentic": -0.16543241558876964
+   },
+   "tiers": {
+    "coding": "strong",
+    "reasoning": "budget",
+    "math": "budget",
+    "knowledge": "capable",
+    "agentic": "capable",
+    "overall": "budget"
+   },
    "plans": 13
   },
   {
@@ -1289,6 +1796,29 @@ window.WIZARD_DATA = {
    "swe": 93.0,
    "outputPrice": 1.2,
    "flash": false,
+   "scores": {
+    "coding": 48.6,
+    "reasoning": 46.2,
+    "math": 55.1,
+    "knowledge": 49.0,
+    "agentic": 37.6,
+    "overall": 45.7
+   },
+   "z": {
+    "coding": -0.7561877801333056,
+    "reasoning": -0.25191962938092566,
+    "math": 0.3382772159873699,
+    "knowledge": -0.06336347059392752,
+    "agentic": -0.8248025942580665
+   },
+   "tiers": {
+    "coding": "strong",
+    "reasoning": "capable",
+    "math": "strong",
+    "knowledge": "capable",
+    "agentic": "budget",
+    "overall": "budget"
+   },
    "plans": 1
   },
   {
@@ -1299,16 +1829,55 @@ window.WIZARD_DATA = {
    "swe": 88.8,
    "outputPrice": 0.18,
    "flash": true,
+   "scores": {
+    "coding": 43.4,
+    "reasoning": 41.8,
+    "math": null,
+    "knowledge": null,
+    "agentic": null,
+    "overall": 39.8
+   },
+   "z": {
+    "coding": -1.123139414107621,
+    "reasoning": -0.5453115518168884
+   },
+   "tiers": {
+    "coding": "strong",
+    "reasoning": "budget",
+    "math": "unranked",
+    "knowledge": "unranked",
+    "agentic": "unranked",
+    "overall": "budget"
+   },
    "plans": 2
   },
   {
    "name": "Hy4 flash",
    "family": "hunyuan",
    "tier": "strong",
-   "index": 43.4,
+   "index": 41.3,
    "swe": 88.8,
    "outputPrice": 0.28099999999999997,
    "flash": true,
+   "scores": {
+    "coding": 41.3,
+    "reasoning": null,
+    "math": null,
+    "knowledge": null,
+    "agentic": null,
+    "overall": 36.5
+   },
+   "z": {
+    "coding": -1.27133142013571
+   },
+   "tiers": {
+    "coding": "strong",
+    "reasoning": "unranked",
+    "math": "unranked",
+    "knowledge": "unranked",
+    "agentic": "unranked",
+    "overall": "budget"
+   },
    "plans": 1
   },
   {
@@ -1319,7 +1888,63 @@ window.WIZARD_DATA = {
    "swe": null,
    "outputPrice": 15.0,
    "flash": false,
+   "scores": {
+    "coding": 61.9,
+    "reasoning": 54.3,
+    "math": 52.3,
+    "knowledge": 51.1,
+    "agentic": 43.2,
+    "overall": 50.7
+   },
+   "z": {
+    "coding": 0.18236159137792365,
+    "reasoning": 0.28780420263366707,
+    "math": 0.1525996392468839,
+    "knowledge": 0.07611594802946905,
+    "agentic": -0.45654433963949315
+   },
+   "tiers": {
+    "coding": "capable",
+    "reasoning": "strong",
+    "math": "capable",
+    "knowledge": "capable",
+    "agentic": "budget",
+    "overall": "capable"
+   },
    "plans": 3
+  },
+  {
+   "name": "GLM-5.4",
+   "family": "glm",
+   "tier": "capable",
+   "index": 61.2,
+   "swe": null,
+   "outputPrice": 4.4,
+   "flash": false,
+   "scores": {
+    "coding": 61.2,
+    "reasoning": 49.7,
+    "math": 48.9,
+    "knowledge": 47.2,
+    "agentic": 53.7,
+    "overall": 50.3
+   },
+   "z": {
+    "coding": 0.13296425603522766,
+    "reasoning": -0.016954897860394093,
+    "math": -0.07545036815051072,
+    "knowledge": -0.1841183279520774,
+    "agentic": 0.24846997617178807
+   },
+   "tiers": {
+    "coding": "capable",
+    "reasoning": "capable",
+    "math": "capable",
+    "knowledge": "capable",
+    "agentic": "strong",
+    "overall": "capable"
+   },
+   "plans": 10
   },
   {
    "name": "Hy4",
@@ -1329,17 +1954,95 @@ window.WIZARD_DATA = {
    "swe": null,
    "outputPrice": 1.2505,
    "flash": false,
+   "scores": {
+    "coding": 60.7,
+    "reasoning": 51.3,
+    "math": 57.3,
+    "knowledge": 55.8,
+    "agentic": null,
+    "overall": 53.6
+   },
+   "z": {
+    "coding": 0.09768044507615889,
+    "reasoning": 0.08503288125626499,
+    "math": 0.48883168056637605,
+    "knowledge": 0.38808975288719155
+   },
+   "tiers": {
+    "coding": "capable",
+    "reasoning": "capable",
+    "math": "strong",
+    "knowledge": "strong",
+    "agentic": "unranked",
+    "overall": "strong"
+   },
    "plans": 2
   },
   {
    "name": "GLM-5.2",
    "family": "glm",
    "tier": "capable",
-   "index": 59.7,
+   "index": 59.8,
    "swe": 82.8,
    "outputPrice": 5.800000000000001,
    "flash": false,
+   "scores": {
+    "coding": 59.8,
+    "reasoning": 42.9,
+    "math": 43.1,
+    "knowledge": 46.9,
+    "agentic": 42.4,
+    "overall": 45.6
+   },
+   "z": {
+    "coding": 0.03416958534983469,
+    "reasoning": -0.4753194567196611,
+    "math": -0.4603737372633346,
+    "knowledge": -0.20911599110032775,
+    "agentic": -0.507351782695317
+   },
+   "tiers": {
+    "coding": "capable",
+    "reasoning": "budget",
+    "math": "budget",
+    "knowledge": "capable",
+    "agentic": "budget",
+    "overall": "budget"
+   },
    "plans": 7
+  },
+  {
+   "name": "DeepSeek V4.1 Flash-1017",
+   "family": "deepseek",
+   "tier": "capable",
+   "index": 59.5,
+   "swe": null,
+   "outputPrice": 0.25,
+   "flash": false,
+   "scores": {
+    "coding": 59.5,
+    "reasoning": 54.1,
+    "math": 50.5,
+    "knowledge": 50.2,
+    "agentic": 50.5,
+    "overall": 51.0
+   },
+   "z": {
+    "coding": 0.012999298774393627,
+    "reasoning": 0.2726455561704283,
+    "math": 0.03517548021544428,
+    "knowledge": 0.014496905150593091,
+    "agentic": 0.030138179627125703
+   },
+   "tiers": {
+    "coding": "capable",
+    "reasoning": "strong",
+    "math": "capable",
+    "knowledge": "capable",
+    "agentic": "capable",
+    "overall": "capable"
+   },
+   "plans": 8
   },
   {
    "name": "Qwen3.6 Plus",
@@ -1349,6 +2052,28 @@ window.WIZARD_DATA = {
    "swe": 73.4,
    "outputPrice": 1.95,
    "flash": false,
+   "scores": {
+    "coding": 59.0,
+    "reasoning": 38.4,
+    "math": 40.0,
+    "knowledge": 48.8,
+    "agentic": null,
+    "overall": 44.8
+   },
+   "z": {
+    "coding": -0.02228451218467515,
+    "reasoning": -0.7729826047355282,
+    "math": -0.6674031529281994,
+    "knowledge": -0.08095279333142849
+   },
+   "tiers": {
+    "coding": "capable",
+    "reasoning": "budget",
+    "math": "budget",
+    "knowledge": "capable",
+    "agentic": "unranked",
+    "overall": "budget"
+   },
    "plans": 1
   },
   {
@@ -1359,7 +2084,62 @@ window.WIZARD_DATA = {
    "swe": null,
    "outputPrice": 0.8808,
    "flash": false,
+   "scores": {
+    "coding": 59.0,
+    "reasoning": 43.2,
+    "math": 38.7,
+    "knowledge": 51.1,
+    "agentic": null,
+    "overall": 46.1
+   },
+   "z": {
+    "coding": -0.02228451218467515,
+    "reasoning": -0.45616870157090755,
+    "math": -0.754056078982788,
+    "knowledge": 0.07246228026632023
+   },
+   "tiers": {
+    "coding": "capable",
+    "reasoning": "budget",
+    "math": "budget",
+    "knowledge": "capable",
+    "agentic": "unranked",
+    "overall": "capable"
+   },
    "plans": 2
+  },
+  {
+   "name": "Grok 4.7",
+   "family": "xai",
+   "tier": "capable",
+   "index": 56.7,
+   "swe": null,
+   "outputPrice": 6.0,
+   "flash": false,
+   "scores": {
+    "coding": 56.7,
+    "reasoning": 51.4,
+    "math": 41.4,
+    "knowledge": 54.6,
+    "agentic": 48.2,
+    "overall": 48.7
+   },
+   "z": {
+    "coding": -0.1845900425963913,
+    "reasoning": 0.09524667793598895,
+    "math": -0.5746351434746888,
+    "knowledge": 0.30648084844732665,
+    "agentic": -0.11765756515634294
+   },
+   "tiers": {
+    "coding": "capable",
+    "reasoning": "capable",
+    "math": "budget",
+    "knowledge": "strong",
+    "agentic": "capable",
+    "overall": "capable"
+   },
+   "plans": 1
   },
   {
    "name": "Kimi K2.7 Code",
@@ -1369,17 +2149,62 @@ window.WIZARD_DATA = {
    "swe": 78.2,
    "outputPrice": 3.5,
    "flash": false,
+   "scores": {
+    "coding": 56.5,
+    "reasoning": 38.8,
+    "math": 41.3,
+    "knowledge": 46.0,
+    "agentic": 37.3,
+    "overall": 42.8
+   },
+   "z": {
+    "coding": -0.19870356698001904,
+    "reasoning": -0.749859988232074,
+    "math": -0.5812011474631987,
+    "knowledge": -0.2667677265359216,
+    "agentic": -0.8492711498018646
+   },
+   "tiers": {
+    "coding": "capable",
+    "reasoning": "budget",
+    "math": "budget",
+    "knowledge": "capable",
+    "agentic": "budget",
+    "overall": "budget"
+   },
    "plans": 1
   },
   {
-   "name": "MiMo-V2.6-Pro",
-   "family": "mimo",
+   "name": "GLM-5",
+   "family": "glm",
    "tier": "capable",
-   "index": 55.9,
+   "index": 56.3,
    "swe": null,
-   "outputPrice": 0.87,
+   "outputPrice": 3.1999999999999997,
    "flash": false,
-   "plans": 2
+   "scores": {
+    "coding": 56.3,
+    "reasoning": 32.6,
+    "math": 46.6,
+    "knowledge": 51.0,
+    "agentic": null,
+    "overall": 44.9
+   },
+   "z": {
+    "coding": -0.21281709136364674,
+    "reasoning": -1.1577481067752364,
+    "math": -0.22437652465505645,
+    "knowledge": 0.06771065533082343
+   },
+   "tiers": {
+    "coding": "capable",
+    "reasoning": "budget",
+    "math": "capable",
+    "knowledge": "capable",
+    "agentic": "unranked",
+    "overall": "budget"
+   },
+   "plans": 1
   },
   {
    "name": "Kimi K2.5",
@@ -1389,17 +2214,59 @@ window.WIZARD_DATA = {
    "swe": 70.0,
    "outputPrice": 2.5,
    "flash": false,
+   "scores": {
+    "coding": 55.5,
+    "reasoning": 31.7,
+    "math": null,
+    "knowledge": 40.7,
+    "agentic": null,
+    "overall": 40.9
+   },
+   "z": {
+    "coding": -0.2692711888981566,
+    "reasoning": -1.2206615774497669,
+    "knowledge": -0.6208046570992002
+   },
+   "tiers": {
+    "coding": "capable",
+    "reasoning": "budget",
+    "math": "unranked",
+    "knowledge": "budget",
+    "agentic": "unranked",
+    "overall": "budget"
+   },
    "plans": 3
   },
   {
-   "name": "GPT-6 Luna",
-   "family": "openai",
+   "name": "MiniMax M2.5",
+   "family": "minimax",
    "tier": "capable",
-   "index": 51.1,
+   "index": 55.2,
    "swe": null,
-   "outputPrice": 0.5,
+   "outputPrice": 1.2,
    "flash": false,
-   "plans": 2
+   "scores": {
+    "coding": 55.2,
+    "reasoning": 28.4,
+    "math": 34.7,
+    "knowledge": null,
+    "agentic": null,
+    "overall": 38.1
+   },
+   "z": {
+    "coding": -0.29044147547359767,
+    "reasoning": -1.4366923986040154,
+    "math": -1.019900764669306
+   },
+   "tiers": {
+    "coding": "capable",
+    "reasoning": "budget",
+    "math": "budget",
+    "knowledge": "unranked",
+    "agentic": "unranked",
+    "overall": "budget"
+   },
+   "plans": 1
   },
   {
    "name": "GPT-6.1 Luna",
@@ -1409,17 +2276,57 @@ window.WIZARD_DATA = {
    "swe": null,
    "outputPrice": 1.2,
    "flash": false,
+   "scores": {
+    "coding": 51.1,
+    "reasoning": null,
+    "math": null,
+    "knowledge": null,
+    "agentic": null,
+    "overall": 43.9
+   },
+   "z": {
+    "coding": -0.5797687253379618
+   },
+   "tiers": {
+    "coding": "capable",
+    "reasoning": "unranked",
+    "math": "unranked",
+    "knowledge": "unranked",
+    "agentic": "unranked",
+    "overall": "budget"
+   },
    "plans": 3
   },
   {
-   "name": "MiniMax M3.1 Flash",
-   "family": "minimax",
+   "name": "MiMo-V2.6-Pro",
+   "family": "mimo",
    "tier": "capable",
-   "index": 50.9,
+   "index": 51.1,
    "swe": null,
-   "outputPrice": 0.6,
+   "outputPrice": 0.87,
    "flash": false,
-   "plans": 6
+   "scores": {
+    "coding": 51.1,
+    "reasoning": null,
+    "math": 56.3,
+    "knowledge": null,
+    "agentic": 48.6,
+    "overall": 48.9
+   },
+   "z": {
+    "coding": -0.5797687253379618,
+    "math": 0.41858259928897723,
+    "agentic": -0.09344939093475957
+   },
+   "tiers": {
+    "coding": "capable",
+    "reasoning": "unranked",
+    "math": "strong",
+    "knowledge": "unranked",
+    "agentic": "capable",
+    "overall": "capable"
+   },
+   "plans": 2
   },
   {
    "name": "DeepSeek V4.1 Flash",
@@ -1429,6 +2336,29 @@ window.WIZARD_DATA = {
    "swe": null,
    "outputPrice": 0.48,
    "flash": false,
+   "scores": {
+    "coding": 50.3,
+    "reasoning": 52.4,
+    "math": 48.0,
+    "knowledge": 49.0,
+    "agentic": 38.5,
+    "overall": 46.1
+   },
+   "z": {
+    "coding": -0.636222822872472,
+    "reasoning": 0.15910591716426395,
+    "math": -0.13067471284860652,
+    "knowledge": -0.06971926205304606,
+    "agentic": -0.7637913080252278
+   },
+   "tiers": {
+    "coding": "capable",
+    "reasoning": "capable",
+    "math": "capable",
+    "knowledge": "capable",
+    "agentic": "budget",
+    "overall": "capable"
+   },
    "plans": 12
   },
   {
@@ -1439,7 +2369,122 @@ window.WIZARD_DATA = {
    "swe": 75.0,
    "outputPrice": 1.2,
    "flash": false,
+   "scores": {
+    "coding": 29.3,
+    "reasoning": 36.1,
+    "math": 39.5,
+    "knowledge": 53.2,
+    "agentic": 37.3,
+    "overall": 38.0
+   },
+   "z": {
+    "coding": -2.1181428831533604,
+    "reasoning": -0.9258791298407246,
+    "math": -0.6981040222853936,
+    "knowledge": 0.21501102833121197,
+    "agentic": -0.8447722107609889
+   },
+   "tiers": {
+    "coding": "capable",
+    "reasoning": "budget",
+    "math": "budget",
+    "knowledge": "strong",
+    "agentic": "budget",
+    "overall": "budget"
+   },
    "plans": 7
+  },
+  {
+   "name": "Step 5 Preview",
+   "family": "stepfun",
+   "tier": "budget",
+   "index": 49.7,
+   "swe": null,
+   "outputPrice": null,
+   "flash": false,
+   "scores": {
+    "coding": 49.7,
+    "reasoning": null,
+    "math": 47.1,
+    "knowledge": null,
+    "agentic": null,
+    "overall": 44.7
+   },
+   "z": {
+    "coding": -0.6785633960233541,
+    "math": -0.19168307026908227
+   },
+   "tiers": {
+    "coding": "budget",
+    "reasoning": "unranked",
+    "math": "capable",
+    "knowledge": "unranked",
+    "agentic": "unranked",
+    "overall": "budget"
+   },
+   "plans": 4
+  },
+  {
+   "name": "GPT-6 Luna",
+   "family": "openai",
+   "tier": "budget",
+   "index": 48.9,
+   "swe": null,
+   "outputPrice": 0.5,
+   "flash": false,
+   "scores": {
+    "coding": 48.9,
+    "reasoning": 46.2,
+    "math": 54.5,
+    "knowledge": 48.7,
+    "agentic": 40.2,
+    "overall": 46.1
+   },
+   "z": {
+    "coding": -0.7350174935578645,
+    "reasoning": -0.25571430674765994,
+    "math": 0.29667607529113926,
+    "knowledge": -0.08448254327883584,
+    "agentic": -0.6522665971971288
+   },
+   "tiers": {
+    "coding": "budget",
+    "reasoning": "capable",
+    "math": "strong",
+    "knowledge": "capable",
+    "agentic": "budget",
+    "overall": "capable"
+   },
+   "plans": 2
+  },
+  {
+   "name": "MiniMax M3.1 Flash",
+   "family": "minimax",
+   "tier": "budget",
+   "index": 47.7,
+   "swe": null,
+   "outputPrice": 0.6,
+   "flash": false,
+   "scores": {
+    "coding": 47.7,
+    "reasoning": null,
+    "math": null,
+    "knowledge": null,
+    "agentic": null,
+    "overall": 41.3
+   },
+   "z": {
+    "coding": -0.8196986398596293
+   },
+   "tiers": {
+    "coding": "budget",
+    "reasoning": "unranked",
+    "math": "unranked",
+    "knowledge": "unranked",
+    "agentic": "unranked",
+    "overall": "budget"
+   },
+   "plans": 6
   },
   {
    "name": "MiMo-V2.6-Flash",
@@ -1449,6 +2494,26 @@ window.WIZARD_DATA = {
    "swe": null,
    "outputPrice": 0.28,
    "flash": false,
+   "scores": {
+    "coding": 46.6,
+    "reasoning": null,
+    "math": 54.0,
+    "knowledge": null,
+    "agentic": null,
+    "overall": 46.1
+   },
+   "z": {
+    "coding": -0.8973230239695807,
+    "math": 0.2660161818994623
+   },
+   "tiers": {
+    "coding": "budget",
+    "reasoning": "unranked",
+    "math": "strong",
+    "knowledge": "unranked",
+    "agentic": "unranked",
+    "overall": "capable"
+   },
    "plans": 2
   },
   {
@@ -1459,6 +2524,25 @@ window.WIZARD_DATA = {
    "swe": null,
    "outputPrice": 0.4,
    "flash": false,
+   "scores": {
+    "coding": 45.0,
+    "reasoning": null,
+    "math": null,
+    "knowledge": null,
+    "agentic": null,
+    "overall": 39.3
+   },
+   "z": {
+    "coding": -1.010231219038601
+   },
+   "tiers": {
+    "coding": "budget",
+    "reasoning": "unranked",
+    "math": "unranked",
+    "knowledge": "unranked",
+    "agentic": "unranked",
+    "overall": "budget"
+   },
    "plans": 4
   },
   {
@@ -1469,6 +2553,28 @@ window.WIZARD_DATA = {
    "swe": null,
    "outputPrice": 4.5,
    "flash": false,
+   "scores": {
+    "coding": 32.1,
+    "reasoning": 36.8,
+    "math": 38.4,
+    "knowledge": 43.2,
+    "agentic": null,
+    "overall": 36.5
+   },
+   "z": {
+    "coding": -1.9205535417825752,
+    "reasoning": -0.8802432195639708,
+    "math": -0.771921238254781,
+    "knowledge": -0.45497717116007663
+   },
+   "tiers": {
+    "coding": "budget",
+    "reasoning": "budget",
+    "math": "budget",
+    "knowledge": "budget",
+    "agentic": "unranked",
+    "overall": "budget"
+   },
    "plans": 3
   },
   {
@@ -1479,7 +2585,29 @@ window.WIZARD_DATA = {
    "swe": null,
    "outputPrice": 0.4,
    "flash": false,
-   "plans": 4
+   "scores": {
+    "coding": 21.9,
+    "reasoning": 45.1,
+    "math": 43.6,
+    "knowledge": 42.5,
+    "agentic": null,
+    "overall": 36.9
+   },
+   "z": {
+    "coding": -2.6403432853475786,
+    "reasoning": -0.32369195686076296,
+    "math": -0.42764035755863006,
+    "knowledge": -0.5024843369287434
+   },
+   "tiers": {
+    "coding": "budget",
+    "reasoning": "budget",
+    "math": "budget",
+    "knowledge": "budget",
+    "agentic": "unranked",
+    "overall": "budget"
+   },
+   "plans": 6
   },
   {
    "name": "GLM-4.7-Flash",
@@ -1489,6 +2617,26 @@ window.WIZARD_DATA = {
    "swe": 59.2,
    "outputPrice": 0.39999999999999997,
    "flash": false,
+   "scores": {
+    "coding": null,
+    "reasoning": null,
+    "math": 21.6,
+    "knowledge": 20.6,
+    "agentic": null,
+    "overall": 26.4
+   },
+   "z": {
+    "math": -1.8929602275948394,
+    "knowledge": -1.9612331921261352
+   },
+   "tiers": {
+    "coding": "budget",
+    "reasoning": "unranked",
+    "math": "budget",
+    "knowledge": "budget",
+    "agentic": "unranked",
+    "overall": "budget"
+   },
    "plans": 3
   },
   {
@@ -1499,6 +2647,28 @@ window.WIZARD_DATA = {
    "swe": 62.4,
    "outputPrice": 0.36,
    "flash": false,
+   "scores": {
+    "coding": null,
+    "reasoning": 28.0,
+    "math": 50.7,
+    "knowledge": 42.5,
+    "agentic": 14.9,
+    "overall": 35.7
+   },
+   "z": {
+    "reasoning": -1.46554241367008,
+    "math": 0.04563065636610858,
+    "knowledge": -0.5024843369287434,
+    "agentic": -2.3429189113725726
+   },
+   "tiers": {
+    "coding": "budget",
+    "reasoning": "budget",
+    "math": "capable",
+    "knowledge": "budget",
+    "agentic": "budget",
+    "overall": "budget"
+   },
    "plans": 13
   },
   {
@@ -1509,6 +2679,23 @@ window.WIZARD_DATA = {
    "swe": null,
    "outputPrice": null,
    "flash": false,
+   "scores": {
+    "coding": null,
+    "reasoning": null,
+    "math": null,
+    "knowledge": null,
+    "agentic": null,
+    "overall": null
+   },
+   "z": {},
+   "tiers": {
+    "coding": "unranked",
+    "reasoning": "unranked",
+    "math": "unranked",
+    "knowledge": "unranked",
+    "agentic": "unranked",
+    "overall": "unranked"
+   },
    "plans": 4
   },
   {
@@ -1519,27 +2706,24 @@ window.WIZARD_DATA = {
    "swe": null,
    "outputPrice": null,
    "flash": false,
+   "scores": {
+    "coding": null,
+    "reasoning": null,
+    "math": null,
+    "knowledge": null,
+    "agentic": null,
+    "overall": null
+   },
+   "z": {},
+   "tiers": {
+    "coding": "unranked",
+    "reasoning": "unranked",
+    "math": "unranked",
+    "knowledge": "unranked",
+    "agentic": "unranked",
+    "overall": "unranked"
+   },
    "plans": 4
-  },
-  {
-   "name": "Claude Haiku 5.5",
-   "family": "claude",
-   "tier": "unranked",
-   "index": null,
-   "swe": null,
-   "outputPrice": 0.5,
-   "flash": false,
-   "plans": 1
-  },
-  {
-   "name": "GLM-5",
-   "family": "glm",
-   "tier": "unranked",
-   "index": null,
-   "swe": null,
-   "outputPrice": 3.1999999999999997,
-   "flash": false,
-   "plans": 1
   },
   {
    "name": "GPT-OSS 20B",
@@ -1549,27 +2733,28 @@ window.WIZARD_DATA = {
    "swe": null,
    "outputPrice": 0.13,
    "flash": false,
+   "scores": {
+    "coding": null,
+    "reasoning": 27.3,
+    "math": 33.3,
+    "knowledge": 21.2,
+    "agentic": null,
+    "overall": 30.3
+   },
+   "z": {
+    "reasoning": -1.5165050919234244,
+    "math": -1.1102427814885412,
+    "knowledge": -1.9184685677066677
+   },
+   "tiers": {
+    "coding": "unranked",
+    "reasoning": "budget",
+    "math": "budget",
+    "knowledge": "budget",
+    "agentic": "unranked",
+    "overall": "budget"
+   },
    "plans": 4
-  },
-  {
-   "name": "Gemini 4 Argon",
-   "family": "google",
-   "tier": "unranked",
-   "index": null,
-   "swe": null,
-   "outputPrice": 20.0,
-   "flash": false,
-   "plans": 1
-  },
-  {
-   "name": "Grok 4.7",
-   "family": "xai",
-   "tier": "unranked",
-   "index": null,
-   "swe": null,
-   "outputPrice": 6.0,
-   "flash": false,
-   "plans": 1
   },
   {
    "name": "Llama 3.1 70B",
@@ -1579,6 +2764,27 @@ window.WIZARD_DATA = {
    "swe": null,
    "outputPrice": 0.72,
    "flash": false,
+   "scores": {
+    "coding": null,
+    "reasoning": 22.9,
+    "math": 11.9,
+    "knowledge": 19.9,
+    "agentic": null,
+    "overall": 22.5
+   },
+   "z": {
+    "reasoning": -1.8064956921903643,
+    "math": -2.542190977465955,
+    "knowledge": -2.0039978165456027
+   },
+   "tiers": {
+    "coding": "unranked",
+    "reasoning": "budget",
+    "math": "budget",
+    "knowledge": "budget",
+    "agentic": "unranked",
+    "overall": "budget"
+   },
    "plans": 5
   },
   {
@@ -1589,6 +2795,27 @@ window.WIZARD_DATA = {
    "swe": null,
    "outputPrice": 0.08,
    "flash": false,
+   "scores": {
+    "coding": null,
+    "reasoning": 14.1,
+    "math": 11.0,
+    "knowledge": 7.7,
+    "agentic": null,
+    "overall": 16.2
+   },
+   "z": {
+    "reasoning": -2.390952965060755,
+    "math": -2.599832959931147,
+    "knowledge": -2.821277305450982
+   },
+   "tiers": {
+    "coding": "unranked",
+    "reasoning": "budget",
+    "math": "budget",
+    "knowledge": "budget",
+    "agentic": "unranked",
+    "overall": "budget"
+   },
    "plans": 5
   },
   {
@@ -1599,27 +2826,24 @@ window.WIZARD_DATA = {
    "swe": null,
    "outputPrice": 1.2,
    "flash": false,
+   "scores": {
+    "coding": null,
+    "reasoning": null,
+    "math": null,
+    "knowledge": null,
+    "agentic": null,
+    "overall": null
+   },
+   "z": {},
+   "tiers": {
+    "coding": "unranked",
+    "reasoning": "unranked",
+    "math": "unranked",
+    "knowledge": "unranked",
+    "agentic": "unranked",
+    "overall": "unranked"
+   },
    "plans": 1
-  },
-  {
-   "name": "MiniMax M2.5",
-   "family": "minimax",
-   "tier": "unranked",
-   "index": null,
-   "swe": null,
-   "outputPrice": 1.2,
-   "flash": false,
-   "plans": 1
-  },
-  {
-   "name": "MiniMax M4",
-   "family": "minimax",
-   "tier": "unranked",
-   "index": null,
-   "swe": null,
-   "outputPrice": 3.1,
-   "flash": false,
-   "plans": 5
   },
   {
    "name": "Mistral Small 4 119B",
@@ -1629,6 +2853,25 @@ window.WIZARD_DATA = {
    "swe": null,
    "outputPrice": null,
    "flash": false,
+   "scores": {
+    "coding": null,
+    "reasoning": 31.3,
+    "math": null,
+    "knowledge": null,
+    "agentic": null,
+    "overall": 36.8
+   },
+   "z": {
+    "reasoning": -1.2491143786431569
+   },
+   "tiers": {
+    "coding": "unranked",
+    "reasoning": "budget",
+    "math": "unranked",
+    "knowledge": "unranked",
+    "agentic": "unranked",
+    "overall": "budget"
+   },
    "plans": 4
   },
   {
@@ -1639,6 +2882,28 @@ window.WIZARD_DATA = {
    "swe": null,
    "outputPrice": 0.19999999999999998,
    "flash": false,
+   "scores": {
+    "coding": null,
+    "reasoning": 52.3,
+    "math": 47.5,
+    "knowledge": 56.0,
+    "agentic": 40.2,
+    "overall": 49.1
+   },
+   "z": {
+    "reasoning": 0.15012558895918954,
+    "math": -0.16988786778486586,
+    "knowledge": 0.398952223345622,
+    "agentic": -0.6562959872832759
+   },
+   "tiers": {
+    "coding": "unranked",
+    "reasoning": "capable",
+    "math": "capable",
+    "knowledge": "strong",
+    "agentic": "budget",
+    "overall": "capable"
+   },
    "plans": 1
   },
   {
@@ -1649,6 +2914,27 @@ window.WIZARD_DATA = {
    "swe": null,
    "outputPrice": 0.19999999999999998,
    "flash": false,
+   "scores": {
+    "coding": null,
+    "reasoning": 54.3,
+    "math": 51.9,
+    "knowledge": null,
+    "agentic": 41.0,
+    "overall": 49.2
+   },
+   "z": {
+    "reasoning": 0.28755694760578776,
+    "math": 0.12708291179499842,
+    "agentic": -0.5991517866242961
+   },
+   "tiers": {
+    "coding": "unranked",
+    "reasoning": "strong",
+    "math": "capable",
+    "knowledge": "unranked",
+    "agentic": "budget",
+    "overall": "capable"
+   },
    "plans": 1
   },
   {
@@ -1659,6 +2945,25 @@ window.WIZARD_DATA = {
    "swe": null,
    "outputPrice": 2.08,
    "flash": false,
+   "scores": {
+    "coding": null,
+    "reasoning": 41.8,
+    "math": null,
+    "knowledge": null,
+    "agentic": null,
+    "overall": 44.2
+   },
+   "z": {
+    "reasoning": -0.5480666456859901
+   },
+   "tiers": {
+    "coding": "unranked",
+    "reasoning": "budget",
+    "math": "unranked",
+    "knowledge": "unranked",
+    "agentic": "unranked",
+    "overall": "budget"
+   },
    "plans": 4
   },
   {
@@ -1669,6 +2974,27 @@ window.WIZARD_DATA = {
    "swe": null,
    "outputPrice": 0.125,
    "flash": false,
+   "scores": {
+    "coding": null,
+    "reasoning": 33.0,
+    "math": 29.7,
+    "knowledge": 44.7,
+    "agentic": null,
+    "overall": 37.7
+   },
+   "z": {
+    "reasoning": -1.1360170456854568,
+    "math": -1.3529458655525097,
+    "knowledge": -0.3504323389928588
+   },
+   "tiers": {
+    "coding": "unranked",
+    "reasoning": "budget",
+    "math": "budget",
+    "knowledge": "budget",
+    "agentic": "unranked",
+    "overall": "budget"
+   },
    "plans": 4
   },
   {
@@ -1679,6 +3005,27 @@ window.WIZARD_DATA = {
    "swe": null,
    "outputPrice": 1.56,
    "flash": false,
+   "scores": {
+    "coding": null,
+    "reasoning": 38.0,
+    "math": 49.7,
+    "knowledge": 41.0,
+    "agentic": null,
+    "overall": 43.8
+   },
+   "z": {
+    "reasoning": -0.7968750307101382,
+    "math": -0.02111269175148282,
+    "knowledge": -0.6031655478741967
+   },
+   "tiers": {
+    "coding": "unranked",
+    "reasoning": "budget",
+    "math": "capable",
+    "knowledge": "budget",
+    "agentic": "unranked",
+    "overall": "budget"
+   },
    "plans": 1
   },
   {
@@ -1689,16 +3036,23 @@ window.WIZARD_DATA = {
    "swe": null,
    "outputPrice": 0.47,
    "flash": false,
-   "plans": 1
-  },
-  {
-   "name": "Qwen4 Max",
-   "family": "qwen",
-   "tier": "unranked",
-   "index": null,
-   "swe": null,
-   "outputPrice": 4.2749999999999995,
-   "flash": false,
+   "scores": {
+    "coding": null,
+    "reasoning": null,
+    "math": null,
+    "knowledge": null,
+    "agentic": null,
+    "overall": null
+   },
+   "z": {},
+   "tiers": {
+    "coding": "unranked",
+    "reasoning": "unranked",
+    "math": "unranked",
+    "knowledge": "unranked",
+    "agentic": "unranked",
+    "overall": "unranked"
+   },
    "plans": 1
   },
   {
@@ -1709,6 +3063,23 @@ window.WIZARD_DATA = {
    "swe": null,
    "outputPrice": null,
    "flash": false,
+   "scores": {
+    "coding": null,
+    "reasoning": null,
+    "math": null,
+    "knowledge": null,
+    "agentic": null,
+    "overall": null
+   },
+   "z": {},
+   "tiers": {
+    "coding": "unranked",
+    "reasoning": "unranked",
+    "math": "unranked",
+    "knowledge": "unranked",
+    "agentic": "unranked",
+    "overall": "unranked"
+   },
    "plans": 2
   },
   {
@@ -1719,6 +3090,23 @@ window.WIZARD_DATA = {
    "swe": null,
    "outputPrice": 1.15,
    "flash": false,
+   "scores": {
+    "coding": null,
+    "reasoning": null,
+    "math": null,
+    "knowledge": null,
+    "agentic": null,
+    "overall": null
+   },
+   "z": {},
+   "tiers": {
+    "coding": "unranked",
+    "reasoning": "unranked",
+    "math": "unranked",
+    "knowledge": "unranked",
+    "agentic": "unranked",
+    "overall": "unranked"
+   },
    "plans": 4
   },
   {
@@ -1729,17 +3117,24 @@ window.WIZARD_DATA = {
    "swe": null,
    "outputPrice": 2.7,
    "flash": false,
+   "scores": {
+    "coding": null,
+    "reasoning": null,
+    "math": null,
+    "knowledge": null,
+    "agentic": null,
+    "overall": null
+   },
+   "z": {},
+   "tiers": {
+    "coding": "unranked",
+    "reasoning": "unranked",
+    "math": "unranked",
+    "knowledge": "unranked",
+    "agentic": "unranked",
+    "overall": "unranked"
+   },
    "plans": 5
-  },
-  {
-   "name": "Step 5 Preview",
-   "family": "stepfun",
-   "tier": "unranked",
-   "index": null,
-   "swe": null,
-   "outputPrice": null,
-   "flash": false,
-   "plans": 4
   }
  ],
  "plans": [
@@ -1764,6 +3159,28 @@ window.WIZARD_DATA = {
      "outputPrice": 1.95,
      "costPerSolved": 1.19,
      "tier": "capable",
+     "scores": {
+      "coding": 59.0,
+      "reasoning": 38.4,
+      "math": 40.0,
+      "knowledge": 48.8,
+      "agentic": null,
+      "overall": 44.8
+     },
+     "z": {
+      "coding": -0.02228451218467515,
+      "reasoning": -0.7729826047355282,
+      "math": -0.6674031529281994,
+      "knowledge": -0.08095279333142849
+     },
+     "tiers": {
+      "coding": "capable",
+      "reasoning": "budget",
+      "math": "budget",
+      "knowledge": "capable",
+      "agentic": "unranked",
+      "overall": "budget"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": 90000.0,
@@ -1779,8 +3196,67 @@ window.WIZARD_DATA = {
      "outputPrice": 0.8808,
      "costPerSolved": null,
      "tier": "capable",
+     "scores": {
+      "coding": 59.0,
+      "reasoning": 43.2,
+      "math": 38.7,
+      "knowledge": 51.1,
+      "agentic": null,
+      "overall": 46.1
+     },
+     "z": {
+      "coding": -0.02228451218467515,
+      "reasoning": -0.45616870157090755,
+      "math": -0.754056078982788,
+      "knowledge": 0.07246228026632023
+     },
+     "tiers": {
+      "coding": "capable",
+      "reasoning": "budget",
+      "math": "budget",
+      "knowledge": "capable",
+      "agentic": "unranked",
+      "overall": "capable"
+     },
      "flash": false,
      "evidence": "C",
+     "capacity": 90000.0,
+     "sharedCapacity": true,
+     "scored": true
+    },
+    {
+     "name": "GLM-5",
+     "family": "glm",
+     "index": 56.3,
+     "swe": null,
+     "terminal": null,
+     "outputPrice": 3.1999999999999997,
+     "costPerSolved": null,
+     "tier": "capable",
+     "scores": {
+      "coding": 56.3,
+      "reasoning": 32.6,
+      "math": 46.6,
+      "knowledge": 51.0,
+      "agentic": null,
+      "overall": 44.9
+     },
+     "z": {
+      "coding": -0.21281709136364674,
+      "reasoning": -1.1577481067752364,
+      "math": -0.22437652465505645,
+      "knowledge": 0.06771065533082343
+     },
+     "tiers": {
+      "coding": "capable",
+      "reasoning": "budget",
+      "math": "capable",
+      "knowledge": "capable",
+      "agentic": "unranked",
+      "overall": "budget"
+     },
+     "flash": false,
+     "evidence": "B",
      "capacity": 90000.0,
      "sharedCapacity": true,
      "scored": true
@@ -1794,6 +3270,27 @@ window.WIZARD_DATA = {
      "outputPrice": 2.5,
      "costPerSolved": 0.24,
      "tier": "capable",
+     "scores": {
+      "coding": 55.5,
+      "reasoning": 31.7,
+      "math": null,
+      "knowledge": 40.7,
+      "agentic": null,
+      "overall": 40.9
+     },
+     "z": {
+      "coding": -0.2692711888981566,
+      "reasoning": -1.2206615774497669,
+      "knowledge": -0.6208046570992002
+     },
+     "tiers": {
+      "coding": "capable",
+      "reasoning": "budget",
+      "math": "unranked",
+      "knowledge": "budget",
+      "agentic": "unranked",
+      "overall": "budget"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": 90000.0,
@@ -1801,34 +3298,40 @@ window.WIZARD_DATA = {
      "scored": true
     },
     {
-     "name": "GLM-5",
-     "family": "glm",
-     "index": null,
-     "swe": null,
-     "terminal": null,
-     "outputPrice": 3.1999999999999997,
-     "costPerSolved": null,
-     "tier": "unranked",
-     "flash": false,
-     "evidence": "D",
-     "capacity": 90000.0,
-     "sharedCapacity": true,
-     "scored": false
-    },
-    {
      "name": "MiniMax M2.5",
      "family": "minimax",
-     "index": null,
+     "index": 55.2,
      "swe": null,
      "terminal": null,
      "outputPrice": 1.2,
      "costPerSolved": null,
-     "tier": "unranked",
+     "tier": "capable",
+     "scores": {
+      "coding": 55.2,
+      "reasoning": 28.4,
+      "math": 34.7,
+      "knowledge": null,
+      "agentic": null,
+      "overall": 38.1
+     },
+     "z": {
+      "coding": -0.29044147547359767,
+      "reasoning": -1.4366923986040154,
+      "math": -1.019900764669306
+     },
+     "tiers": {
+      "coding": "capable",
+      "reasoning": "budget",
+      "math": "budget",
+      "knowledge": "unranked",
+      "agentic": "unranked",
+      "overall": "budget"
+     },
      "flash": false,
-     "evidence": "D",
+     "evidence": "B",
      "capacity": 90000.0,
      "sharedCapacity": true,
-     "scored": false
+     "scored": true
     },
     {
      "name": "Qwen3.5 Plus",
@@ -1839,6 +3342,27 @@ window.WIZARD_DATA = {
      "outputPrice": 1.56,
      "costPerSolved": null,
      "tier": "unranked",
+     "scores": {
+      "coding": null,
+      "reasoning": 38.0,
+      "math": 49.7,
+      "knowledge": 41.0,
+      "agentic": null,
+      "overall": 43.8
+     },
+     "z": {
+      "reasoning": -0.7968750307101382,
+      "math": -0.02111269175148282,
+      "knowledge": -0.6031655478741967
+     },
+     "tiers": {
+      "coding": "unranked",
+      "reasoning": "budget",
+      "math": "capable",
+      "knowledge": "budget",
+      "agentic": "unranked",
+      "overall": "budget"
+     },
      "flash": false,
      "evidence": "D",
      "capacity": 90000.0,
@@ -1846,6 +3370,7 @@ window.WIZARD_DATA = {
      "scored": false
     }
    ],
+   "freeModels": [],
    "planCapacity": 90000.0,
    "capacityBasis": "published quota",
    "lineupPartial": false,
@@ -1853,6 +3378,7 @@ window.WIZARD_DATA = {
    "capacityModel": "Qwen3.7 Plus",
    "requestsPerDollar": 1800.0,
    "free": false,
+   "hasFreeModels": false,
    "strength": 59.0,
    "strengthModel": "Qwen3.7 Plus",
    "tier": "capable",
@@ -1866,7 +3392,7 @@ window.WIZARD_DATA = {
     "minimax",
     "qwen"
    ],
-   "scoredModels": 3,
+   "scoredModels": 5,
    "hasLineup": true
   },
   {
@@ -1890,6 +3416,27 @@ window.WIZARD_DATA = {
      "outputPrice": 0.72,
      "costPerSolved": null,
      "tier": "unranked",
+     "scores": {
+      "coding": null,
+      "reasoning": 22.9,
+      "math": 11.9,
+      "knowledge": 19.9,
+      "agentic": null,
+      "overall": 22.5
+     },
+     "z": {
+      "reasoning": -1.8064956921903643,
+      "math": -2.542190977465955,
+      "knowledge": -2.0039978165456027
+     },
+     "tiers": {
+      "coding": "unranked",
+      "reasoning": "budget",
+      "math": "budget",
+      "knowledge": "budget",
+      "agentic": "unranked",
+      "overall": "budget"
+     },
      "flash": false,
      "evidence": "D",
      "capacity": 110000.0,
@@ -1905,6 +3452,27 @@ window.WIZARD_DATA = {
      "outputPrice": 0.08,
      "costPerSolved": null,
      "tier": "unranked",
+     "scores": {
+      "coding": null,
+      "reasoning": 14.1,
+      "math": 11.0,
+      "knowledge": 7.7,
+      "agentic": null,
+      "overall": 16.2
+     },
+     "z": {
+      "reasoning": -2.390952965060755,
+      "math": -2.599832959931147,
+      "knowledge": -2.821277305450982
+     },
+     "tiers": {
+      "coding": "unranked",
+      "reasoning": "budget",
+      "math": "budget",
+      "knowledge": "budget",
+      "agentic": "unranked",
+      "overall": "budget"
+     },
      "flash": false,
      "evidence": "D",
      "capacity": 110000.0,
@@ -1912,6 +3480,7 @@ window.WIZARD_DATA = {
      "scored": false
     }
    ],
+   "freeModels": [],
    "planCapacity": 110000.0,
    "capacityBasis": "published quota",
    "lineupPartial": false,
@@ -1919,6 +3488,7 @@ window.WIZARD_DATA = {
    "capacityModel": "Llama 3.1 8B",
    "requestsPerDollar": 22000.0,
    "free": false,
+   "hasFreeModels": false,
    "strength": null,
    "strengthModel": null,
    "tier": "unranked",
@@ -1953,6 +3523,27 @@ window.WIZARD_DATA = {
      "outputPrice": 0.72,
      "costPerSolved": null,
      "tier": "unranked",
+     "scores": {
+      "coding": null,
+      "reasoning": 22.9,
+      "math": 11.9,
+      "knowledge": 19.9,
+      "agentic": null,
+      "overall": 22.5
+     },
+     "z": {
+      "reasoning": -1.8064956921903643,
+      "math": -2.542190977465955,
+      "knowledge": -2.0039978165456027
+     },
+     "tiers": {
+      "coding": "unranked",
+      "reasoning": "budget",
+      "math": "budget",
+      "knowledge": "budget",
+      "agentic": "unranked",
+      "overall": "budget"
+     },
      "flash": false,
      "evidence": "D",
      "capacity": 4400.0,
@@ -1968,6 +3559,27 @@ window.WIZARD_DATA = {
      "outputPrice": 0.08,
      "costPerSolved": null,
      "tier": "unranked",
+     "scores": {
+      "coding": null,
+      "reasoning": 14.1,
+      "math": 11.0,
+      "knowledge": 7.7,
+      "agentic": null,
+      "overall": 16.2
+     },
+     "z": {
+      "reasoning": -2.390952965060755,
+      "math": -2.599832959931147,
+      "knowledge": -2.821277305450982
+     },
+     "tiers": {
+      "coding": "unranked",
+      "reasoning": "budget",
+      "math": "budget",
+      "knowledge": "budget",
+      "agentic": "unranked",
+      "overall": "budget"
+     },
      "flash": false,
      "evidence": "D",
      "capacity": 4400.0,
@@ -1975,6 +3587,7 @@ window.WIZARD_DATA = {
      "scored": false
     }
    ],
+   "freeModels": [],
    "planCapacity": 4400.0,
    "capacityBasis": "published quota",
    "lineupPartial": false,
@@ -1982,6 +3595,7 @@ window.WIZARD_DATA = {
    "capacityModel": "Llama 3.1 8B",
    "requestsPerDollar": null,
    "free": true,
+   "hasFreeModels": false,
    "strength": null,
    "strengthModel": null,
    "tier": "unranked",
@@ -2016,6 +3630,27 @@ window.WIZARD_DATA = {
      "outputPrice": 0.72,
      "costPerSolved": null,
      "tier": "unranked",
+     "scores": {
+      "coding": null,
+      "reasoning": 22.9,
+      "math": 11.9,
+      "knowledge": 19.9,
+      "agentic": null,
+      "overall": 22.5
+     },
+     "z": {
+      "reasoning": -1.8064956921903643,
+      "math": -2.542190977465955,
+      "knowledge": -2.0039978165456027
+     },
+     "tiers": {
+      "coding": "unranked",
+      "reasoning": "budget",
+      "math": "budget",
+      "knowledge": "budget",
+      "agentic": "unranked",
+      "overall": "budget"
+     },
      "flash": false,
      "evidence": "D",
      "capacity": null,
@@ -2031,6 +3666,27 @@ window.WIZARD_DATA = {
      "outputPrice": 0.08,
      "costPerSolved": null,
      "tier": "unranked",
+     "scores": {
+      "coding": null,
+      "reasoning": 14.1,
+      "math": 11.0,
+      "knowledge": 7.7,
+      "agentic": null,
+      "overall": 16.2
+     },
+     "z": {
+      "reasoning": -2.390952965060755,
+      "math": -2.599832959931147,
+      "knowledge": -2.821277305450982
+     },
+     "tiers": {
+      "coding": "unranked",
+      "reasoning": "budget",
+      "math": "budget",
+      "knowledge": "budget",
+      "agentic": "unranked",
+      "overall": "budget"
+     },
      "flash": false,
      "evidence": "D",
      "capacity": null,
@@ -2038,6 +3694,7 @@ window.WIZARD_DATA = {
      "scored": false
     }
    ],
+   "freeModels": [],
    "planCapacity": null,
    "capacityBasis": "none",
    "lineupPartial": false,
@@ -2045,6 +3702,7 @@ window.WIZARD_DATA = {
    "capacityModel": null,
    "requestsPerDollar": null,
    "free": false,
+   "hasFreeModels": false,
    "strength": null,
    "strengthModel": null,
    "tier": "unranked",
@@ -2079,6 +3737,27 @@ window.WIZARD_DATA = {
      "outputPrice": 0.72,
      "costPerSolved": null,
      "tier": "unranked",
+     "scores": {
+      "coding": null,
+      "reasoning": 22.9,
+      "math": 11.9,
+      "knowledge": 19.9,
+      "agentic": null,
+      "overall": 22.5
+     },
+     "z": {
+      "reasoning": -1.8064956921903643,
+      "math": -2.542190977465955,
+      "knowledge": -2.0039978165456027
+     },
+     "tiers": {
+      "coding": "unranked",
+      "reasoning": "budget",
+      "math": "budget",
+      "knowledge": "budget",
+      "agentic": "unranked",
+      "overall": "budget"
+     },
      "flash": false,
      "evidence": "D",
      "capacity": 220000.0,
@@ -2094,6 +3773,27 @@ window.WIZARD_DATA = {
      "outputPrice": 0.08,
      "costPerSolved": null,
      "tier": "unranked",
+     "scores": {
+      "coding": null,
+      "reasoning": 14.1,
+      "math": 11.0,
+      "knowledge": 7.7,
+      "agentic": null,
+      "overall": 16.2
+     },
+     "z": {
+      "reasoning": -2.390952965060755,
+      "math": -2.599832959931147,
+      "knowledge": -2.821277305450982
+     },
+     "tiers": {
+      "coding": "unranked",
+      "reasoning": "budget",
+      "math": "budget",
+      "knowledge": "budget",
+      "agentic": "unranked",
+      "overall": "budget"
+     },
      "flash": false,
      "evidence": "D",
      "capacity": 220000.0,
@@ -2101,6 +3801,7 @@ window.WIZARD_DATA = {
      "scored": false
     }
    ],
+   "freeModels": [],
    "planCapacity": 220000.0,
    "capacityBasis": "published quota",
    "lineupPartial": false,
@@ -2108,6 +3809,7 @@ window.WIZARD_DATA = {
    "capacityModel": "Llama 3.1 8B",
    "requestsPerDollar": 22000.0,
    "free": false,
+   "hasFreeModels": false,
    "strength": null,
    "strengthModel": null,
    "tier": "unranked",
@@ -2142,6 +3844,27 @@ window.WIZARD_DATA = {
      "outputPrice": 0.72,
      "costPerSolved": null,
      "tier": "unranked",
+     "scores": {
+      "coding": null,
+      "reasoning": 22.9,
+      "math": 11.9,
+      "knowledge": 19.9,
+      "agentic": null,
+      "overall": 22.5
+     },
+     "z": {
+      "reasoning": -1.8064956921903643,
+      "math": -2.542190977465955,
+      "knowledge": -2.0039978165456027
+     },
+     "tiers": {
+      "coding": "unranked",
+      "reasoning": "budget",
+      "math": "budget",
+      "knowledge": "budget",
+      "agentic": "unranked",
+      "overall": "budget"
+     },
      "flash": false,
      "evidence": "D",
      "capacity": 1760000.0,
@@ -2157,6 +3880,27 @@ window.WIZARD_DATA = {
      "outputPrice": 0.08,
      "costPerSolved": null,
      "tier": "unranked",
+     "scores": {
+      "coding": null,
+      "reasoning": 14.1,
+      "math": 11.0,
+      "knowledge": 7.7,
+      "agentic": null,
+      "overall": 16.2
+     },
+     "z": {
+      "reasoning": -2.390952965060755,
+      "math": -2.599832959931147,
+      "knowledge": -2.821277305450982
+     },
+     "tiers": {
+      "coding": "unranked",
+      "reasoning": "budget",
+      "math": "budget",
+      "knowledge": "budget",
+      "agentic": "unranked",
+      "overall": "budget"
+     },
      "flash": false,
      "evidence": "D",
      "capacity": 1760000.0,
@@ -2164,6 +3908,7 @@ window.WIZARD_DATA = {
      "scored": false
     }
    ],
+   "freeModels": [],
    "planCapacity": 1760000.0,
    "capacityBasis": "published quota",
    "lineupPartial": false,
@@ -2171,6 +3916,7 @@ window.WIZARD_DATA = {
    "capacityModel": "Llama 3.1 8B",
    "requestsPerDollar": 88000.0,
    "free": false,
+   "hasFreeModels": false,
    "strength": null,
    "strengthModel": null,
    "tier": "unranked",
@@ -2196,6 +3942,7 @@ window.WIZARD_DATA = {
    "concurrency": null,
    "usageValue": null,
    "models": [],
+   "freeModels": [],
    "planCapacity": null,
    "capacityBasis": "none",
    "lineupPartial": true,
@@ -2203,6 +3950,7 @@ window.WIZARD_DATA = {
    "capacityModel": null,
    "requestsPerDollar": null,
    "free": false,
+   "hasFreeModels": false,
    "strength": null,
    "strengthModel": null,
    "tier": "unranked",
@@ -2226,6 +3974,7 @@ window.WIZARD_DATA = {
    "concurrency": null,
    "usageValue": null,
    "models": [],
+   "freeModels": [],
    "planCapacity": null,
    "capacityBasis": "none",
    "lineupPartial": true,
@@ -2233,6 +3982,7 @@ window.WIZARD_DATA = {
    "capacityModel": null,
    "requestsPerDollar": null,
    "free": false,
+   "hasFreeModels": false,
    "strength": null,
    "strengthModel": null,
    "tier": "unranked",
@@ -2265,6 +4015,28 @@ window.WIZARD_DATA = {
      "outputPrice": 1.5791,
      "costPerSolved": 0.1,
      "tier": "frontier",
+     "scores": {
+      "coding": 51.9,
+      "reasoning": 43.9,
+      "math": 37.1,
+      "knowledge": 50.3,
+      "agentic": null,
+      "overall": 44.1
+     },
+     "z": {
+      "coding": -0.5233146278034518,
+      "reasoning": -0.4071902139289871,
+      "math": -0.8580369262703016,
+      "knowledge": 0.01763646979400776
+     },
+     "tiers": {
+      "coding": "frontier",
+      "reasoning": "budget",
+      "math": "budget",
+      "knowledge": "capable",
+      "agentic": "unranked",
+      "overall": "budget"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": 24000.0,
@@ -2280,6 +4052,29 @@ window.WIZARD_DATA = {
      "outputPrice": 2.9524,
      "costPerSolved": 0.6,
      "tier": "strong",
+     "scores": {
+      "coding": 63.5,
+      "reasoning": 39.4,
+      "math": 38.8,
+      "knowledge": 46.0,
+      "agentic": 39.5,
+      "overall": 44.2
+     },
+     "z": {
+      "coding": 0.29526978644694385,
+      "reasoning": -0.7038792595810831,
+      "math": -0.7489313090890846,
+      "knowledge": -0.26851192911559657,
+      "agentic": -0.700806161452969
+     },
+     "tiers": {
+      "coding": "strong",
+      "reasoning": "budget",
+      "math": "budget",
+      "knowledge": "capable",
+      "agentic": "budget",
+      "overall": "budget"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": 24000.0,
@@ -2295,6 +4090,26 @@ window.WIZARD_DATA = {
      "outputPrice": 0.18,
      "costPerSolved": 0.01,
      "tier": "strong",
+     "scores": {
+      "coding": 43.4,
+      "reasoning": 41.8,
+      "math": null,
+      "knowledge": null,
+      "agentic": null,
+      "overall": 39.8
+     },
+     "z": {
+      "coding": -1.123139414107621,
+      "reasoning": -0.5453115518168884
+     },
+     "tiers": {
+      "coding": "strong",
+      "reasoning": "budget",
+      "math": "unranked",
+      "knowledge": "unranked",
+      "agentic": "unranked",
+      "overall": "budget"
+     },
      "flash": true,
      "evidence": "A",
      "capacity": 24000.0,
@@ -2304,12 +4119,35 @@ window.WIZARD_DATA = {
     {
      "name": "GLM-5.2",
      "family": "glm",
-     "index": 59.7,
+     "index": 59.8,
      "swe": 82.8,
      "terminal": null,
      "outputPrice": 5.800000000000001,
      "costPerSolved": 0.86,
      "tier": "capable",
+     "scores": {
+      "coding": 59.8,
+      "reasoning": 42.9,
+      "math": 43.1,
+      "knowledge": 46.9,
+      "agentic": 42.4,
+      "overall": 45.6
+     },
+     "z": {
+      "coding": 0.03416958534983469,
+      "reasoning": -0.4753194567196611,
+      "math": -0.4603737372633346,
+      "knowledge": -0.20911599110032775,
+      "agentic": -0.507351782695317
+     },
+     "tiers": {
+      "coding": "capable",
+      "reasoning": "budget",
+      "math": "budget",
+      "knowledge": "capable",
+      "agentic": "budget",
+      "overall": "budget"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": 24000.0,
@@ -2325,6 +4163,27 @@ window.WIZARD_DATA = {
      "outputPrice": 2.5,
      "costPerSolved": 0.24,
      "tier": "capable",
+     "scores": {
+      "coding": 55.5,
+      "reasoning": 31.7,
+      "math": null,
+      "knowledge": 40.7,
+      "agentic": null,
+      "overall": 40.9
+     },
+     "z": {
+      "coding": -0.2692711888981566,
+      "reasoning": -1.2206615774497669,
+      "knowledge": -0.6208046570992002
+     },
+     "tiers": {
+      "coding": "capable",
+      "reasoning": "budget",
+      "math": "unranked",
+      "knowledge": "budget",
+      "agentic": "unranked",
+      "overall": "budget"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": 24000.0,
@@ -2340,6 +4199,23 @@ window.WIZARD_DATA = {
      "outputPrice": null,
      "costPerSolved": null,
      "tier": "unranked",
+     "scores": {
+      "coding": null,
+      "reasoning": null,
+      "math": null,
+      "knowledge": null,
+      "agentic": null,
+      "overall": null
+     },
+     "z": {},
+     "tiers": {
+      "coding": "unranked",
+      "reasoning": "unranked",
+      "math": "unranked",
+      "knowledge": "unranked",
+      "agentic": "unranked",
+      "overall": "unranked"
+     },
      "flash": false,
      "evidence": "D",
      "capacity": 24000.0,
@@ -2347,6 +4223,7 @@ window.WIZARD_DATA = {
      "scored": false
     }
    ],
+   "freeModels": [],
    "planCapacity": 24000.0,
    "capacityBasis": "published quota",
    "lineupPartial": false,
@@ -2354,6 +4231,7 @@ window.WIZARD_DATA = {
    "capacityModel": "DeepSeek V4 Flash",
    "requestsPerDollar": 2400.0,
    "free": false,
+   "hasFreeModels": false,
    "strength": 51.9,
    "strengthModel": "DeepSeek V4 Pro",
    "tier": "frontier",
@@ -2391,6 +4269,28 @@ window.WIZARD_DATA = {
      "outputPrice": 1.5791,
      "costPerSolved": 0.1,
      "tier": "frontier",
+     "scores": {
+      "coding": 51.9,
+      "reasoning": 43.9,
+      "math": 37.1,
+      "knowledge": 50.3,
+      "agentic": null,
+      "overall": 44.1
+     },
+     "z": {
+      "coding": -0.5233146278034518,
+      "reasoning": -0.4071902139289871,
+      "math": -0.8580369262703016,
+      "knowledge": 0.01763646979400776
+     },
+     "tiers": {
+      "coding": "frontier",
+      "reasoning": "budget",
+      "math": "budget",
+      "knowledge": "capable",
+      "agentic": "unranked",
+      "overall": "budget"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": 120000.0,
@@ -2406,6 +4306,29 @@ window.WIZARD_DATA = {
      "outputPrice": 2.9524,
      "costPerSolved": 0.6,
      "tier": "strong",
+     "scores": {
+      "coding": 63.5,
+      "reasoning": 39.4,
+      "math": 38.8,
+      "knowledge": 46.0,
+      "agentic": 39.5,
+      "overall": 44.2
+     },
+     "z": {
+      "coding": 0.29526978644694385,
+      "reasoning": -0.7038792595810831,
+      "math": -0.7489313090890846,
+      "knowledge": -0.26851192911559657,
+      "agentic": -0.700806161452969
+     },
+     "tiers": {
+      "coding": "strong",
+      "reasoning": "budget",
+      "math": "budget",
+      "knowledge": "capable",
+      "agentic": "budget",
+      "overall": "budget"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": 120000.0,
@@ -2421,6 +4344,26 @@ window.WIZARD_DATA = {
      "outputPrice": 0.18,
      "costPerSolved": 0.01,
      "tier": "strong",
+     "scores": {
+      "coding": 43.4,
+      "reasoning": 41.8,
+      "math": null,
+      "knowledge": null,
+      "agentic": null,
+      "overall": 39.8
+     },
+     "z": {
+      "coding": -1.123139414107621,
+      "reasoning": -0.5453115518168884
+     },
+     "tiers": {
+      "coding": "strong",
+      "reasoning": "budget",
+      "math": "unranked",
+      "knowledge": "unranked",
+      "agentic": "unranked",
+      "overall": "budget"
+     },
      "flash": true,
      "evidence": "A",
      "capacity": 120000.0,
@@ -2430,12 +4373,35 @@ window.WIZARD_DATA = {
     {
      "name": "GLM-5.2",
      "family": "glm",
-     "index": 59.7,
+     "index": 59.8,
      "swe": 82.8,
      "terminal": null,
      "outputPrice": 5.800000000000001,
      "costPerSolved": 0.86,
      "tier": "capable",
+     "scores": {
+      "coding": 59.8,
+      "reasoning": 42.9,
+      "math": 43.1,
+      "knowledge": 46.9,
+      "agentic": 42.4,
+      "overall": 45.6
+     },
+     "z": {
+      "coding": 0.03416958534983469,
+      "reasoning": -0.4753194567196611,
+      "math": -0.4603737372633346,
+      "knowledge": -0.20911599110032775,
+      "agentic": -0.507351782695317
+     },
+     "tiers": {
+      "coding": "capable",
+      "reasoning": "budget",
+      "math": "budget",
+      "knowledge": "capable",
+      "agentic": "budget",
+      "overall": "budget"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": 120000.0,
@@ -2451,6 +4417,27 @@ window.WIZARD_DATA = {
      "outputPrice": 2.5,
      "costPerSolved": 0.24,
      "tier": "capable",
+     "scores": {
+      "coding": 55.5,
+      "reasoning": 31.7,
+      "math": null,
+      "knowledge": 40.7,
+      "agentic": null,
+      "overall": 40.9
+     },
+     "z": {
+      "coding": -0.2692711888981566,
+      "reasoning": -1.2206615774497669,
+      "knowledge": -0.6208046570992002
+     },
+     "tiers": {
+      "coding": "capable",
+      "reasoning": "budget",
+      "math": "unranked",
+      "knowledge": "budget",
+      "agentic": "unranked",
+      "overall": "budget"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": 120000.0,
@@ -2466,6 +4453,23 @@ window.WIZARD_DATA = {
      "outputPrice": null,
      "costPerSolved": null,
      "tier": "unranked",
+     "scores": {
+      "coding": null,
+      "reasoning": null,
+      "math": null,
+      "knowledge": null,
+      "agentic": null,
+      "overall": null
+     },
+     "z": {},
+     "tiers": {
+      "coding": "unranked",
+      "reasoning": "unranked",
+      "math": "unranked",
+      "knowledge": "unranked",
+      "agentic": "unranked",
+      "overall": "unranked"
+     },
      "flash": false,
      "evidence": "D",
      "capacity": 120000.0,
@@ -2473,6 +4477,7 @@ window.WIZARD_DATA = {
      "scored": false
     }
    ],
+   "freeModels": [],
    "planCapacity": 120000.0,
    "capacityBasis": "published quota",
    "lineupPartial": false,
@@ -2480,6 +4485,7 @@ window.WIZARD_DATA = {
    "capacityModel": "DeepSeek V4 Flash",
    "requestsPerDollar": 2400.0,
    "free": false,
+   "hasFreeModels": false,
    "strength": 51.9,
    "strengthModel": "DeepSeek V4 Pro",
    "tier": "frontier",
@@ -2511,12 +4517,34 @@ window.WIZARD_DATA = {
     {
      "name": "Kimi K3.1 Pro",
      "family": "kimi",
-     "index": 75.1,
+     "index": 71.5,
      "swe": null,
      "terminal": 63.6,
      "outputPrice": 8.1,
      "costPerSolved": null,
      "tier": "frontier",
+     "scores": {
+      "coding": 71.5,
+      "reasoning": 58.3,
+      "math": 63.1,
+      "knowledge": null,
+      "agentic": 49.6,
+      "overall": 57.6
+     },
+     "z": {
+      "coding": 0.8598107617920443,
+      "reasoning": 0.5518286641600344,
+      "math": 0.8762818514575217,
+      "agentic": -0.028899725695525992
+     },
+     "tiers": {
+      "coding": "frontier",
+      "reasoning": "strong",
+      "math": "frontier",
+      "knowledge": "unranked",
+      "agentic": "capable",
+      "overall": "strong"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": 6567.16,
@@ -2528,10 +4556,33 @@ window.WIZARD_DATA = {
      "family": "glm",
      "index": 65.7,
      "swe": 95.4,
-     "terminal": null,
+     "terminal": 41.2,
      "outputPrice": 1.4,
      "costPerSolved": 0.36,
      "tier": "frontier",
+     "scores": {
+      "coding": 65.7,
+      "reasoning": 50.6,
+      "math": 47.0,
+      "knowledge": 48.8,
+      "agentic": 50.1,
+      "overall": 50.6
+     },
+     "z": {
+      "coding": 0.45051855466684665,
+      "reasoning": 0.037861899743713914,
+      "math": -0.1988885588825331,
+      "knowledge": -0.08256693414310605,
+      "agentic": 0.005527267964504337
+     },
+     "tiers": {
+      "coding": "frontier",
+      "reasoning": "capable",
+      "math": "capable",
+      "knowledge": "capable",
+      "agentic": "capable",
+      "overall": "capable"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": 6567.16,
@@ -2547,6 +4598,28 @@ window.WIZARD_DATA = {
      "outputPrice": 1.5791,
      "costPerSolved": 0.1,
      "tier": "frontier",
+     "scores": {
+      "coding": 51.9,
+      "reasoning": 43.9,
+      "math": 37.1,
+      "knowledge": 50.3,
+      "agentic": null,
+      "overall": 44.1
+     },
+     "z": {
+      "coding": -0.5233146278034518,
+      "reasoning": -0.4071902139289871,
+      "math": -0.8580369262703016,
+      "knowledge": 0.01763646979400776
+     },
+     "tiers": {
+      "coding": "frontier",
+      "reasoning": "budget",
+      "math": "budget",
+      "knowledge": "capable",
+      "agentic": "unranked",
+      "overall": "budget"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": 6567.16,
@@ -2556,27 +4629,35 @@ window.WIZARD_DATA = {
     {
      "name": "Qwen3.8-27B",
      "family": "qwen",
-     "index": 72.2,
+     "index": 73.9,
      "swe": 86.0,
      "terminal": null,
      "outputPrice": 1.96,
      "costPerSolved": 1.26,
      "tier": "strong",
-     "flash": false,
-     "evidence": "A",
-     "capacity": 6567.16,
-     "sharedCapacity": true,
-     "scored": true
-    },
-    {
-     "name": "GLM-5.4",
-     "family": "glm",
-     "index": 64.3,
-     "swe": null,
-     "terminal": null,
-     "outputPrice": 4.4,
-     "costPerSolved": null,
-     "tier": "strong",
+     "scores": {
+      "coding": 73.9,
+      "reasoning": 42.5,
+      "math": 43.7,
+      "knowledge": 37.4,
+      "agentic": 41.0,
+      "overall": 46.3
+     },
+     "z": {
+      "coding": 1.0291730543955748,
+      "reasoning": -0.5003492603853991,
+      "math": -0.4220028688554114,
+      "knowledge": -0.8379766580192688,
+      "agentic": -0.6017492502906133
+     },
+     "tiers": {
+      "coding": "strong",
+      "reasoning": "budget",
+      "math": "budget",
+      "knowledge": "budget",
+      "agentic": "budget",
+      "overall": "capable"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": 6567.16,
@@ -2586,28 +4667,35 @@ window.WIZARD_DATA = {
     {
      "name": "Qwen3.8 Max",
      "family": "qwen",
-     "index": 64.1,
+     "index": 64.8,
      "swe": 85.6,
      "terminal": null,
      "outputPrice": 6.0,
      "costPerSolved": null,
      "tier": "strong",
+     "scores": {
+      "coding": 64.8,
+      "reasoning": 47.5,
+      "math": 47.9,
+      "knowledge": 51.5,
+      "agentic": null,
+      "overall": 50.6
+     },
+     "z": {
+      "coding": 0.38700769494052245,
+      "reasoning": -0.16636194882958383,
+      "math": -0.1379527184366946,
+      "knowledge": 0.09850032101011998
+     },
+     "tiers": {
+      "coding": "strong",
+      "reasoning": "capable",
+      "math": "capable",
+      "knowledge": "capable",
+      "agentic": "unranked",
+      "overall": "capable"
+     },
      "flash": false,
-     "evidence": "A",
-     "capacity": 6567.16,
-     "sharedCapacity": true,
-     "scored": true
-    },
-    {
-     "name": "DeepSeek V4.1 Flash-1017",
-     "family": "deepseek",
-     "index": 63.0,
-     "swe": null,
-     "terminal": 31.8,
-     "outputPrice": 0.25,
-     "costPerSolved": null,
-     "tier": "strong",
-     "flash": true,
      "evidence": "A",
      "capacity": 6567.16,
      "sharedCapacity": true,
@@ -2616,12 +4704,35 @@ window.WIZARD_DATA = {
     {
      "name": "Kimi K3",
      "family": "kimi",
-     "index": 58.2,
+     "index": 59.1,
      "swe": 93.3,
      "terminal": 17.2,
      "outputPrice": 15.9,
      "costPerSolved": 0.81,
      "tier": "strong",
+     "scores": {
+      "coding": 59.1,
+      "reasoning": 49.0,
+      "math": 53.5,
+      "knowledge": 52.9,
+      "agentic": 42.4,
+      "overall": 49.6
+     },
+     "z": {
+      "coding": -0.015227749992861294,
+      "reasoning": -0.06599298131927021,
+      "math": 0.23320776419588246,
+      "knowledge": 0.195173974999827,
+      "agentic": -0.5098427776315532
+     },
+     "tiers": {
+      "coding": "strong",
+      "reasoning": "capable",
+      "math": "strong",
+      "knowledge": "capable",
+      "agentic": "budget",
+      "overall": "capable"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": 6567.16,
@@ -2631,13 +4742,112 @@ window.WIZARD_DATA = {
     {
      "name": "GLM-5.3-Flash",
      "family": "glm",
-     "index": 54.0,
+     "index": 52.9,
      "swe": 92.0,
      "terminal": 37.4,
      "outputPrice": 0.24,
      "costPerSolved": 0.02,
      "tier": "strong",
+     "scores": {
+      "coding": 52.9,
+      "reasoning": 41.0,
+      "math": 40.8,
+      "knowledge": 52.7,
+      "agentic": 47.5,
+      "overall": 45.5
+     },
+     "z": {
+      "coding": -0.4527470058853143,
+      "reasoning": -0.5983382261376676,
+      "math": -0.6144180229900583,
+      "knowledge": 0.1817496537827371,
+      "agentic": -0.16543241558876964
+     },
+     "tiers": {
+      "coding": "strong",
+      "reasoning": "budget",
+      "math": "budget",
+      "knowledge": "capable",
+      "agentic": "capable",
+      "overall": "budget"
+     },
      "flash": true,
+     "evidence": "A",
+     "capacity": 6567.16,
+     "sharedCapacity": true,
+     "scored": true
+    },
+    {
+     "name": "GLM-5.4",
+     "family": "glm",
+     "index": 61.2,
+     "swe": null,
+     "terminal": 44.2,
+     "outputPrice": 4.4,
+     "costPerSolved": null,
+     "tier": "capable",
+     "scores": {
+      "coding": 61.2,
+      "reasoning": 49.7,
+      "math": 48.9,
+      "knowledge": 47.2,
+      "agentic": 53.7,
+      "overall": 50.3
+     },
+     "z": {
+      "coding": 0.13296425603522766,
+      "reasoning": -0.016954897860394093,
+      "math": -0.07545036815051072,
+      "knowledge": -0.1841183279520774,
+      "agentic": 0.24846997617178807
+     },
+     "tiers": {
+      "coding": "capable",
+      "reasoning": "capable",
+      "math": "capable",
+      "knowledge": "capable",
+      "agentic": "strong",
+      "overall": "capable"
+     },
+     "flash": false,
+     "evidence": "A",
+     "capacity": 6567.16,
+     "sharedCapacity": true,
+     "scored": true
+    },
+    {
+     "name": "DeepSeek V4.1 Flash-1017",
+     "family": "deepseek",
+     "index": 59.5,
+     "swe": null,
+     "terminal": 31.8,
+     "outputPrice": 0.25,
+     "costPerSolved": null,
+     "tier": "capable",
+     "scores": {
+      "coding": 59.5,
+      "reasoning": 54.1,
+      "math": 50.5,
+      "knowledge": 50.2,
+      "agentic": 50.5,
+      "overall": 51.0
+     },
+     "z": {
+      "coding": 0.012999298774393627,
+      "reasoning": 0.2726455561704283,
+      "math": 0.03517548021544428,
+      "knowledge": 0.014496905150593091,
+      "agentic": 0.030138179627125703
+     },
+     "tiers": {
+      "coding": "capable",
+      "reasoning": "strong",
+      "math": "capable",
+      "knowledge": "capable",
+      "agentic": "capable",
+      "overall": "capable"
+     },
+     "flash": false,
      "evidence": "A",
      "capacity": 6567.16,
      "sharedCapacity": true,
@@ -2652,6 +4862,29 @@ window.WIZARD_DATA = {
      "outputPrice": 1.2,
      "costPerSolved": 0.56,
      "tier": "capable",
+     "scores": {
+      "coding": 29.3,
+      "reasoning": 36.1,
+      "math": 39.5,
+      "knowledge": 53.2,
+      "agentic": 37.3,
+      "overall": 38.0
+     },
+     "z": {
+      "coding": -2.1181428831533604,
+      "reasoning": -0.9258791298407246,
+      "math": -0.6981040222853936,
+      "knowledge": 0.21501102833121197,
+      "agentic": -0.8447722107609889
+     },
+     "tiers": {
+      "coding": "capable",
+      "reasoning": "budget",
+      "math": "budget",
+      "knowledge": "strong",
+      "agentic": "budget",
+      "overall": "budget"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": 6567.16,
@@ -2667,6 +4900,28 @@ window.WIZARD_DATA = {
      "outputPrice": 0.36,
      "costPerSolved": 0.55,
      "tier": "budget",
+     "scores": {
+      "coding": null,
+      "reasoning": 28.0,
+      "math": 50.7,
+      "knowledge": 42.5,
+      "agentic": 14.9,
+      "overall": 35.7
+     },
+     "z": {
+      "reasoning": -1.46554241367008,
+      "math": 0.04563065636610858,
+      "knowledge": -0.5024843369287434,
+      "agentic": -2.3429189113725726
+     },
+     "tiers": {
+      "coding": "budget",
+      "reasoning": "budget",
+      "math": "capable",
+      "knowledge": "budget",
+      "agentic": "budget",
+      "overall": "budget"
+     },
      "flash": false,
      "evidence": "B",
      "capacity": 6567.16,
@@ -2674,6 +4929,7 @@ window.WIZARD_DATA = {
      "scored": true
     }
    ],
+   "freeModels": [],
    "planCapacity": 6567.16,
    "capacityBasis": "benchmark estimate",
    "lineupPartial": false,
@@ -2681,13 +4937,14 @@ window.WIZARD_DATA = {
    "capacityModel": "DeepSeek V4 Pro",
    "requestsPerDollar": 32.8358,
    "free": false,
-   "strength": 75.1,
+   "hasFreeModels": false,
+   "strength": 71.5,
    "strengthModel": "Kimi K3.1 Pro",
    "tier": "frontier",
    "tierModel": "Kimi K3.1 Pro",
    "hasFlash": true,
-   "flashModel": "DeepSeek V4.1 Flash-1017",
-   "flashIndex": 63.0,
+   "flashModel": "GLM-5.3-Flash",
+   "flashIndex": 52.9,
    "families": [
     "deepseek",
     "glm",
@@ -2714,12 +4971,34 @@ window.WIZARD_DATA = {
     {
      "name": "Kimi K3.1 Pro",
      "family": "kimi",
-     "index": 75.1,
+     "index": 71.5,
      "swe": null,
      "terminal": 63.6,
      "outputPrice": 8.1,
      "costPerSolved": null,
      "tier": "frontier",
+     "scores": {
+      "coding": 71.5,
+      "reasoning": 58.3,
+      "math": 63.1,
+      "knowledge": null,
+      "agentic": 49.6,
+      "overall": 57.6
+     },
+     "z": {
+      "coding": 0.8598107617920443,
+      "reasoning": 0.5518286641600344,
+      "math": 0.8762818514575217,
+      "agentic": -0.028899725695525992
+     },
+     "tiers": {
+      "coding": "frontier",
+      "reasoning": "strong",
+      "math": "frontier",
+      "knowledge": "unranked",
+      "agentic": "capable",
+      "overall": "strong"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": 1368.16,
@@ -2731,10 +5010,33 @@ window.WIZARD_DATA = {
      "family": "glm",
      "index": 65.7,
      "swe": 95.4,
-     "terminal": null,
+     "terminal": 41.2,
      "outputPrice": 1.4,
      "costPerSolved": 0.36,
      "tier": "frontier",
+     "scores": {
+      "coding": 65.7,
+      "reasoning": 50.6,
+      "math": 47.0,
+      "knowledge": 48.8,
+      "agentic": 50.1,
+      "overall": 50.6
+     },
+     "z": {
+      "coding": 0.45051855466684665,
+      "reasoning": 0.037861899743713914,
+      "math": -0.1988885588825331,
+      "knowledge": -0.08256693414310605,
+      "agentic": 0.005527267964504337
+     },
+     "tiers": {
+      "coding": "frontier",
+      "reasoning": "capable",
+      "math": "capable",
+      "knowledge": "capable",
+      "agentic": "capable",
+      "overall": "capable"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": 1368.16,
@@ -2750,6 +5052,28 @@ window.WIZARD_DATA = {
      "outputPrice": 1.5791,
      "costPerSolved": 0.1,
      "tier": "frontier",
+     "scores": {
+      "coding": 51.9,
+      "reasoning": 43.9,
+      "math": 37.1,
+      "knowledge": 50.3,
+      "agentic": null,
+      "overall": 44.1
+     },
+     "z": {
+      "coding": -0.5233146278034518,
+      "reasoning": -0.4071902139289871,
+      "math": -0.8580369262703016,
+      "knowledge": 0.01763646979400776
+     },
+     "tiers": {
+      "coding": "frontier",
+      "reasoning": "budget",
+      "math": "budget",
+      "knowledge": "capable",
+      "agentic": "unranked",
+      "overall": "budget"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": 1368.16,
@@ -2759,27 +5083,35 @@ window.WIZARD_DATA = {
     {
      "name": "Qwen3.8-27B",
      "family": "qwen",
-     "index": 72.2,
+     "index": 73.9,
      "swe": 86.0,
      "terminal": null,
      "outputPrice": 1.96,
      "costPerSolved": 1.26,
      "tier": "strong",
-     "flash": false,
-     "evidence": "A",
-     "capacity": 1368.16,
-     "sharedCapacity": true,
-     "scored": true
-    },
-    {
-     "name": "GLM-5.4",
-     "family": "glm",
-     "index": 64.3,
-     "swe": null,
-     "terminal": null,
-     "outputPrice": 4.4,
-     "costPerSolved": null,
-     "tier": "strong",
+     "scores": {
+      "coding": 73.9,
+      "reasoning": 42.5,
+      "math": 43.7,
+      "knowledge": 37.4,
+      "agentic": 41.0,
+      "overall": 46.3
+     },
+     "z": {
+      "coding": 1.0291730543955748,
+      "reasoning": -0.5003492603853991,
+      "math": -0.4220028688554114,
+      "knowledge": -0.8379766580192688,
+      "agentic": -0.6017492502906133
+     },
+     "tiers": {
+      "coding": "strong",
+      "reasoning": "budget",
+      "math": "budget",
+      "knowledge": "budget",
+      "agentic": "budget",
+      "overall": "capable"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": 1368.16,
@@ -2789,28 +5121,35 @@ window.WIZARD_DATA = {
     {
      "name": "Qwen3.8 Max",
      "family": "qwen",
-     "index": 64.1,
+     "index": 64.8,
      "swe": 85.6,
      "terminal": null,
      "outputPrice": 6.0,
      "costPerSolved": null,
      "tier": "strong",
+     "scores": {
+      "coding": 64.8,
+      "reasoning": 47.5,
+      "math": 47.9,
+      "knowledge": 51.5,
+      "agentic": null,
+      "overall": 50.6
+     },
+     "z": {
+      "coding": 0.38700769494052245,
+      "reasoning": -0.16636194882958383,
+      "math": -0.1379527184366946,
+      "knowledge": 0.09850032101011998
+     },
+     "tiers": {
+      "coding": "strong",
+      "reasoning": "capable",
+      "math": "capable",
+      "knowledge": "capable",
+      "agentic": "unranked",
+      "overall": "capable"
+     },
      "flash": false,
-     "evidence": "A",
-     "capacity": 1368.16,
-     "sharedCapacity": true,
-     "scored": true
-    },
-    {
-     "name": "DeepSeek V4.1 Flash-1017",
-     "family": "deepseek",
-     "index": 63.0,
-     "swe": null,
-     "terminal": 31.8,
-     "outputPrice": 0.25,
-     "costPerSolved": null,
-     "tier": "strong",
-     "flash": true,
      "evidence": "A",
      "capacity": 1368.16,
      "sharedCapacity": true,
@@ -2819,12 +5158,35 @@ window.WIZARD_DATA = {
     {
      "name": "Kimi K3",
      "family": "kimi",
-     "index": 58.2,
+     "index": 59.1,
      "swe": 93.3,
      "terminal": 17.2,
      "outputPrice": 15.9,
      "costPerSolved": 0.81,
      "tier": "strong",
+     "scores": {
+      "coding": 59.1,
+      "reasoning": 49.0,
+      "math": 53.5,
+      "knowledge": 52.9,
+      "agentic": 42.4,
+      "overall": 49.6
+     },
+     "z": {
+      "coding": -0.015227749992861294,
+      "reasoning": -0.06599298131927021,
+      "math": 0.23320776419588246,
+      "knowledge": 0.195173974999827,
+      "agentic": -0.5098427776315532
+     },
+     "tiers": {
+      "coding": "strong",
+      "reasoning": "capable",
+      "math": "strong",
+      "knowledge": "capable",
+      "agentic": "budget",
+      "overall": "capable"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": 1368.16,
@@ -2834,13 +5196,112 @@ window.WIZARD_DATA = {
     {
      "name": "GLM-5.3-Flash",
      "family": "glm",
-     "index": 54.0,
+     "index": 52.9,
      "swe": 92.0,
      "terminal": 37.4,
      "outputPrice": 0.24,
      "costPerSolved": 0.02,
      "tier": "strong",
+     "scores": {
+      "coding": 52.9,
+      "reasoning": 41.0,
+      "math": 40.8,
+      "knowledge": 52.7,
+      "agentic": 47.5,
+      "overall": 45.5
+     },
+     "z": {
+      "coding": -0.4527470058853143,
+      "reasoning": -0.5983382261376676,
+      "math": -0.6144180229900583,
+      "knowledge": 0.1817496537827371,
+      "agentic": -0.16543241558876964
+     },
+     "tiers": {
+      "coding": "strong",
+      "reasoning": "budget",
+      "math": "budget",
+      "knowledge": "capable",
+      "agentic": "capable",
+      "overall": "budget"
+     },
      "flash": true,
+     "evidence": "A",
+     "capacity": 1368.16,
+     "sharedCapacity": true,
+     "scored": true
+    },
+    {
+     "name": "GLM-5.4",
+     "family": "glm",
+     "index": 61.2,
+     "swe": null,
+     "terminal": 44.2,
+     "outputPrice": 4.4,
+     "costPerSolved": null,
+     "tier": "capable",
+     "scores": {
+      "coding": 61.2,
+      "reasoning": 49.7,
+      "math": 48.9,
+      "knowledge": 47.2,
+      "agentic": 53.7,
+      "overall": 50.3
+     },
+     "z": {
+      "coding": 0.13296425603522766,
+      "reasoning": -0.016954897860394093,
+      "math": -0.07545036815051072,
+      "knowledge": -0.1841183279520774,
+      "agentic": 0.24846997617178807
+     },
+     "tiers": {
+      "coding": "capable",
+      "reasoning": "capable",
+      "math": "capable",
+      "knowledge": "capable",
+      "agentic": "strong",
+      "overall": "capable"
+     },
+     "flash": false,
+     "evidence": "A",
+     "capacity": 1368.16,
+     "sharedCapacity": true,
+     "scored": true
+    },
+    {
+     "name": "DeepSeek V4.1 Flash-1017",
+     "family": "deepseek",
+     "index": 59.5,
+     "swe": null,
+     "terminal": 31.8,
+     "outputPrice": 0.25,
+     "costPerSolved": null,
+     "tier": "capable",
+     "scores": {
+      "coding": 59.5,
+      "reasoning": 54.1,
+      "math": 50.5,
+      "knowledge": 50.2,
+      "agentic": 50.5,
+      "overall": 51.0
+     },
+     "z": {
+      "coding": 0.012999298774393627,
+      "reasoning": 0.2726455561704283,
+      "math": 0.03517548021544428,
+      "knowledge": 0.014496905150593091,
+      "agentic": 0.030138179627125703
+     },
+     "tiers": {
+      "coding": "capable",
+      "reasoning": "strong",
+      "math": "capable",
+      "knowledge": "capable",
+      "agentic": "capable",
+      "overall": "capable"
+     },
+     "flash": false,
      "evidence": "A",
      "capacity": 1368.16,
      "sharedCapacity": true,
@@ -2855,6 +5316,29 @@ window.WIZARD_DATA = {
      "outputPrice": 1.2,
      "costPerSolved": 0.56,
      "tier": "capable",
+     "scores": {
+      "coding": 29.3,
+      "reasoning": 36.1,
+      "math": 39.5,
+      "knowledge": 53.2,
+      "agentic": 37.3,
+      "overall": 38.0
+     },
+     "z": {
+      "coding": -2.1181428831533604,
+      "reasoning": -0.9258791298407246,
+      "math": -0.6981040222853936,
+      "knowledge": 0.21501102833121197,
+      "agentic": -0.8447722107609889
+     },
+     "tiers": {
+      "coding": "capable",
+      "reasoning": "budget",
+      "math": "budget",
+      "knowledge": "strong",
+      "agentic": "budget",
+      "overall": "budget"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": 1368.16,
@@ -2870,6 +5354,28 @@ window.WIZARD_DATA = {
      "outputPrice": 0.36,
      "costPerSolved": 0.55,
      "tier": "budget",
+     "scores": {
+      "coding": null,
+      "reasoning": 28.0,
+      "math": 50.7,
+      "knowledge": 42.5,
+      "agentic": 14.9,
+      "overall": 35.7
+     },
+     "z": {
+      "reasoning": -1.46554241367008,
+      "math": 0.04563065636610858,
+      "knowledge": -0.5024843369287434,
+      "agentic": -2.3429189113725726
+     },
+     "tiers": {
+      "coding": "budget",
+      "reasoning": "budget",
+      "math": "capable",
+      "knowledge": "budget",
+      "agentic": "budget",
+      "overall": "budget"
+     },
      "flash": false,
      "evidence": "B",
      "capacity": 1368.16,
@@ -2877,6 +5383,7 @@ window.WIZARD_DATA = {
      "scored": true
     }
    ],
+   "freeModels": [],
    "planCapacity": 1368.16,
    "capacityBasis": "benchmark estimate",
    "lineupPartial": false,
@@ -2884,13 +5391,14 @@ window.WIZARD_DATA = {
    "capacityModel": "DeepSeek V4 Pro",
    "requestsPerDollar": 68.408,
    "free": false,
-   "strength": 75.1,
+   "hasFreeModels": false,
+   "strength": 71.5,
    "strengthModel": "Kimi K3.1 Pro",
    "tier": "frontier",
    "tierModel": "Kimi K3.1 Pro",
    "hasFlash": true,
-   "flashModel": "DeepSeek V4.1 Flash-1017",
-   "flashIndex": 63.0,
+   "flashModel": "GLM-5.3-Flash",
+   "flashIndex": 52.9,
    "families": [
     "deepseek",
     "glm",
@@ -2917,12 +5425,34 @@ window.WIZARD_DATA = {
     {
      "name": "Kimi K3.1 Pro",
      "family": "kimi",
-     "index": 75.1,
+     "index": 71.5,
      "swe": null,
      "terminal": 63.6,
      "outputPrice": 8.1,
      "costPerSolved": null,
      "tier": "frontier",
+     "scores": {
+      "coding": 71.5,
+      "reasoning": 58.3,
+      "math": 63.1,
+      "knowledge": null,
+      "agentic": 49.6,
+      "overall": 57.6
+     },
+     "z": {
+      "coding": 0.8598107617920443,
+      "reasoning": 0.5518286641600344,
+      "math": 0.8762818514575217,
+      "agentic": -0.028899725695525992
+     },
+     "tiers": {
+      "coding": "frontier",
+      "reasoning": "strong",
+      "math": "frontier",
+      "knowledge": "unranked",
+      "agentic": "capable",
+      "overall": "strong"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": 985.07,
@@ -2934,10 +5464,33 @@ window.WIZARD_DATA = {
      "family": "glm",
      "index": 65.7,
      "swe": 95.4,
-     "terminal": null,
+     "terminal": 41.2,
      "outputPrice": 1.4,
      "costPerSolved": 0.36,
      "tier": "frontier",
+     "scores": {
+      "coding": 65.7,
+      "reasoning": 50.6,
+      "math": 47.0,
+      "knowledge": 48.8,
+      "agentic": 50.1,
+      "overall": 50.6
+     },
+     "z": {
+      "coding": 0.45051855466684665,
+      "reasoning": 0.037861899743713914,
+      "math": -0.1988885588825331,
+      "knowledge": -0.08256693414310605,
+      "agentic": 0.005527267964504337
+     },
+     "tiers": {
+      "coding": "frontier",
+      "reasoning": "capable",
+      "math": "capable",
+      "knowledge": "capable",
+      "agentic": "capable",
+      "overall": "capable"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": 985.07,
@@ -2953,6 +5506,28 @@ window.WIZARD_DATA = {
      "outputPrice": 1.5791,
      "costPerSolved": 0.1,
      "tier": "frontier",
+     "scores": {
+      "coding": 51.9,
+      "reasoning": 43.9,
+      "math": 37.1,
+      "knowledge": 50.3,
+      "agentic": null,
+      "overall": 44.1
+     },
+     "z": {
+      "coding": -0.5233146278034518,
+      "reasoning": -0.4071902139289871,
+      "math": -0.8580369262703016,
+      "knowledge": 0.01763646979400776
+     },
+     "tiers": {
+      "coding": "frontier",
+      "reasoning": "budget",
+      "math": "budget",
+      "knowledge": "capable",
+      "agentic": "unranked",
+      "overall": "budget"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": 985.07,
@@ -2962,27 +5537,35 @@ window.WIZARD_DATA = {
     {
      "name": "Qwen3.8-27B",
      "family": "qwen",
-     "index": 72.2,
+     "index": 73.9,
      "swe": 86.0,
      "terminal": null,
      "outputPrice": 1.96,
      "costPerSolved": 1.26,
      "tier": "strong",
-     "flash": false,
-     "evidence": "A",
-     "capacity": 985.07,
-     "sharedCapacity": true,
-     "scored": true
-    },
-    {
-     "name": "GLM-5.4",
-     "family": "glm",
-     "index": 64.3,
-     "swe": null,
-     "terminal": null,
-     "outputPrice": 4.4,
-     "costPerSolved": null,
-     "tier": "strong",
+     "scores": {
+      "coding": 73.9,
+      "reasoning": 42.5,
+      "math": 43.7,
+      "knowledge": 37.4,
+      "agentic": 41.0,
+      "overall": 46.3
+     },
+     "z": {
+      "coding": 1.0291730543955748,
+      "reasoning": -0.5003492603853991,
+      "math": -0.4220028688554114,
+      "knowledge": -0.8379766580192688,
+      "agentic": -0.6017492502906133
+     },
+     "tiers": {
+      "coding": "strong",
+      "reasoning": "budget",
+      "math": "budget",
+      "knowledge": "budget",
+      "agentic": "budget",
+      "overall": "capable"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": 985.07,
@@ -2992,28 +5575,35 @@ window.WIZARD_DATA = {
     {
      "name": "Qwen3.8 Max",
      "family": "qwen",
-     "index": 64.1,
+     "index": 64.8,
      "swe": 85.6,
      "terminal": null,
      "outputPrice": 6.0,
      "costPerSolved": null,
      "tier": "strong",
+     "scores": {
+      "coding": 64.8,
+      "reasoning": 47.5,
+      "math": 47.9,
+      "knowledge": 51.5,
+      "agentic": null,
+      "overall": 50.6
+     },
+     "z": {
+      "coding": 0.38700769494052245,
+      "reasoning": -0.16636194882958383,
+      "math": -0.1379527184366946,
+      "knowledge": 0.09850032101011998
+     },
+     "tiers": {
+      "coding": "strong",
+      "reasoning": "capable",
+      "math": "capable",
+      "knowledge": "capable",
+      "agentic": "unranked",
+      "overall": "capable"
+     },
      "flash": false,
-     "evidence": "A",
-     "capacity": 985.07,
-     "sharedCapacity": true,
-     "scored": true
-    },
-    {
-     "name": "DeepSeek V4.1 Flash-1017",
-     "family": "deepseek",
-     "index": 63.0,
-     "swe": null,
-     "terminal": 31.8,
-     "outputPrice": 0.25,
-     "costPerSolved": null,
-     "tier": "strong",
-     "flash": true,
      "evidence": "A",
      "capacity": 985.07,
      "sharedCapacity": true,
@@ -3022,12 +5612,35 @@ window.WIZARD_DATA = {
     {
      "name": "Kimi K3",
      "family": "kimi",
-     "index": 58.2,
+     "index": 59.1,
      "swe": 93.3,
      "terminal": 17.2,
      "outputPrice": 15.9,
      "costPerSolved": 0.81,
      "tier": "strong",
+     "scores": {
+      "coding": 59.1,
+      "reasoning": 49.0,
+      "math": 53.5,
+      "knowledge": 52.9,
+      "agentic": 42.4,
+      "overall": 49.6
+     },
+     "z": {
+      "coding": -0.015227749992861294,
+      "reasoning": -0.06599298131927021,
+      "math": 0.23320776419588246,
+      "knowledge": 0.195173974999827,
+      "agentic": -0.5098427776315532
+     },
+     "tiers": {
+      "coding": "strong",
+      "reasoning": "capable",
+      "math": "strong",
+      "knowledge": "capable",
+      "agentic": "budget",
+      "overall": "capable"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": 985.07,
@@ -3037,13 +5650,112 @@ window.WIZARD_DATA = {
     {
      "name": "GLM-5.3-Flash",
      "family": "glm",
-     "index": 54.0,
+     "index": 52.9,
      "swe": 92.0,
      "terminal": 37.4,
      "outputPrice": 0.24,
      "costPerSolved": 0.02,
      "tier": "strong",
+     "scores": {
+      "coding": 52.9,
+      "reasoning": 41.0,
+      "math": 40.8,
+      "knowledge": 52.7,
+      "agentic": 47.5,
+      "overall": 45.5
+     },
+     "z": {
+      "coding": -0.4527470058853143,
+      "reasoning": -0.5983382261376676,
+      "math": -0.6144180229900583,
+      "knowledge": 0.1817496537827371,
+      "agentic": -0.16543241558876964
+     },
+     "tiers": {
+      "coding": "strong",
+      "reasoning": "budget",
+      "math": "budget",
+      "knowledge": "capable",
+      "agentic": "capable",
+      "overall": "budget"
+     },
      "flash": true,
+     "evidence": "A",
+     "capacity": 985.07,
+     "sharedCapacity": true,
+     "scored": true
+    },
+    {
+     "name": "GLM-5.4",
+     "family": "glm",
+     "index": 61.2,
+     "swe": null,
+     "terminal": 44.2,
+     "outputPrice": 4.4,
+     "costPerSolved": null,
+     "tier": "capable",
+     "scores": {
+      "coding": 61.2,
+      "reasoning": 49.7,
+      "math": 48.9,
+      "knowledge": 47.2,
+      "agentic": 53.7,
+      "overall": 50.3
+     },
+     "z": {
+      "coding": 0.13296425603522766,
+      "reasoning": -0.016954897860394093,
+      "math": -0.07545036815051072,
+      "knowledge": -0.1841183279520774,
+      "agentic": 0.24846997617178807
+     },
+     "tiers": {
+      "coding": "capable",
+      "reasoning": "capable",
+      "math": "capable",
+      "knowledge": "capable",
+      "agentic": "strong",
+      "overall": "capable"
+     },
+     "flash": false,
+     "evidence": "A",
+     "capacity": 985.07,
+     "sharedCapacity": true,
+     "scored": true
+    },
+    {
+     "name": "DeepSeek V4.1 Flash-1017",
+     "family": "deepseek",
+     "index": 59.5,
+     "swe": null,
+     "terminal": 31.8,
+     "outputPrice": 0.25,
+     "costPerSolved": null,
+     "tier": "capable",
+     "scores": {
+      "coding": 59.5,
+      "reasoning": 54.1,
+      "math": 50.5,
+      "knowledge": 50.2,
+      "agentic": 50.5,
+      "overall": 51.0
+     },
+     "z": {
+      "coding": 0.012999298774393627,
+      "reasoning": 0.2726455561704283,
+      "math": 0.03517548021544428,
+      "knowledge": 0.014496905150593091,
+      "agentic": 0.030138179627125703
+     },
+     "tiers": {
+      "coding": "capable",
+      "reasoning": "strong",
+      "math": "capable",
+      "knowledge": "capable",
+      "agentic": "capable",
+      "overall": "capable"
+     },
+     "flash": false,
      "evidence": "A",
      "capacity": 985.07,
      "sharedCapacity": true,
@@ -3058,6 +5770,29 @@ window.WIZARD_DATA = {
      "outputPrice": 1.2,
      "costPerSolved": 0.56,
      "tier": "capable",
+     "scores": {
+      "coding": 29.3,
+      "reasoning": 36.1,
+      "math": 39.5,
+      "knowledge": 53.2,
+      "agentic": 37.3,
+      "overall": 38.0
+     },
+     "z": {
+      "coding": -2.1181428831533604,
+      "reasoning": -0.9258791298407246,
+      "math": -0.6981040222853936,
+      "knowledge": 0.21501102833121197,
+      "agentic": -0.8447722107609889
+     },
+     "tiers": {
+      "coding": "capable",
+      "reasoning": "budget",
+      "math": "budget",
+      "knowledge": "strong",
+      "agentic": "budget",
+      "overall": "budget"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": 985.07,
@@ -3073,6 +5808,28 @@ window.WIZARD_DATA = {
      "outputPrice": 0.36,
      "costPerSolved": 0.55,
      "tier": "budget",
+     "scores": {
+      "coding": null,
+      "reasoning": 28.0,
+      "math": 50.7,
+      "knowledge": 42.5,
+      "agentic": 14.9,
+      "overall": 35.7
+     },
+     "z": {
+      "reasoning": -1.46554241367008,
+      "math": 0.04563065636610858,
+      "knowledge": -0.5024843369287434,
+      "agentic": -2.3429189113725726
+     },
+     "tiers": {
+      "coding": "budget",
+      "reasoning": "budget",
+      "math": "capable",
+      "knowledge": "budget",
+      "agentic": "budget",
+      "overall": "budget"
+     },
      "flash": false,
      "evidence": "B",
      "capacity": 985.07,
@@ -3080,6 +5837,7 @@ window.WIZARD_DATA = {
      "scored": true
     }
    ],
+   "freeModels": [],
    "planCapacity": 985.07,
    "capacityBasis": "benchmark estimate",
    "lineupPartial": false,
@@ -3087,13 +5845,14 @@ window.WIZARD_DATA = {
    "capacityModel": "DeepSeek V4 Pro",
    "requestsPerDollar": 98.507,
    "free": false,
-   "strength": 75.1,
+   "hasFreeModels": false,
+   "strength": 71.5,
    "strengthModel": "Kimi K3.1 Pro",
    "tier": "frontier",
    "tierModel": "Kimi K3.1 Pro",
    "hasFlash": true,
-   "flashModel": "DeepSeek V4.1 Flash-1017",
-   "flashIndex": 63.0,
+   "flashModel": "GLM-5.3-Flash",
+   "flashIndex": 52.9,
    "families": [
     "deepseek",
     "glm",
@@ -3120,12 +5879,34 @@ window.WIZARD_DATA = {
     {
      "name": "Kimi K3.1 Pro",
      "family": "kimi",
-     "index": 75.1,
+     "index": 71.5,
      "swe": null,
      "terminal": 63.6,
      "outputPrice": 8.1,
      "costPerSolved": null,
      "tier": "frontier",
+     "scores": {
+      "coding": 71.5,
+      "reasoning": 58.3,
+      "math": 63.1,
+      "knowledge": null,
+      "agentic": 49.6,
+      "overall": 57.6
+     },
+     "z": {
+      "coding": 0.8598107617920443,
+      "reasoning": 0.5518286641600344,
+      "math": 0.8762818514575217,
+      "agentic": -0.028899725695525992
+     },
+     "tiers": {
+      "coding": "frontier",
+      "reasoning": "strong",
+      "math": "frontier",
+      "knowledge": "unranked",
+      "agentic": "capable",
+      "overall": "strong"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": 2189.05,
@@ -3137,10 +5918,33 @@ window.WIZARD_DATA = {
      "family": "glm",
      "index": 65.7,
      "swe": 95.4,
-     "terminal": null,
+     "terminal": 41.2,
      "outputPrice": 1.4,
      "costPerSolved": 0.36,
      "tier": "frontier",
+     "scores": {
+      "coding": 65.7,
+      "reasoning": 50.6,
+      "math": 47.0,
+      "knowledge": 48.8,
+      "agentic": 50.1,
+      "overall": 50.6
+     },
+     "z": {
+      "coding": 0.45051855466684665,
+      "reasoning": 0.037861899743713914,
+      "math": -0.1988885588825331,
+      "knowledge": -0.08256693414310605,
+      "agentic": 0.005527267964504337
+     },
+     "tiers": {
+      "coding": "frontier",
+      "reasoning": "capable",
+      "math": "capable",
+      "knowledge": "capable",
+      "agentic": "capable",
+      "overall": "capable"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": 2189.05,
@@ -3156,6 +5960,28 @@ window.WIZARD_DATA = {
      "outputPrice": 1.5791,
      "costPerSolved": 0.1,
      "tier": "frontier",
+     "scores": {
+      "coding": 51.9,
+      "reasoning": 43.9,
+      "math": 37.1,
+      "knowledge": 50.3,
+      "agentic": null,
+      "overall": 44.1
+     },
+     "z": {
+      "coding": -0.5233146278034518,
+      "reasoning": -0.4071902139289871,
+      "math": -0.8580369262703016,
+      "knowledge": 0.01763646979400776
+     },
+     "tiers": {
+      "coding": "frontier",
+      "reasoning": "budget",
+      "math": "budget",
+      "knowledge": "capable",
+      "agentic": "unranked",
+      "overall": "budget"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": 2189.05,
@@ -3165,27 +5991,35 @@ window.WIZARD_DATA = {
     {
      "name": "Qwen3.8-27B",
      "family": "qwen",
-     "index": 72.2,
+     "index": 73.9,
      "swe": 86.0,
      "terminal": null,
      "outputPrice": 1.96,
      "costPerSolved": 1.26,
      "tier": "strong",
-     "flash": false,
-     "evidence": "A",
-     "capacity": 2189.05,
-     "sharedCapacity": true,
-     "scored": true
-    },
-    {
-     "name": "GLM-5.4",
-     "family": "glm",
-     "index": 64.3,
-     "swe": null,
-     "terminal": null,
-     "outputPrice": 4.4,
-     "costPerSolved": null,
-     "tier": "strong",
+     "scores": {
+      "coding": 73.9,
+      "reasoning": 42.5,
+      "math": 43.7,
+      "knowledge": 37.4,
+      "agentic": 41.0,
+      "overall": 46.3
+     },
+     "z": {
+      "coding": 1.0291730543955748,
+      "reasoning": -0.5003492603853991,
+      "math": -0.4220028688554114,
+      "knowledge": -0.8379766580192688,
+      "agentic": -0.6017492502906133
+     },
+     "tiers": {
+      "coding": "strong",
+      "reasoning": "budget",
+      "math": "budget",
+      "knowledge": "budget",
+      "agentic": "budget",
+      "overall": "capable"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": 2189.05,
@@ -3195,28 +6029,35 @@ window.WIZARD_DATA = {
     {
      "name": "Qwen3.8 Max",
      "family": "qwen",
-     "index": 64.1,
+     "index": 64.8,
      "swe": 85.6,
      "terminal": null,
      "outputPrice": 6.0,
      "costPerSolved": null,
      "tier": "strong",
+     "scores": {
+      "coding": 64.8,
+      "reasoning": 47.5,
+      "math": 47.9,
+      "knowledge": 51.5,
+      "agentic": null,
+      "overall": 50.6
+     },
+     "z": {
+      "coding": 0.38700769494052245,
+      "reasoning": -0.16636194882958383,
+      "math": -0.1379527184366946,
+      "knowledge": 0.09850032101011998
+     },
+     "tiers": {
+      "coding": "strong",
+      "reasoning": "capable",
+      "math": "capable",
+      "knowledge": "capable",
+      "agentic": "unranked",
+      "overall": "capable"
+     },
      "flash": false,
-     "evidence": "A",
-     "capacity": 2189.05,
-     "sharedCapacity": true,
-     "scored": true
-    },
-    {
-     "name": "DeepSeek V4.1 Flash-1017",
-     "family": "deepseek",
-     "index": 63.0,
-     "swe": null,
-     "terminal": 31.8,
-     "outputPrice": 0.25,
-     "costPerSolved": null,
-     "tier": "strong",
-     "flash": true,
      "evidence": "A",
      "capacity": 2189.05,
      "sharedCapacity": true,
@@ -3225,12 +6066,35 @@ window.WIZARD_DATA = {
     {
      "name": "Kimi K3",
      "family": "kimi",
-     "index": 58.2,
+     "index": 59.1,
      "swe": 93.3,
      "terminal": 17.2,
      "outputPrice": 15.9,
      "costPerSolved": 0.81,
      "tier": "strong",
+     "scores": {
+      "coding": 59.1,
+      "reasoning": 49.0,
+      "math": 53.5,
+      "knowledge": 52.9,
+      "agentic": 42.4,
+      "overall": 49.6
+     },
+     "z": {
+      "coding": -0.015227749992861294,
+      "reasoning": -0.06599298131927021,
+      "math": 0.23320776419588246,
+      "knowledge": 0.195173974999827,
+      "agentic": -0.5098427776315532
+     },
+     "tiers": {
+      "coding": "strong",
+      "reasoning": "capable",
+      "math": "strong",
+      "knowledge": "capable",
+      "agentic": "budget",
+      "overall": "capable"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": 2189.05,
@@ -3240,13 +6104,112 @@ window.WIZARD_DATA = {
     {
      "name": "GLM-5.3-Flash",
      "family": "glm",
-     "index": 54.0,
+     "index": 52.9,
      "swe": 92.0,
      "terminal": 37.4,
      "outputPrice": 0.24,
      "costPerSolved": 0.02,
      "tier": "strong",
+     "scores": {
+      "coding": 52.9,
+      "reasoning": 41.0,
+      "math": 40.8,
+      "knowledge": 52.7,
+      "agentic": 47.5,
+      "overall": 45.5
+     },
+     "z": {
+      "coding": -0.4527470058853143,
+      "reasoning": -0.5983382261376676,
+      "math": -0.6144180229900583,
+      "knowledge": 0.1817496537827371,
+      "agentic": -0.16543241558876964
+     },
+     "tiers": {
+      "coding": "strong",
+      "reasoning": "budget",
+      "math": "budget",
+      "knowledge": "capable",
+      "agentic": "capable",
+      "overall": "budget"
+     },
      "flash": true,
+     "evidence": "A",
+     "capacity": 2189.05,
+     "sharedCapacity": true,
+     "scored": true
+    },
+    {
+     "name": "GLM-5.4",
+     "family": "glm",
+     "index": 61.2,
+     "swe": null,
+     "terminal": 44.2,
+     "outputPrice": 4.4,
+     "costPerSolved": null,
+     "tier": "capable",
+     "scores": {
+      "coding": 61.2,
+      "reasoning": 49.7,
+      "math": 48.9,
+      "knowledge": 47.2,
+      "agentic": 53.7,
+      "overall": 50.3
+     },
+     "z": {
+      "coding": 0.13296425603522766,
+      "reasoning": -0.016954897860394093,
+      "math": -0.07545036815051072,
+      "knowledge": -0.1841183279520774,
+      "agentic": 0.24846997617178807
+     },
+     "tiers": {
+      "coding": "capable",
+      "reasoning": "capable",
+      "math": "capable",
+      "knowledge": "capable",
+      "agentic": "strong",
+      "overall": "capable"
+     },
+     "flash": false,
+     "evidence": "A",
+     "capacity": 2189.05,
+     "sharedCapacity": true,
+     "scored": true
+    },
+    {
+     "name": "DeepSeek V4.1 Flash-1017",
+     "family": "deepseek",
+     "index": 59.5,
+     "swe": null,
+     "terminal": 31.8,
+     "outputPrice": 0.25,
+     "costPerSolved": null,
+     "tier": "capable",
+     "scores": {
+      "coding": 59.5,
+      "reasoning": 54.1,
+      "math": 50.5,
+      "knowledge": 50.2,
+      "agentic": 50.5,
+      "overall": 51.0
+     },
+     "z": {
+      "coding": 0.012999298774393627,
+      "reasoning": 0.2726455561704283,
+      "math": 0.03517548021544428,
+      "knowledge": 0.014496905150593091,
+      "agentic": 0.030138179627125703
+     },
+     "tiers": {
+      "coding": "capable",
+      "reasoning": "strong",
+      "math": "capable",
+      "knowledge": "capable",
+      "agentic": "capable",
+      "overall": "capable"
+     },
+     "flash": false,
      "evidence": "A",
      "capacity": 2189.05,
      "sharedCapacity": true,
@@ -3261,6 +6224,29 @@ window.WIZARD_DATA = {
      "outputPrice": 1.2,
      "costPerSolved": 0.56,
      "tier": "capable",
+     "scores": {
+      "coding": 29.3,
+      "reasoning": 36.1,
+      "math": 39.5,
+      "knowledge": 53.2,
+      "agentic": 37.3,
+      "overall": 38.0
+     },
+     "z": {
+      "coding": -2.1181428831533604,
+      "reasoning": -0.9258791298407246,
+      "math": -0.6981040222853936,
+      "knowledge": 0.21501102833121197,
+      "agentic": -0.8447722107609889
+     },
+     "tiers": {
+      "coding": "capable",
+      "reasoning": "budget",
+      "math": "budget",
+      "knowledge": "strong",
+      "agentic": "budget",
+      "overall": "budget"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": 2189.05,
@@ -3276,6 +6262,28 @@ window.WIZARD_DATA = {
      "outputPrice": 0.36,
      "costPerSolved": 0.55,
      "tier": "budget",
+     "scores": {
+      "coding": null,
+      "reasoning": 28.0,
+      "math": 50.7,
+      "knowledge": 42.5,
+      "agentic": 14.9,
+      "overall": 35.7
+     },
+     "z": {
+      "reasoning": -1.46554241367008,
+      "math": 0.04563065636610858,
+      "knowledge": -0.5024843369287434,
+      "agentic": -2.3429189113725726
+     },
+     "tiers": {
+      "coding": "budget",
+      "reasoning": "budget",
+      "math": "capable",
+      "knowledge": "budget",
+      "agentic": "budget",
+      "overall": "budget"
+     },
      "flash": false,
      "evidence": "B",
      "capacity": 2189.05,
@@ -3283,6 +6291,7 @@ window.WIZARD_DATA = {
      "scored": true
     }
    ],
+   "freeModels": [],
    "planCapacity": 2189.05,
    "capacityBasis": "benchmark estimate",
    "lineupPartial": false,
@@ -3290,13 +6299,14 @@ window.WIZARD_DATA = {
    "capacityModel": "DeepSeek V4 Pro",
    "requestsPerDollar": 43.781000000000006,
    "free": false,
-   "strength": 75.1,
+   "hasFreeModels": false,
+   "strength": 71.5,
    "strengthModel": "Kimi K3.1 Pro",
    "tier": "frontier",
    "tierModel": "Kimi K3.1 Pro",
    "hasFlash": true,
-   "flashModel": "DeepSeek V4.1 Flash-1017",
-   "flashIndex": 63.0,
+   "flashModel": "GLM-5.3-Flash",
+   "flashIndex": 52.9,
    "families": [
     "deepseek",
     "glm",
@@ -3323,12 +6333,34 @@ window.WIZARD_DATA = {
     {
      "name": "Kimi K3.1 Pro",
      "family": "kimi",
-     "index": 75.1,
+     "index": 71.5,
      "swe": null,
      "terminal": 63.6,
      "outputPrice": 8.1,
      "costPerSolved": null,
      "tier": "frontier",
+     "scores": {
+      "coding": 71.5,
+      "reasoning": 58.3,
+      "math": 63.1,
+      "knowledge": null,
+      "agentic": 49.6,
+      "overall": 57.6
+     },
+     "z": {
+      "coding": 0.8598107617920443,
+      "reasoning": 0.5518286641600344,
+      "math": 0.8762818514575217,
+      "agentic": -0.028899725695525992
+     },
+     "tiers": {
+      "coding": "frontier",
+      "reasoning": "strong",
+      "math": "frontier",
+      "knowledge": "unranked",
+      "agentic": "capable",
+      "overall": "strong"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": 3776.12,
@@ -3340,10 +6372,33 @@ window.WIZARD_DATA = {
      "family": "glm",
      "index": 65.7,
      "swe": 95.4,
-     "terminal": null,
+     "terminal": 41.2,
      "outputPrice": 1.4,
      "costPerSolved": 0.36,
      "tier": "frontier",
+     "scores": {
+      "coding": 65.7,
+      "reasoning": 50.6,
+      "math": 47.0,
+      "knowledge": 48.8,
+      "agentic": 50.1,
+      "overall": 50.6
+     },
+     "z": {
+      "coding": 0.45051855466684665,
+      "reasoning": 0.037861899743713914,
+      "math": -0.1988885588825331,
+      "knowledge": -0.08256693414310605,
+      "agentic": 0.005527267964504337
+     },
+     "tiers": {
+      "coding": "frontier",
+      "reasoning": "capable",
+      "math": "capable",
+      "knowledge": "capable",
+      "agentic": "capable",
+      "overall": "capable"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": 3776.12,
@@ -3359,6 +6414,28 @@ window.WIZARD_DATA = {
      "outputPrice": 1.5791,
      "costPerSolved": 0.1,
      "tier": "frontier",
+     "scores": {
+      "coding": 51.9,
+      "reasoning": 43.9,
+      "math": 37.1,
+      "knowledge": 50.3,
+      "agentic": null,
+      "overall": 44.1
+     },
+     "z": {
+      "coding": -0.5233146278034518,
+      "reasoning": -0.4071902139289871,
+      "math": -0.8580369262703016,
+      "knowledge": 0.01763646979400776
+     },
+     "tiers": {
+      "coding": "frontier",
+      "reasoning": "budget",
+      "math": "budget",
+      "knowledge": "capable",
+      "agentic": "unranked",
+      "overall": "budget"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": 3776.12,
@@ -3368,27 +6445,35 @@ window.WIZARD_DATA = {
     {
      "name": "Qwen3.8-27B",
      "family": "qwen",
-     "index": 72.2,
+     "index": 73.9,
      "swe": 86.0,
      "terminal": null,
      "outputPrice": 1.96,
      "costPerSolved": 1.26,
      "tier": "strong",
-     "flash": false,
-     "evidence": "A",
-     "capacity": 3776.12,
-     "sharedCapacity": true,
-     "scored": true
-    },
-    {
-     "name": "GLM-5.4",
-     "family": "glm",
-     "index": 64.3,
-     "swe": null,
-     "terminal": null,
-     "outputPrice": 4.4,
-     "costPerSolved": null,
-     "tier": "strong",
+     "scores": {
+      "coding": 73.9,
+      "reasoning": 42.5,
+      "math": 43.7,
+      "knowledge": 37.4,
+      "agentic": 41.0,
+      "overall": 46.3
+     },
+     "z": {
+      "coding": 1.0291730543955748,
+      "reasoning": -0.5003492603853991,
+      "math": -0.4220028688554114,
+      "knowledge": -0.8379766580192688,
+      "agentic": -0.6017492502906133
+     },
+     "tiers": {
+      "coding": "strong",
+      "reasoning": "budget",
+      "math": "budget",
+      "knowledge": "budget",
+      "agentic": "budget",
+      "overall": "capable"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": 3776.12,
@@ -3398,28 +6483,35 @@ window.WIZARD_DATA = {
     {
      "name": "Qwen3.8 Max",
      "family": "qwen",
-     "index": 64.1,
+     "index": 64.8,
      "swe": 85.6,
      "terminal": null,
      "outputPrice": 6.0,
      "costPerSolved": null,
      "tier": "strong",
+     "scores": {
+      "coding": 64.8,
+      "reasoning": 47.5,
+      "math": 47.9,
+      "knowledge": 51.5,
+      "agentic": null,
+      "overall": 50.6
+     },
+     "z": {
+      "coding": 0.38700769494052245,
+      "reasoning": -0.16636194882958383,
+      "math": -0.1379527184366946,
+      "knowledge": 0.09850032101011998
+     },
+     "tiers": {
+      "coding": "strong",
+      "reasoning": "capable",
+      "math": "capable",
+      "knowledge": "capable",
+      "agentic": "unranked",
+      "overall": "capable"
+     },
      "flash": false,
-     "evidence": "A",
-     "capacity": 3776.12,
-     "sharedCapacity": true,
-     "scored": true
-    },
-    {
-     "name": "DeepSeek V4.1 Flash-1017",
-     "family": "deepseek",
-     "index": 63.0,
-     "swe": null,
-     "terminal": 31.8,
-     "outputPrice": 0.25,
-     "costPerSolved": null,
-     "tier": "strong",
-     "flash": true,
      "evidence": "A",
      "capacity": 3776.12,
      "sharedCapacity": true,
@@ -3428,12 +6520,35 @@ window.WIZARD_DATA = {
     {
      "name": "Kimi K3",
      "family": "kimi",
-     "index": 58.2,
+     "index": 59.1,
      "swe": 93.3,
      "terminal": 17.2,
      "outputPrice": 15.9,
      "costPerSolved": 0.81,
      "tier": "strong",
+     "scores": {
+      "coding": 59.1,
+      "reasoning": 49.0,
+      "math": 53.5,
+      "knowledge": 52.9,
+      "agentic": 42.4,
+      "overall": 49.6
+     },
+     "z": {
+      "coding": -0.015227749992861294,
+      "reasoning": -0.06599298131927021,
+      "math": 0.23320776419588246,
+      "knowledge": 0.195173974999827,
+      "agentic": -0.5098427776315532
+     },
+     "tiers": {
+      "coding": "strong",
+      "reasoning": "capable",
+      "math": "strong",
+      "knowledge": "capable",
+      "agentic": "budget",
+      "overall": "capable"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": 3776.12,
@@ -3443,13 +6558,112 @@ window.WIZARD_DATA = {
     {
      "name": "GLM-5.3-Flash",
      "family": "glm",
-     "index": 54.0,
+     "index": 52.9,
      "swe": 92.0,
      "terminal": 37.4,
      "outputPrice": 0.24,
      "costPerSolved": 0.02,
      "tier": "strong",
+     "scores": {
+      "coding": 52.9,
+      "reasoning": 41.0,
+      "math": 40.8,
+      "knowledge": 52.7,
+      "agentic": 47.5,
+      "overall": 45.5
+     },
+     "z": {
+      "coding": -0.4527470058853143,
+      "reasoning": -0.5983382261376676,
+      "math": -0.6144180229900583,
+      "knowledge": 0.1817496537827371,
+      "agentic": -0.16543241558876964
+     },
+     "tiers": {
+      "coding": "strong",
+      "reasoning": "budget",
+      "math": "budget",
+      "knowledge": "capable",
+      "agentic": "capable",
+      "overall": "budget"
+     },
      "flash": true,
+     "evidence": "A",
+     "capacity": 3776.12,
+     "sharedCapacity": true,
+     "scored": true
+    },
+    {
+     "name": "GLM-5.4",
+     "family": "glm",
+     "index": 61.2,
+     "swe": null,
+     "terminal": 44.2,
+     "outputPrice": 4.4,
+     "costPerSolved": null,
+     "tier": "capable",
+     "scores": {
+      "coding": 61.2,
+      "reasoning": 49.7,
+      "math": 48.9,
+      "knowledge": 47.2,
+      "agentic": 53.7,
+      "overall": 50.3
+     },
+     "z": {
+      "coding": 0.13296425603522766,
+      "reasoning": -0.016954897860394093,
+      "math": -0.07545036815051072,
+      "knowledge": -0.1841183279520774,
+      "agentic": 0.24846997617178807
+     },
+     "tiers": {
+      "coding": "capable",
+      "reasoning": "capable",
+      "math": "capable",
+      "knowledge": "capable",
+      "agentic": "strong",
+      "overall": "capable"
+     },
+     "flash": false,
+     "evidence": "A",
+     "capacity": 3776.12,
+     "sharedCapacity": true,
+     "scored": true
+    },
+    {
+     "name": "DeepSeek V4.1 Flash-1017",
+     "family": "deepseek",
+     "index": 59.5,
+     "swe": null,
+     "terminal": 31.8,
+     "outputPrice": 0.25,
+     "costPerSolved": null,
+     "tier": "capable",
+     "scores": {
+      "coding": 59.5,
+      "reasoning": 54.1,
+      "math": 50.5,
+      "knowledge": 50.2,
+      "agentic": 50.5,
+      "overall": 51.0
+     },
+     "z": {
+      "coding": 0.012999298774393627,
+      "reasoning": 0.2726455561704283,
+      "math": 0.03517548021544428,
+      "knowledge": 0.014496905150593091,
+      "agentic": 0.030138179627125703
+     },
+     "tiers": {
+      "coding": "capable",
+      "reasoning": "strong",
+      "math": "capable",
+      "knowledge": "capable",
+      "agentic": "capable",
+      "overall": "capable"
+     },
+     "flash": false,
      "evidence": "A",
      "capacity": 3776.12,
      "sharedCapacity": true,
@@ -3464,6 +6678,29 @@ window.WIZARD_DATA = {
      "outputPrice": 1.2,
      "costPerSolved": 0.56,
      "tier": "capable",
+     "scores": {
+      "coding": 29.3,
+      "reasoning": 36.1,
+      "math": 39.5,
+      "knowledge": 53.2,
+      "agentic": 37.3,
+      "overall": 38.0
+     },
+     "z": {
+      "coding": -2.1181428831533604,
+      "reasoning": -0.9258791298407246,
+      "math": -0.6981040222853936,
+      "knowledge": 0.21501102833121197,
+      "agentic": -0.8447722107609889
+     },
+     "tiers": {
+      "coding": "capable",
+      "reasoning": "budget",
+      "math": "budget",
+      "knowledge": "strong",
+      "agentic": "budget",
+      "overall": "budget"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": 3776.12,
@@ -3479,6 +6716,28 @@ window.WIZARD_DATA = {
      "outputPrice": 0.36,
      "costPerSolved": 0.55,
      "tier": "budget",
+     "scores": {
+      "coding": null,
+      "reasoning": 28.0,
+      "math": 50.7,
+      "knowledge": 42.5,
+      "agentic": 14.9,
+      "overall": 35.7
+     },
+     "z": {
+      "reasoning": -1.46554241367008,
+      "math": 0.04563065636610858,
+      "knowledge": -0.5024843369287434,
+      "agentic": -2.3429189113725726
+     },
+     "tiers": {
+      "coding": "budget",
+      "reasoning": "budget",
+      "math": "capable",
+      "knowledge": "budget",
+      "agentic": "budget",
+      "overall": "budget"
+     },
      "flash": false,
      "evidence": "B",
      "capacity": 3776.12,
@@ -3486,6 +6745,7 @@ window.WIZARD_DATA = {
      "scored": true
     }
    ],
+   "freeModels": [],
    "planCapacity": 3776.12,
    "capacityBasis": "benchmark estimate",
    "lineupPartial": false,
@@ -3493,13 +6753,14 @@ window.WIZARD_DATA = {
    "capacityModel": "DeepSeek V4 Pro",
    "requestsPerDollar": 37.7612,
    "free": false,
-   "strength": 75.1,
+   "hasFreeModels": false,
+   "strength": 71.5,
    "strengthModel": "Kimi K3.1 Pro",
    "tier": "frontier",
    "tierModel": "Kimi K3.1 Pro",
    "hasFlash": true,
-   "flashModel": "DeepSeek V4.1 Flash-1017",
-   "flashIndex": 63.0,
+   "flashModel": "GLM-5.3-Flash",
+   "flashIndex": 52.9,
    "families": [
     "deepseek",
     "glm",
@@ -3526,12 +6787,35 @@ window.WIZARD_DATA = {
     {
      "name": "GPT-6 Luna",
      "family": "openai",
-     "index": 51.1,
+     "index": 48.9,
      "swe": null,
      "terminal": null,
      "outputPrice": 0.5,
      "costPerSolved": null,
-     "tier": "capable",
+     "tier": "budget",
+     "scores": {
+      "coding": 48.9,
+      "reasoning": 46.2,
+      "math": 54.5,
+      "knowledge": 48.7,
+      "agentic": 40.2,
+      "overall": 46.1
+     },
+     "z": {
+      "coding": -0.7350174935578645,
+      "reasoning": -0.25571430674765994,
+      "math": 0.29667607529113926,
+      "knowledge": -0.08448254327883584,
+      "agentic": -0.6522665971971288
+     },
+     "tiers": {
+      "coding": "budget",
+      "reasoning": "capable",
+      "math": "strong",
+      "knowledge": "capable",
+      "agentic": "budget",
+      "overall": "capable"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": null,
@@ -3539,6 +6823,7 @@ window.WIZARD_DATA = {
      "scored": true
     }
    ],
+   "freeModels": [],
    "planCapacity": null,
    "capacityBasis": "none",
    "lineupPartial": false,
@@ -3546,9 +6831,10 @@ window.WIZARD_DATA = {
    "capacityModel": null,
    "requestsPerDollar": null,
    "free": false,
-   "strength": 51.1,
+   "hasFreeModels": false,
+   "strength": 48.9,
    "strengthModel": "GPT-6 Luna",
-   "tier": "capable",
+   "tier": "budget",
    "tierModel": "GPT-6 Luna",
    "hasFlash": false,
    "flashModel": null,
@@ -3574,12 +6860,35 @@ window.WIZARD_DATA = {
     {
      "name": "GPT-6 Astra",
      "family": "openai",
-     "index": 81.0,
+     "index": 79.6,
      "swe": null,
      "terminal": 59.6,
      "outputPrice": 50.0,
      "costPerSolved": null,
      "tier": "frontier",
+     "scores": {
+      "coding": 79.6,
+      "reasoning": 67.2,
+      "math": 65.4,
+      "knowledge": 62.5,
+      "agentic": 61.9,
+      "overall": 64.3
+     },
+     "z": {
+      "coding": 1.431408499328958,
+      "reasoning": 1.1443319961014344,
+      "math": 1.0293863395986558,
+      "knowledge": 0.8353568901770907,
+      "agentic": 0.7905603246305557
+     },
+     "tiers": {
+      "coding": "frontier",
+      "reasoning": "frontier",
+      "math": "frontier",
+      "knowledge": "frontier",
+      "agentic": "strong",
+      "overall": "frontier"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": 176.0,
@@ -3589,12 +6898,35 @@ window.WIZARD_DATA = {
     {
      "name": "GPT-6.1 Sol",
      "family": "openai",
-     "index": 76.6,
+     "index": 75.5,
      "swe": null,
      "terminal": 55.0,
      "outputPrice": 10.0,
      "costPerSolved": null,
      "tier": "frontier",
+     "scores": {
+      "coding": 75.5,
+      "reasoning": 65.2,
+      "math": 65.7,
+      "knowledge": 61.8,
+      "agentic": 53.1,
+      "overall": 61.5
+     },
+     "z": {
+      "coding": 1.1420812494645944,
+      "reasoning": 1.01441934454552,
+      "math": 1.0465088911293028,
+      "knowledge": 0.7858878383564053,
+      "agentic": 0.20517358873250233
+     },
+     "tiers": {
+      "coding": "frontier",
+      "reasoning": "frontier",
+      "math": "frontier",
+      "knowledge": "strong",
+      "agentic": "strong",
+      "overall": "strong"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": 528.0,
@@ -3604,12 +6936,35 @@ window.WIZARD_DATA = {
     {
      "name": "GPT-6.1 Terra",
      "family": "openai",
-     "index": 74.3,
+     "index": 71.8,
      "swe": null,
      "terminal": 49.5,
      "outputPrice": 5.0,
      "costPerSolved": null,
-     "tier": "frontier",
+     "tier": "strong",
+     "scores": {
+      "coding": 71.8,
+      "reasoning": 61.5,
+      "math": 62.1,
+      "knowledge": 55.7,
+      "agentic": 54.5,
+      "overall": 58.6
+     },
+     "z": {
+      "coding": 0.8809810483674854,
+      "reasoning": 0.7658836255120618,
+      "math": 0.809728932673785,
+      "knowledge": 0.3798123248885177,
+      "agentic": 0.29893715736990395
+     },
+     "tiers": {
+      "coding": "strong",
+      "reasoning": "strong",
+      "math": "frontier",
+      "knowledge": "strong",
+      "agentic": "strong",
+      "overall": "strong"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": 1232.0,
@@ -3625,6 +6980,29 @@ window.WIZARD_DATA = {
      "outputPrice": 10.0,
      "costPerSolved": null,
      "tier": "strong",
+     "scores": {
+      "coding": 67.5,
+      "reasoning": 59.9,
+      "math": 62.2,
+      "knowledge": 56.9,
+      "agentic": 45.2,
+      "overall": 56.0
+     },
+     "z": {
+      "coding": 0.577540274119494,
+      "reasoning": 0.6576747256936054,
+      "math": 0.8161781993368036,
+      "knowledge": 0.45680361304511363,
+      "agentic": -0.3202173743861483
+     },
+     "tiers": {
+      "coding": "strong",
+      "reasoning": "strong",
+      "math": "frontier",
+      "knowledge": "strong",
+      "agentic": "budget",
+      "overall": "strong"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": 528.0,
@@ -3640,6 +7018,29 @@ window.WIZARD_DATA = {
      "outputPrice": 30.0,
      "costPerSolved": null,
      "tier": "strong",
+     "scores": {
+      "coding": 66.9,
+      "reasoning": 58.7,
+      "math": 53.9,
+      "knowledge": 56.2,
+      "agentic": 48.0,
+      "overall": 54.5
+     },
+     "z": {
+      "coding": 0.5351997009686119,
+      "reasoning": 0.5804010024569869,
+      "math": 0.2580159168378226,
+      "knowledge": 0.41012528535190773,
+      "agentic": -0.1354617769019859
+     },
+     "tiers": {
+      "coding": "strong",
+      "reasoning": "strong",
+      "math": "strong",
+      "knowledge": "strong",
+      "agentic": "capable",
+      "overall": "strong"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": 12320.0,
@@ -3655,6 +7056,29 @@ window.WIZARD_DATA = {
      "outputPrice": 15.0,
      "costPerSolved": null,
      "tier": "capable",
+     "scores": {
+      "coding": 61.9,
+      "reasoning": 54.3,
+      "math": 52.3,
+      "knowledge": 51.1,
+      "agentic": 43.2,
+      "overall": 50.7
+     },
+     "z": {
+      "coding": 0.18236159137792365,
+      "reasoning": 0.28780420263366707,
+      "math": 0.1525996392468839,
+      "knowledge": 0.07611594802946905,
+      "agentic": -0.45654433963949315
+     },
+     "tiers": {
+      "coding": "capable",
+      "reasoning": "strong",
+      "math": "capable",
+      "knowledge": "capable",
+      "agentic": "budget",
+      "overall": "capable"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": 12320.0,
@@ -3670,6 +7094,25 @@ window.WIZARD_DATA = {
      "outputPrice": 1.2,
      "costPerSolved": null,
      "tier": "capable",
+     "scores": {
+      "coding": 51.1,
+      "reasoning": null,
+      "math": null,
+      "knowledge": null,
+      "agentic": null,
+      "overall": 43.9
+     },
+     "z": {
+      "coding": -0.5797687253379618
+     },
+     "tiers": {
+      "coding": "capable",
+      "reasoning": "unranked",
+      "math": "unranked",
+      "knowledge": "unranked",
+      "agentic": "unranked",
+      "overall": "budget"
+     },
      "flash": false,
      "evidence": "C",
      "capacity": 12320.0,
@@ -3685,6 +7128,28 @@ window.WIZARD_DATA = {
      "outputPrice": 4.5,
      "costPerSolved": null,
      "tier": "budget",
+     "scores": {
+      "coding": 32.1,
+      "reasoning": 36.8,
+      "math": 38.4,
+      "knowledge": 43.2,
+      "agentic": null,
+      "overall": 36.5
+     },
+     "z": {
+      "coding": -1.9205535417825752,
+      "reasoning": -0.8802432195639708,
+      "math": -0.771921238254781,
+      "knowledge": -0.45497717116007663
+     },
+     "tiers": {
+      "coding": "budget",
+      "reasoning": "budget",
+      "math": "budget",
+      "knowledge": "budget",
+      "agentic": "unranked",
+      "overall": "budget"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": 12320.0,
@@ -3692,6 +7157,7 @@ window.WIZARD_DATA = {
      "scored": true
     }
    ],
+   "freeModels": [],
    "planCapacity": 12320.0,
    "capacityBasis": "benchmark estimate",
    "lineupPartial": false,
@@ -3699,7 +7165,8 @@ window.WIZARD_DATA = {
    "capacityModel": "GPT-6.1 Luna",
    "requestsPerDollar": 616.0,
    "free": false,
-   "strength": 81.0,
+   "hasFreeModels": false,
+   "strength": 79.6,
    "strengthModel": "GPT-6 Astra",
    "tier": "frontier",
    "tierModel": "GPT-6 Astra",
@@ -3727,12 +7194,35 @@ window.WIZARD_DATA = {
     {
      "name": "GPT-6 Astra",
      "family": "openai",
-     "index": 81.0,
+     "index": 79.6,
      "swe": null,
      "terminal": 59.6,
      "outputPrice": 50.0,
      "costPerSolved": null,
      "tier": "frontier",
+     "scores": {
+      "coding": 79.6,
+      "reasoning": 67.2,
+      "math": 65.4,
+      "knowledge": 62.5,
+      "agentic": 61.9,
+      "overall": 64.3
+     },
+     "z": {
+      "coding": 1.431408499328958,
+      "reasoning": 1.1443319961014344,
+      "math": 1.0293863395986558,
+      "knowledge": 0.8353568901770907,
+      "agentic": 0.7905603246305557
+     },
+     "tiers": {
+      "coding": "frontier",
+      "reasoning": "frontier",
+      "math": "frontier",
+      "knowledge": "frontier",
+      "agentic": "strong",
+      "overall": "frontier"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": null,
@@ -3742,12 +7232,35 @@ window.WIZARD_DATA = {
     {
      "name": "GPT-6.1 Sol",
      "family": "openai",
-     "index": 76.6,
+     "index": 75.5,
      "swe": null,
      "terminal": 55.0,
      "outputPrice": 10.0,
      "costPerSolved": null,
      "tier": "frontier",
+     "scores": {
+      "coding": 75.5,
+      "reasoning": 65.2,
+      "math": 65.7,
+      "knowledge": 61.8,
+      "agentic": 53.1,
+      "overall": 61.5
+     },
+     "z": {
+      "coding": 1.1420812494645944,
+      "reasoning": 1.01441934454552,
+      "math": 1.0465088911293028,
+      "knowledge": 0.7858878383564053,
+      "agentic": 0.20517358873250233
+     },
+     "tiers": {
+      "coding": "frontier",
+      "reasoning": "frontier",
+      "math": "frontier",
+      "knowledge": "strong",
+      "agentic": "strong",
+      "overall": "strong"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": null,
@@ -3757,12 +7270,35 @@ window.WIZARD_DATA = {
     {
      "name": "GPT-6.1 Terra",
      "family": "openai",
-     "index": 74.3,
+     "index": 71.8,
      "swe": null,
      "terminal": 49.5,
      "outputPrice": 5.0,
      "costPerSolved": null,
-     "tier": "frontier",
+     "tier": "strong",
+     "scores": {
+      "coding": 71.8,
+      "reasoning": 61.5,
+      "math": 62.1,
+      "knowledge": 55.7,
+      "agentic": 54.5,
+      "overall": 58.6
+     },
+     "z": {
+      "coding": 0.8809810483674854,
+      "reasoning": 0.7658836255120618,
+      "math": 0.809728932673785,
+      "knowledge": 0.3798123248885177,
+      "agentic": 0.29893715736990395
+     },
+     "tiers": {
+      "coding": "strong",
+      "reasoning": "strong",
+      "math": "frontier",
+      "knowledge": "strong",
+      "agentic": "strong",
+      "overall": "strong"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": null,
@@ -3778,6 +7314,29 @@ window.WIZARD_DATA = {
      "outputPrice": 10.0,
      "costPerSolved": null,
      "tier": "strong",
+     "scores": {
+      "coding": 67.5,
+      "reasoning": 59.9,
+      "math": 62.2,
+      "knowledge": 56.9,
+      "agentic": 45.2,
+      "overall": 56.0
+     },
+     "z": {
+      "coding": 0.577540274119494,
+      "reasoning": 0.6576747256936054,
+      "math": 0.8161781993368036,
+      "knowledge": 0.45680361304511363,
+      "agentic": -0.3202173743861483
+     },
+     "tiers": {
+      "coding": "strong",
+      "reasoning": "strong",
+      "math": "frontier",
+      "knowledge": "strong",
+      "agentic": "budget",
+      "overall": "strong"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": null,
@@ -3793,6 +7352,29 @@ window.WIZARD_DATA = {
      "outputPrice": 30.0,
      "costPerSolved": null,
      "tier": "strong",
+     "scores": {
+      "coding": 66.9,
+      "reasoning": 58.7,
+      "math": 53.9,
+      "knowledge": 56.2,
+      "agentic": 48.0,
+      "overall": 54.5
+     },
+     "z": {
+      "coding": 0.5351997009686119,
+      "reasoning": 0.5804010024569869,
+      "math": 0.2580159168378226,
+      "knowledge": 0.41012528535190773,
+      "agentic": -0.1354617769019859
+     },
+     "tiers": {
+      "coding": "strong",
+      "reasoning": "strong",
+      "math": "strong",
+      "knowledge": "strong",
+      "agentic": "capable",
+      "overall": "strong"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": null,
@@ -3808,6 +7390,29 @@ window.WIZARD_DATA = {
      "outputPrice": 15.0,
      "costPerSolved": null,
      "tier": "capable",
+     "scores": {
+      "coding": 61.9,
+      "reasoning": 54.3,
+      "math": 52.3,
+      "knowledge": 51.1,
+      "agentic": 43.2,
+      "overall": 50.7
+     },
+     "z": {
+      "coding": 0.18236159137792365,
+      "reasoning": 0.28780420263366707,
+      "math": 0.1525996392468839,
+      "knowledge": 0.07611594802946905,
+      "agentic": -0.45654433963949315
+     },
+     "tiers": {
+      "coding": "capable",
+      "reasoning": "strong",
+      "math": "capable",
+      "knowledge": "capable",
+      "agentic": "budget",
+      "overall": "capable"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": null,
@@ -3823,6 +7428,25 @@ window.WIZARD_DATA = {
      "outputPrice": 1.2,
      "costPerSolved": null,
      "tier": "capable",
+     "scores": {
+      "coding": 51.1,
+      "reasoning": null,
+      "math": null,
+      "knowledge": null,
+      "agentic": null,
+      "overall": 43.9
+     },
+     "z": {
+      "coding": -0.5797687253379618
+     },
+     "tiers": {
+      "coding": "capable",
+      "reasoning": "unranked",
+      "math": "unranked",
+      "knowledge": "unranked",
+      "agentic": "unranked",
+      "overall": "budget"
+     },
      "flash": false,
      "evidence": "C",
      "capacity": null,
@@ -3838,6 +7462,28 @@ window.WIZARD_DATA = {
      "outputPrice": 4.5,
      "costPerSolved": null,
      "tier": "budget",
+     "scores": {
+      "coding": 32.1,
+      "reasoning": 36.8,
+      "math": 38.4,
+      "knowledge": 43.2,
+      "agentic": null,
+      "overall": 36.5
+     },
+     "z": {
+      "coding": -1.9205535417825752,
+      "reasoning": -0.8802432195639708,
+      "math": -0.771921238254781,
+      "knowledge": -0.45497717116007663
+     },
+     "tiers": {
+      "coding": "budget",
+      "reasoning": "budget",
+      "math": "budget",
+      "knowledge": "budget",
+      "agentic": "unranked",
+      "overall": "budget"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": null,
@@ -3845,6 +7491,7 @@ window.WIZARD_DATA = {
      "scored": true
     }
    ],
+   "freeModels": [],
    "planCapacity": null,
    "capacityBasis": "none",
    "lineupPartial": false,
@@ -3852,7 +7499,8 @@ window.WIZARD_DATA = {
    "capacityModel": null,
    "requestsPerDollar": null,
    "free": false,
-   "strength": 81.0,
+   "hasFreeModels": false,
+   "strength": 79.6,
    "strengthModel": "GPT-6 Astra",
    "tier": "frontier",
    "tierModel": "GPT-6 Astra",
@@ -3880,12 +7528,35 @@ window.WIZARD_DATA = {
     {
      "name": "GPT-6 Astra",
      "family": "openai",
-     "index": 81.0,
+     "index": 79.6,
      "swe": null,
      "terminal": 59.6,
      "outputPrice": 50.0,
      "costPerSolved": null,
      "tier": "frontier",
+     "scores": {
+      "coding": 79.6,
+      "reasoning": 67.2,
+      "math": 65.4,
+      "knowledge": 62.5,
+      "agentic": 61.9,
+      "overall": 64.3
+     },
+     "z": {
+      "coding": 1.431408499328958,
+      "reasoning": 1.1443319961014344,
+      "math": 1.0293863395986558,
+      "knowledge": 0.8353568901770907,
+      "agentic": 0.7905603246305557
+     },
+     "tiers": {
+      "coding": "frontier",
+      "reasoning": "frontier",
+      "math": "frontier",
+      "knowledge": "frontier",
+      "agentic": "strong",
+      "overall": "frontier"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": null,
@@ -3895,12 +7566,35 @@ window.WIZARD_DATA = {
     {
      "name": "GPT-6.1 Sol",
      "family": "openai",
-     "index": 76.6,
+     "index": 75.5,
      "swe": null,
      "terminal": 55.0,
      "outputPrice": 10.0,
      "costPerSolved": null,
      "tier": "frontier",
+     "scores": {
+      "coding": 75.5,
+      "reasoning": 65.2,
+      "math": 65.7,
+      "knowledge": 61.8,
+      "agentic": 53.1,
+      "overall": 61.5
+     },
+     "z": {
+      "coding": 1.1420812494645944,
+      "reasoning": 1.01441934454552,
+      "math": 1.0465088911293028,
+      "knowledge": 0.7858878383564053,
+      "agentic": 0.20517358873250233
+     },
+     "tiers": {
+      "coding": "frontier",
+      "reasoning": "frontier",
+      "math": "frontier",
+      "knowledge": "strong",
+      "agentic": "strong",
+      "overall": "strong"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": null,
@@ -3910,12 +7604,35 @@ window.WIZARD_DATA = {
     {
      "name": "GPT-6.1 Terra",
      "family": "openai",
-     "index": 74.3,
+     "index": 71.8,
      "swe": null,
      "terminal": 49.5,
      "outputPrice": 5.0,
      "costPerSolved": null,
-     "tier": "frontier",
+     "tier": "strong",
+     "scores": {
+      "coding": 71.8,
+      "reasoning": 61.5,
+      "math": 62.1,
+      "knowledge": 55.7,
+      "agentic": 54.5,
+      "overall": 58.6
+     },
+     "z": {
+      "coding": 0.8809810483674854,
+      "reasoning": 0.7658836255120618,
+      "math": 0.809728932673785,
+      "knowledge": 0.3798123248885177,
+      "agentic": 0.29893715736990395
+     },
+     "tiers": {
+      "coding": "strong",
+      "reasoning": "strong",
+      "math": "frontier",
+      "knowledge": "strong",
+      "agentic": "strong",
+      "overall": "strong"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": null,
@@ -3931,6 +7648,29 @@ window.WIZARD_DATA = {
      "outputPrice": 10.0,
      "costPerSolved": null,
      "tier": "strong",
+     "scores": {
+      "coding": 67.5,
+      "reasoning": 59.9,
+      "math": 62.2,
+      "knowledge": 56.9,
+      "agentic": 45.2,
+      "overall": 56.0
+     },
+     "z": {
+      "coding": 0.577540274119494,
+      "reasoning": 0.6576747256936054,
+      "math": 0.8161781993368036,
+      "knowledge": 0.45680361304511363,
+      "agentic": -0.3202173743861483
+     },
+     "tiers": {
+      "coding": "strong",
+      "reasoning": "strong",
+      "math": "frontier",
+      "knowledge": "strong",
+      "agentic": "budget",
+      "overall": "strong"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": null,
@@ -3946,6 +7686,29 @@ window.WIZARD_DATA = {
      "outputPrice": 30.0,
      "costPerSolved": null,
      "tier": "strong",
+     "scores": {
+      "coding": 66.9,
+      "reasoning": 58.7,
+      "math": 53.9,
+      "knowledge": 56.2,
+      "agentic": 48.0,
+      "overall": 54.5
+     },
+     "z": {
+      "coding": 0.5351997009686119,
+      "reasoning": 0.5804010024569869,
+      "math": 0.2580159168378226,
+      "knowledge": 0.41012528535190773,
+      "agentic": -0.1354617769019859
+     },
+     "tiers": {
+      "coding": "strong",
+      "reasoning": "strong",
+      "math": "strong",
+      "knowledge": "strong",
+      "agentic": "capable",
+      "overall": "strong"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": null,
@@ -3961,6 +7724,29 @@ window.WIZARD_DATA = {
      "outputPrice": 15.0,
      "costPerSolved": null,
      "tier": "capable",
+     "scores": {
+      "coding": 61.9,
+      "reasoning": 54.3,
+      "math": 52.3,
+      "knowledge": 51.1,
+      "agentic": 43.2,
+      "overall": 50.7
+     },
+     "z": {
+      "coding": 0.18236159137792365,
+      "reasoning": 0.28780420263366707,
+      "math": 0.1525996392468839,
+      "knowledge": 0.07611594802946905,
+      "agentic": -0.45654433963949315
+     },
+     "tiers": {
+      "coding": "capable",
+      "reasoning": "strong",
+      "math": "capable",
+      "knowledge": "capable",
+      "agentic": "budget",
+      "overall": "capable"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": null,
@@ -3976,6 +7762,25 @@ window.WIZARD_DATA = {
      "outputPrice": 1.2,
      "costPerSolved": null,
      "tier": "capable",
+     "scores": {
+      "coding": 51.1,
+      "reasoning": null,
+      "math": null,
+      "knowledge": null,
+      "agentic": null,
+      "overall": 43.9
+     },
+     "z": {
+      "coding": -0.5797687253379618
+     },
+     "tiers": {
+      "coding": "capable",
+      "reasoning": "unranked",
+      "math": "unranked",
+      "knowledge": "unranked",
+      "agentic": "unranked",
+      "overall": "budget"
+     },
      "flash": false,
      "evidence": "C",
      "capacity": null,
@@ -3991,6 +7796,28 @@ window.WIZARD_DATA = {
      "outputPrice": 4.5,
      "costPerSolved": null,
      "tier": "budget",
+     "scores": {
+      "coding": 32.1,
+      "reasoning": 36.8,
+      "math": 38.4,
+      "knowledge": 43.2,
+      "agentic": null,
+      "overall": 36.5
+     },
+     "z": {
+      "coding": -1.9205535417825752,
+      "reasoning": -0.8802432195639708,
+      "math": -0.771921238254781,
+      "knowledge": -0.45497717116007663
+     },
+     "tiers": {
+      "coding": "budget",
+      "reasoning": "budget",
+      "math": "budget",
+      "knowledge": "budget",
+      "agentic": "unranked",
+      "overall": "budget"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": null,
@@ -3998,6 +7825,7 @@ window.WIZARD_DATA = {
      "scored": true
     }
    ],
+   "freeModels": [],
    "planCapacity": null,
    "capacityBasis": "none",
    "lineupPartial": false,
@@ -4005,7 +7833,8 @@ window.WIZARD_DATA = {
    "capacityModel": null,
    "requestsPerDollar": null,
    "free": false,
-   "strength": 81.0,
+   "hasFreeModels": false,
+   "strength": 79.6,
    "strengthModel": "GPT-6 Astra",
    "tier": "frontier",
    "tierModel": "GPT-6 Astra",
@@ -4029,7 +7858,85 @@ window.WIZARD_DATA = {
    "source": "https://claude.com/pricing",
    "concurrency": null,
    "usageValue": null,
-   "models": [],
+   "models": [
+    {
+     "name": "Claude Sonnet 5.5",
+     "family": "claude",
+     "index": 80.0,
+     "swe": null,
+     "terminal": 64.1,
+     "outputPrice": 10.0,
+     "costPerSolved": null,
+     "tier": "frontier",
+     "scores": {
+      "coding": 80.0,
+      "reasoning": 62.2,
+      "math": 62.8,
+      "knowledge": 52.6,
+      "agentic": 53.4,
+      "overall": 59.7
+     },
+     "z": {
+      "coding": 1.4596355480962135,
+      "reasoning": 0.8149596808476519,
+      "math": 0.8530797146757821,
+      "knowledge": 0.1709153376715036,
+      "agentic": 0.22765340377596635
+     },
+     "tiers": {
+      "coding": "frontier",
+      "reasoning": "frontier",
+      "math": "frontier",
+      "knowledge": "capable",
+      "agentic": "strong",
+      "overall": "strong"
+     },
+     "flash": false,
+     "evidence": "A",
+     "capacity": null,
+     "sharedCapacity": false,
+     "scored": true
+    },
+    {
+     "name": "Claude Haiku 5.5",
+     "family": "claude",
+     "index": 63.6,
+     "swe": null,
+     "terminal": 36.4,
+     "outputPrice": 0.5,
+     "costPerSolved": null,
+     "tier": "strong",
+     "scores": {
+      "coding": 63.6,
+      "reasoning": 51.8,
+      "math": 55.3,
+      "knowledge": 42.4,
+      "agentic": 44.6,
+      "overall": 49.7
+     },
+     "z": {
+      "coding": 0.3023265486387577,
+      "reasoning": 0.12174010182182284,
+      "math": 0.3516034323871154,
+      "knowledge": -0.5077158493921751,
+      "agentic": -0.36320670990375503
+     },
+     "tiers": {
+      "coding": "strong",
+      "reasoning": "capable",
+      "math": "strong",
+      "knowledge": "budget",
+      "agentic": "budget",
+      "overall": "capable"
+     },
+     "flash": false,
+     "evidence": "A",
+     "capacity": null,
+     "sharedCapacity": false,
+     "scored": true
+    }
+   ],
+   "freeModels": [],
    "planCapacity": null,
    "capacityBasis": "none",
    "lineupPartial": true,
@@ -4037,16 +7944,19 @@ window.WIZARD_DATA = {
    "capacityModel": null,
    "requestsPerDollar": null,
    "free": true,
-   "strength": null,
-   "strengthModel": null,
-   "tier": "unranked",
-   "tierModel": null,
+   "hasFreeModels": false,
+   "strength": 80.0,
+   "strengthModel": "Claude Sonnet 5.5",
+   "tier": "frontier",
+   "tierModel": "Claude Sonnet 5.5",
    "hasFlash": false,
    "flashModel": null,
    "flashIndex": null,
-   "families": [],
-   "scoredModels": 0,
-   "hasLineup": false
+   "families": [
+    "claude"
+   ],
+   "scoredModels": 2,
+   "hasLineup": true
   },
   {
    "name": "Claude Max 5x",
@@ -4061,14 +7971,37 @@ window.WIZARD_DATA = {
    "usageValue": null,
    "models": [
     {
-     "name": "Claude Opus 5.5",
+     "name": "Claude Fable 5.2",
      "family": "claude",
-     "index": 84.6,
+     "index": 84.5,
      "swe": null,
      "terminal": 65.2,
-     "outputPrice": 20.0,
+     "outputPrice": 40.0,
      "costPerSolved": null,
      "tier": "frontier",
+     "scores": {
+      "coding": 84.5,
+      "reasoning": 70.4,
+      "math": 66.0,
+      "knowledge": 68.0,
+      "agentic": 69.8,
+      "overall": 68.4
+     },
+     "z": {
+      "coding": 1.7771898467278324,
+      "reasoning": 1.3620367610526147,
+      "math": 1.06800894720952,
+      "knowledge": 1.1998919393070313,
+      "agentic": 1.3196530176659174
+     },
+     "tiers": {
+      "coding": "frontier",
+      "reasoning": "frontier",
+      "math": "frontier",
+      "knowledge": "frontier",
+      "agentic": "frontier",
+      "overall": "frontier"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": null,
@@ -4076,14 +8009,37 @@ window.WIZARD_DATA = {
      "scored": true
     },
     {
-     "name": "Claude Fable 5.2",
+     "name": "Claude Opus 5.5",
      "family": "claude",
-     "index": 84.4,
+     "index": 83.2,
      "swe": null,
      "terminal": 65.2,
-     "outputPrice": 40.0,
+     "outputPrice": 20.0,
      "costPerSolved": null,
      "tier": "frontier",
+     "scores": {
+      "coding": 83.2,
+      "reasoning": 66.3,
+      "math": 64.8,
+      "knowledge": 59.2,
+      "agentic": 59.1,
+      "overall": 63.6
+     },
+     "z": {
+      "coding": 1.6854519382342539,
+      "reasoning": 1.084401012838495,
+      "math": 0.98650431336399,
+      "knowledge": 0.6157113013694521,
+      "agentic": 0.6091252353206791
+     },
+     "tiers": {
+      "coding": "frontier",
+      "reasoning": "frontier",
+      "math": "frontier",
+      "knowledge": "strong",
+      "agentic": "strong",
+      "overall": "frontier"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": null,
@@ -4093,12 +8049,35 @@ window.WIZARD_DATA = {
     {
      "name": "Claude Sonnet 5.5",
      "family": "claude",
-     "index": 81.6,
+     "index": 80.0,
      "swe": null,
      "terminal": 64.1,
      "outputPrice": 10.0,
      "costPerSolved": null,
      "tier": "frontier",
+     "scores": {
+      "coding": 80.0,
+      "reasoning": 62.2,
+      "math": 62.8,
+      "knowledge": 52.6,
+      "agentic": 53.4,
+      "overall": 59.7
+     },
+     "z": {
+      "coding": 1.4596355480962135,
+      "reasoning": 0.8149596808476519,
+      "math": 0.8530797146757821,
+      "knowledge": 0.1709153376715036,
+      "agentic": 0.22765340377596635
+     },
+     "tiers": {
+      "coding": "frontier",
+      "reasoning": "frontier",
+      "math": "frontier",
+      "knowledge": "capable",
+      "agentic": "strong",
+      "overall": "strong"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": null,
@@ -4106,6 +8085,7 @@ window.WIZARD_DATA = {
      "scored": true
     }
    ],
+   "freeModels": [],
    "planCapacity": null,
    "capacityBasis": "none",
    "lineupPartial": false,
@@ -4113,10 +8093,11 @@ window.WIZARD_DATA = {
    "capacityModel": null,
    "requestsPerDollar": null,
    "free": false,
-   "strength": 84.6,
-   "strengthModel": "Claude Opus 5.5",
+   "hasFreeModels": false,
+   "strength": 84.5,
+   "strengthModel": "Claude Fable 5.2",
    "tier": "frontier",
-   "tierModel": "Claude Opus 5.5",
+   "tierModel": "Claude Fable 5.2",
    "hasFlash": false,
    "flashModel": null,
    "flashIndex": null,
@@ -4139,14 +8120,37 @@ window.WIZARD_DATA = {
    "usageValue": null,
    "models": [
     {
-     "name": "Claude Opus 5.5",
+     "name": "Claude Fable 5.2",
      "family": "claude",
-     "index": 84.6,
+     "index": 84.5,
      "swe": null,
      "terminal": 65.2,
-     "outputPrice": 20.0,
+     "outputPrice": 40.0,
      "costPerSolved": null,
      "tier": "frontier",
+     "scores": {
+      "coding": 84.5,
+      "reasoning": 70.4,
+      "math": 66.0,
+      "knowledge": 68.0,
+      "agentic": 69.8,
+      "overall": 68.4
+     },
+     "z": {
+      "coding": 1.7771898467278324,
+      "reasoning": 1.3620367610526147,
+      "math": 1.06800894720952,
+      "knowledge": 1.1998919393070313,
+      "agentic": 1.3196530176659174
+     },
+     "tiers": {
+      "coding": "frontier",
+      "reasoning": "frontier",
+      "math": "frontier",
+      "knowledge": "frontier",
+      "agentic": "frontier",
+      "overall": "frontier"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": null,
@@ -4154,14 +8158,37 @@ window.WIZARD_DATA = {
      "scored": true
     },
     {
-     "name": "Claude Fable 5.2",
+     "name": "Claude Opus 5.5",
      "family": "claude",
-     "index": 84.4,
+     "index": 83.2,
      "swe": null,
      "terminal": 65.2,
-     "outputPrice": 40.0,
+     "outputPrice": 20.0,
      "costPerSolved": null,
      "tier": "frontier",
+     "scores": {
+      "coding": 83.2,
+      "reasoning": 66.3,
+      "math": 64.8,
+      "knowledge": 59.2,
+      "agentic": 59.1,
+      "overall": 63.6
+     },
+     "z": {
+      "coding": 1.6854519382342539,
+      "reasoning": 1.084401012838495,
+      "math": 0.98650431336399,
+      "knowledge": 0.6157113013694521,
+      "agentic": 0.6091252353206791
+     },
+     "tiers": {
+      "coding": "frontier",
+      "reasoning": "frontier",
+      "math": "frontier",
+      "knowledge": "strong",
+      "agentic": "strong",
+      "overall": "frontier"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": null,
@@ -4171,12 +8198,35 @@ window.WIZARD_DATA = {
     {
      "name": "Claude Sonnet 5.5",
      "family": "claude",
-     "index": 81.6,
+     "index": 80.0,
      "swe": null,
      "terminal": 64.1,
      "outputPrice": 10.0,
      "costPerSolved": null,
      "tier": "frontier",
+     "scores": {
+      "coding": 80.0,
+      "reasoning": 62.2,
+      "math": 62.8,
+      "knowledge": 52.6,
+      "agentic": 53.4,
+      "overall": 59.7
+     },
+     "z": {
+      "coding": 1.4596355480962135,
+      "reasoning": 0.8149596808476519,
+      "math": 0.8530797146757821,
+      "knowledge": 0.1709153376715036,
+      "agentic": 0.22765340377596635
+     },
+     "tiers": {
+      "coding": "frontier",
+      "reasoning": "frontier",
+      "math": "frontier",
+      "knowledge": "capable",
+      "agentic": "strong",
+      "overall": "strong"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": null,
@@ -4184,6 +8234,7 @@ window.WIZARD_DATA = {
      "scored": true
     }
    ],
+   "freeModels": [],
    "planCapacity": null,
    "capacityBasis": "none",
    "lineupPartial": false,
@@ -4191,10 +8242,11 @@ window.WIZARD_DATA = {
    "capacityModel": null,
    "requestsPerDollar": null,
    "free": false,
-   "strength": 84.6,
-   "strengthModel": "Claude Opus 5.5",
+   "hasFreeModels": false,
+   "strength": 84.5,
+   "strengthModel": "Claude Fable 5.2",
    "tier": "frontier",
-   "tierModel": "Claude Opus 5.5",
+   "tierModel": "Claude Fable 5.2",
    "hasFlash": false,
    "flashModel": null,
    "flashIndex": null,
@@ -4217,14 +8269,37 @@ window.WIZARD_DATA = {
    "usageValue": null,
    "models": [
     {
-     "name": "Claude Opus 5.5",
+     "name": "Claude Fable 5.2",
      "family": "claude",
-     "index": 84.6,
+     "index": 84.5,
      "swe": null,
      "terminal": 65.2,
-     "outputPrice": 20.0,
+     "outputPrice": 40.0,
      "costPerSolved": null,
      "tier": "frontier",
+     "scores": {
+      "coding": 84.5,
+      "reasoning": 70.4,
+      "math": 66.0,
+      "knowledge": 68.0,
+      "agentic": 69.8,
+      "overall": 68.4
+     },
+     "z": {
+      "coding": 1.7771898467278324,
+      "reasoning": 1.3620367610526147,
+      "math": 1.06800894720952,
+      "knowledge": 1.1998919393070313,
+      "agentic": 1.3196530176659174
+     },
+     "tiers": {
+      "coding": "frontier",
+      "reasoning": "frontier",
+      "math": "frontier",
+      "knowledge": "frontier",
+      "agentic": "frontier",
+      "overall": "frontier"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": null,
@@ -4232,14 +8307,37 @@ window.WIZARD_DATA = {
      "scored": true
     },
     {
-     "name": "Claude Fable 5.2",
+     "name": "Claude Opus 5.5",
      "family": "claude",
-     "index": 84.4,
+     "index": 83.2,
      "swe": null,
      "terminal": 65.2,
-     "outputPrice": 40.0,
+     "outputPrice": 20.0,
      "costPerSolved": null,
      "tier": "frontier",
+     "scores": {
+      "coding": 83.2,
+      "reasoning": 66.3,
+      "math": 64.8,
+      "knowledge": 59.2,
+      "agentic": 59.1,
+      "overall": 63.6
+     },
+     "z": {
+      "coding": 1.6854519382342539,
+      "reasoning": 1.084401012838495,
+      "math": 0.98650431336399,
+      "knowledge": 0.6157113013694521,
+      "agentic": 0.6091252353206791
+     },
+     "tiers": {
+      "coding": "frontier",
+      "reasoning": "frontier",
+      "math": "frontier",
+      "knowledge": "strong",
+      "agentic": "strong",
+      "overall": "frontier"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": null,
@@ -4249,12 +8347,35 @@ window.WIZARD_DATA = {
     {
      "name": "Claude Sonnet 5.5",
      "family": "claude",
-     "index": 81.6,
+     "index": 80.0,
      "swe": null,
      "terminal": 64.1,
      "outputPrice": 10.0,
      "costPerSolved": null,
      "tier": "frontier",
+     "scores": {
+      "coding": 80.0,
+      "reasoning": 62.2,
+      "math": 62.8,
+      "knowledge": 52.6,
+      "agentic": 53.4,
+      "overall": 59.7
+     },
+     "z": {
+      "coding": 1.4596355480962135,
+      "reasoning": 0.8149596808476519,
+      "math": 0.8530797146757821,
+      "knowledge": 0.1709153376715036,
+      "agentic": 0.22765340377596635
+     },
+     "tiers": {
+      "coding": "frontier",
+      "reasoning": "frontier",
+      "math": "frontier",
+      "knowledge": "capable",
+      "agentic": "strong",
+      "overall": "strong"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": null,
@@ -4262,6 +8383,7 @@ window.WIZARD_DATA = {
      "scored": true
     }
    ],
+   "freeModels": [],
    "planCapacity": null,
    "capacityBasis": "none",
    "lineupPartial": false,
@@ -4269,10 +8391,11 @@ window.WIZARD_DATA = {
    "capacityModel": null,
    "requestsPerDollar": null,
    "free": false,
-   "strength": 84.6,
-   "strengthModel": "Claude Opus 5.5",
+   "hasFreeModels": false,
+   "strength": 84.5,
+   "strengthModel": "Claude Fable 5.2",
    "tier": "frontier",
-   "tierModel": "Claude Opus 5.5",
+   "tierModel": "Claude Fable 5.2",
    "hasFlash": false,
    "flashModel": null,
    "flashIndex": null,
@@ -4294,6 +8417,7 @@ window.WIZARD_DATA = {
    "concurrency": null,
    "usageValue": 58.0,
    "models": [],
+   "freeModels": [],
    "planCapacity": 1442.79,
    "capacityBasis": "benchmark estimate",
    "lineupPartial": true,
@@ -4301,6 +8425,7 @@ window.WIZARD_DATA = {
    "capacityModel": null,
    "requestsPerDollar": 49.751379310344824,
    "free": false,
+   "hasFreeModels": false,
    "strength": null,
    "strengthModel": null,
    "tier": "unranked",
@@ -4324,6 +8449,7 @@ window.WIZARD_DATA = {
    "concurrency": null,
    "usageValue": 358.0,
    "models": [],
+   "freeModels": [],
    "planCapacity": 8905.47,
    "capacityBasis": "benchmark estimate",
    "lineupPartial": true,
@@ -4331,6 +8457,7 @@ window.WIZARD_DATA = {
    "capacityModel": null,
    "requestsPerDollar": 49.75122905027933,
    "free": false,
+   "hasFreeModels": false,
    "strength": null,
    "strengthModel": null,
    "tier": "unranked",
@@ -4354,6 +8481,7 @@ window.WIZARD_DATA = {
    "concurrency": null,
    "usageValue": 158.0,
    "models": [],
+   "freeModels": [],
    "planCapacity": 3930.35,
    "capacityBasis": "benchmark estimate",
    "lineupPartial": true,
@@ -4361,6 +8489,7 @@ window.WIZARD_DATA = {
    "capacityModel": null,
    "requestsPerDollar": 49.75126582278481,
    "free": false,
+   "hasFreeModels": false,
    "strength": null,
    "strengthModel": null,
    "tier": "unranked",
@@ -4384,6 +8513,7 @@ window.WIZARD_DATA = {
    "concurrency": 4.0,
    "usageValue": null,
    "models": [],
+   "freeModels": [],
    "planCapacity": null,
    "capacityBasis": "none",
    "lineupPartial": true,
@@ -4391,6 +8521,7 @@ window.WIZARD_DATA = {
    "capacityModel": null,
    "requestsPerDollar": null,
    "free": false,
+   "hasFreeModels": false,
    "strength": null,
    "strengthModel": null,
    "tier": "unranked",
@@ -4414,6 +8545,7 @@ window.WIZARD_DATA = {
    "concurrency": null,
    "usageValue": null,
    "models": [],
+   "freeModels": [],
    "planCapacity": null,
    "capacityBasis": "none",
    "lineupPartial": true,
@@ -4421,6 +8553,7 @@ window.WIZARD_DATA = {
    "capacityModel": null,
    "requestsPerDollar": null,
    "free": true,
+   "hasFreeModels": false,
    "strength": null,
    "strengthModel": null,
    "tier": "unranked",
@@ -4453,6 +8586,23 @@ window.WIZARD_DATA = {
      "outputPrice": null,
      "costPerSolved": null,
      "tier": "frontier",
+     "scores": {
+      "coding": null,
+      "reasoning": null,
+      "math": null,
+      "knowledge": null,
+      "agentic": null,
+      "overall": null
+     },
+     "z": {},
+     "tiers": {
+      "coding": "frontier",
+      "reasoning": "unranked",
+      "math": "unranked",
+      "knowledge": "unranked",
+      "agentic": "unranked",
+      "overall": "unranked"
+     },
      "flash": false,
      "evidence": "B",
      "capacity": 4975.12,
@@ -4460,6 +8610,7 @@ window.WIZARD_DATA = {
      "scored": true
     }
    ],
+   "freeModels": [],
    "planCapacity": 4975.12,
    "capacityBasis": "benchmark estimate",
    "lineupPartial": false,
@@ -4467,6 +8618,7 @@ window.WIZARD_DATA = {
    "capacityModel": "Copilot Fusion",
    "requestsPerDollar": 49.7512,
    "free": false,
+   "hasFreeModels": false,
    "strength": null,
    "strengthModel": null,
    "tier": "frontier",
@@ -4501,6 +8653,23 @@ window.WIZARD_DATA = {
      "outputPrice": null,
      "costPerSolved": null,
      "tier": "frontier",
+     "scores": {
+      "coding": null,
+      "reasoning": null,
+      "math": null,
+      "knowledge": null,
+      "agentic": null,
+      "overall": null
+     },
+     "z": {},
+     "tiers": {
+      "coding": "frontier",
+      "reasoning": "unranked",
+      "math": "unranked",
+      "knowledge": "unranked",
+      "agentic": "unranked",
+      "overall": "unranked"
+     },
      "flash": false,
      "evidence": "B",
      "capacity": 373.13,
@@ -4508,6 +8677,7 @@ window.WIZARD_DATA = {
      "scored": true
     }
    ],
+   "freeModels": [],
    "planCapacity": 373.13,
    "capacityBasis": "benchmark estimate",
    "lineupPartial": false,
@@ -4515,6 +8685,7 @@ window.WIZARD_DATA = {
    "capacityModel": "Copilot Fusion",
    "requestsPerDollar": 37.313,
    "free": false,
+   "hasFreeModels": false,
    "strength": null,
    "strengthModel": null,
    "tier": "frontier",
@@ -4549,6 +8720,23 @@ window.WIZARD_DATA = {
      "outputPrice": null,
      "costPerSolved": null,
      "tier": "frontier",
+     "scores": {
+      "coding": null,
+      "reasoning": null,
+      "math": null,
+      "knowledge": null,
+      "agentic": null,
+      "overall": null
+     },
+     "z": {},
+     "tiers": {
+      "coding": "frontier",
+      "reasoning": "unranked",
+      "math": "unranked",
+      "knowledge": "unranked",
+      "agentic": "unranked",
+      "overall": "unranked"
+     },
      "flash": false,
      "evidence": "B",
      "capacity": 1741.29,
@@ -4556,6 +8744,7 @@ window.WIZARD_DATA = {
      "scored": true
     }
    ],
+   "freeModels": [],
    "planCapacity": 1741.29,
    "capacityBasis": "benchmark estimate",
    "lineupPartial": true,
@@ -4563,6 +8752,7 @@ window.WIZARD_DATA = {
    "capacityModel": "Copilot Fusion",
    "requestsPerDollar": 44.64846153846154,
    "free": false,
+   "hasFreeModels": false,
    "strength": null,
    "strengthModel": null,
    "tier": "frontier",
@@ -4591,12 +8781,34 @@ window.WIZARD_DATA = {
     {
      "name": "Kimi K3.1 Pro",
      "family": "kimi",
-     "index": 75.1,
+     "index": 71.5,
      "swe": null,
      "terminal": 63.6,
      "outputPrice": 8.1,
      "costPerSolved": null,
      "tier": "frontier",
+     "scores": {
+      "coding": 71.5,
+      "reasoning": 58.3,
+      "math": 63.1,
+      "knowledge": null,
+      "agentic": 49.6,
+      "overall": 57.6
+     },
+     "z": {
+      "coding": 0.8598107617920443,
+      "reasoning": 0.5518286641600344,
+      "math": 0.8762818514575217,
+      "agentic": -0.028899725695525992
+     },
+     "tiers": {
+      "coding": "frontier",
+      "reasoning": "strong",
+      "math": "frontier",
+      "knowledge": "unranked",
+      "agentic": "capable",
+      "overall": "strong"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": 17600.0,
@@ -4604,6 +8816,7 @@ window.WIZARD_DATA = {
      "scored": true
     }
    ],
+   "freeModels": [],
    "planCapacity": 17600.0,
    "capacityBasis": "benchmark estimate",
    "lineupPartial": false,
@@ -4611,7 +8824,8 @@ window.WIZARD_DATA = {
    "capacityModel": "Kimi K3.1 Pro",
    "requestsPerDollar": 451.28205128205127,
    "free": false,
-   "strength": 75.1,
+   "hasFreeModels": false,
+   "strength": 71.5,
    "strengthModel": "Kimi K3.1 Pro",
    "tier": "frontier",
    "tierModel": "Kimi K3.1 Pro",
@@ -4639,12 +8853,34 @@ window.WIZARD_DATA = {
     {
      "name": "Kimi K3.1 Pro",
      "family": "kimi",
-     "index": 75.1,
+     "index": 71.5,
      "swe": null,
      "terminal": 63.6,
      "outputPrice": 8.1,
      "costPerSolved": null,
      "tier": "frontier",
+     "scores": {
+      "coding": 71.5,
+      "reasoning": 58.3,
+      "math": 63.1,
+      "knowledge": null,
+      "agentic": 49.6,
+      "overall": 57.6
+     },
+     "z": {
+      "coding": 0.8598107617920443,
+      "reasoning": 0.5518286641600344,
+      "math": 0.8762818514575217,
+      "agentic": -0.028899725695525992
+     },
+     "tiers": {
+      "coding": "frontier",
+      "reasoning": "strong",
+      "math": "frontier",
+      "knowledge": "unranked",
+      "agentic": "capable",
+      "overall": "strong"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": 28160.0,
@@ -4654,12 +8890,35 @@ window.WIZARD_DATA = {
     {
      "name": "Kimi K3",
      "family": "kimi",
-     "index": 58.2,
+     "index": 59.1,
      "swe": 93.3,
      "terminal": 17.2,
      "outputPrice": 15.9,
      "costPerSolved": 0.81,
      "tier": "strong",
+     "scores": {
+      "coding": 59.1,
+      "reasoning": 49.0,
+      "math": 53.5,
+      "knowledge": 52.9,
+      "agentic": 42.4,
+      "overall": 49.6
+     },
+     "z": {
+      "coding": -0.015227749992861294,
+      "reasoning": -0.06599298131927021,
+      "math": 0.23320776419588246,
+      "knowledge": 0.195173974999827,
+      "agentic": -0.5098427776315532
+     },
+     "tiers": {
+      "coding": "strong",
+      "reasoning": "capable",
+      "math": "strong",
+      "knowledge": "capable",
+      "agentic": "budget",
+      "overall": "capable"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": 28160.0,
@@ -4667,6 +8926,7 @@ window.WIZARD_DATA = {
      "scored": true
     }
    ],
+   "freeModels": [],
    "planCapacity": 28160.0,
    "capacityBasis": "benchmark estimate",
    "lineupPartial": false,
@@ -4674,7 +8934,8 @@ window.WIZARD_DATA = {
    "capacityModel": "Kimi K3.1 Pro",
    "requestsPerDollar": 284.44444444444446,
    "free": false,
-   "strength": 75.1,
+   "hasFreeModels": false,
+   "strength": 71.5,
    "strengthModel": "Kimi K3.1 Pro",
    "tier": "frontier",
    "tierModel": "Kimi K3.1 Pro",
@@ -4702,12 +8963,34 @@ window.WIZARD_DATA = {
     {
      "name": "Kimi K3.1 Pro",
      "family": "kimi",
-     "index": 75.1,
+     "index": 71.5,
      "swe": null,
      "terminal": 63.6,
      "outputPrice": 8.1,
      "costPerSolved": null,
      "tier": "frontier",
+     "scores": {
+      "coding": 71.5,
+      "reasoning": 58.3,
+      "math": 63.1,
+      "knowledge": null,
+      "agentic": 49.6,
+      "overall": 57.6
+     },
+     "z": {
+      "coding": 0.8598107617920443,
+      "reasoning": 0.5518286641600344,
+      "math": 0.8762818514575217,
+      "agentic": -0.028899725695525992
+     },
+     "tiers": {
+      "coding": "frontier",
+      "reasoning": "strong",
+      "math": "frontier",
+      "knowledge": "unranked",
+      "agentic": "capable",
+      "overall": "strong"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": 10560.0,
@@ -4717,12 +9000,35 @@ window.WIZARD_DATA = {
     {
      "name": "Kimi K3",
      "family": "kimi",
-     "index": 58.2,
+     "index": 59.1,
      "swe": 93.3,
      "terminal": 17.2,
      "outputPrice": 15.9,
      "costPerSolved": 0.81,
      "tier": "strong",
+     "scores": {
+      "coding": 59.1,
+      "reasoning": 49.0,
+      "math": 53.5,
+      "knowledge": 52.9,
+      "agentic": 42.4,
+      "overall": 49.6
+     },
+     "z": {
+      "coding": -0.015227749992861294,
+      "reasoning": -0.06599298131927021,
+      "math": 0.23320776419588246,
+      "knowledge": 0.195173974999827,
+      "agentic": -0.5098427776315532
+     },
+     "tiers": {
+      "coding": "strong",
+      "reasoning": "capable",
+      "math": "strong",
+      "knowledge": "capable",
+      "agentic": "budget",
+      "overall": "capable"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": 10560.0,
@@ -4730,6 +9036,7 @@ window.WIZARD_DATA = {
      "scored": true
     }
    ],
+   "freeModels": [],
    "planCapacity": 10560.0,
    "capacityBasis": "benchmark estimate",
    "lineupPartial": false,
@@ -4737,7 +9044,8 @@ window.WIZARD_DATA = {
    "capacityModel": "Kimi K3.1 Pro",
    "requestsPerDollar": 555.7894736842105,
    "free": false,
-   "strength": 75.1,
+   "hasFreeModels": false,
+   "strength": 71.5,
    "strengthModel": "Kimi K3.1 Pro",
    "tier": "frontier",
    "tierModel": "Kimi K3.1 Pro",
@@ -4765,12 +9073,34 @@ window.WIZARD_DATA = {
     {
      "name": "Kimi K3.1 Pro",
      "family": "kimi",
-     "index": 75.1,
+     "index": 71.5,
      "swe": null,
      "terminal": 63.6,
      "outputPrice": 8.1,
      "costPerSolved": null,
      "tier": "frontier",
+     "scores": {
+      "coding": 71.5,
+      "reasoning": 58.3,
+      "math": 63.1,
+      "knowledge": null,
+      "agentic": 49.6,
+      "overall": 57.6
+     },
+     "z": {
+      "coding": 0.8598107617920443,
+      "reasoning": 0.5518286641600344,
+      "math": 0.8762818514575217,
+      "agentic": -0.028899725695525992
+     },
+     "tiers": {
+      "coding": "frontier",
+      "reasoning": "strong",
+      "math": "frontier",
+      "knowledge": "unranked",
+      "agentic": "capable",
+      "overall": "strong"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": 42240.0,
@@ -4780,12 +9110,35 @@ window.WIZARD_DATA = {
     {
      "name": "Kimi K3",
      "family": "kimi",
-     "index": 58.2,
+     "index": 59.1,
      "swe": 93.3,
      "terminal": 17.2,
      "outputPrice": 15.9,
      "costPerSolved": 0.81,
      "tier": "strong",
+     "scores": {
+      "coding": 59.1,
+      "reasoning": 49.0,
+      "math": 53.5,
+      "knowledge": 52.9,
+      "agentic": 42.4,
+      "overall": 49.6
+     },
+     "z": {
+      "coding": -0.015227749992861294,
+      "reasoning": -0.06599298131927021,
+      "math": 0.23320776419588246,
+      "knowledge": 0.195173974999827,
+      "agentic": -0.5098427776315532
+     },
+     "tiers": {
+      "coding": "strong",
+      "reasoning": "capable",
+      "math": "strong",
+      "knowledge": "capable",
+      "agentic": "budget",
+      "overall": "capable"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": 42240.0,
@@ -4793,6 +9146,7 @@ window.WIZARD_DATA = {
      "scored": true
     }
    ],
+   "freeModels": [],
    "planCapacity": 42240.0,
    "capacityBasis": "benchmark estimate",
    "lineupPartial": false,
@@ -4800,7 +9154,8 @@ window.WIZARD_DATA = {
    "capacityModel": "Kimi K3.1 Pro",
    "requestsPerDollar": 212.26130653266333,
    "free": false,
-   "strength": 75.1,
+   "hasFreeModels": false,
+   "strength": 71.5,
    "strengthModel": "Kimi K3.1 Pro",
    "tier": "frontier",
    "tierModel": "Kimi K3.1 Pro",
@@ -4826,14 +9181,33 @@ window.WIZARD_DATA = {
    "usageValue": null,
    "models": [
     {
-     "name": "MiniMax M3.1 Flash",
+     "name": "MiniMax M4",
      "family": "minimax",
-     "index": 50.9,
+     "index": 67.0,
      "swe": null,
-     "terminal": 25.8,
-     "outputPrice": 0.6,
+     "terminal": 45.0,
+     "outputPrice": 3.1,
      "costPerSolved": null,
-     "tier": "capable",
+     "tier": "strong",
+     "scores": {
+      "coding": 67.0,
+      "reasoning": null,
+      "math": null,
+      "knowledge": null,
+      "agentic": null,
+      "overall": 55.8
+     },
+     "z": {
+      "coding": 0.5422564631604253
+     },
+     "tiers": {
+      "coding": "strong",
+      "reasoning": "unranked",
+      "math": "unranked",
+      "knowledge": "unranked",
+      "agentic": "unranked",
+      "overall": "strong"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": null,
@@ -4849,6 +9223,29 @@ window.WIZARD_DATA = {
      "outputPrice": 0.48,
      "costPerSolved": null,
      "tier": "capable",
+     "scores": {
+      "coding": 50.3,
+      "reasoning": 52.4,
+      "math": 48.0,
+      "knowledge": 49.0,
+      "agentic": 38.5,
+      "overall": 46.1
+     },
+     "z": {
+      "coding": -0.636222822872472,
+      "reasoning": 0.15910591716426395,
+      "math": -0.13067471284860652,
+      "knowledge": -0.06971926205304606,
+      "agentic": -0.7637913080252278
+     },
+     "tiers": {
+      "coding": "capable",
+      "reasoning": "capable",
+      "math": "capable",
+      "knowledge": "capable",
+      "agentic": "budget",
+      "overall": "capable"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": null,
@@ -4856,21 +9253,41 @@ window.WIZARD_DATA = {
      "scored": true
     },
     {
-     "name": "MiniMax M4",
+     "name": "MiniMax M3.1 Flash",
      "family": "minimax",
-     "index": null,
+     "index": 47.7,
      "swe": null,
-     "terminal": null,
-     "outputPrice": 3.1,
+     "terminal": 25.8,
+     "outputPrice": 0.6,
      "costPerSolved": null,
-     "tier": "unranked",
+     "tier": "budget",
+     "scores": {
+      "coding": 47.7,
+      "reasoning": null,
+      "math": null,
+      "knowledge": null,
+      "agentic": null,
+      "overall": 41.3
+     },
+     "z": {
+      "coding": -0.8196986398596293
+     },
+     "tiers": {
+      "coding": "budget",
+      "reasoning": "unranked",
+      "math": "unranked",
+      "knowledge": "unranked",
+      "agentic": "unranked",
+      "overall": "budget"
+     },
      "flash": false,
-     "evidence": "D",
+     "evidence": "A",
      "capacity": null,
      "sharedCapacity": false,
-     "scored": false
+     "scored": true
     }
    ],
+   "freeModels": [],
    "planCapacity": null,
    "capacityBasis": "none",
    "lineupPartial": false,
@@ -4878,10 +9295,11 @@ window.WIZARD_DATA = {
    "capacityModel": null,
    "requestsPerDollar": null,
    "free": false,
-   "strength": 50.9,
-   "strengthModel": "MiniMax M3.1 Flash",
-   "tier": "capable",
-   "tierModel": "MiniMax M3.1 Flash",
+   "hasFreeModels": false,
+   "strength": 67.0,
+   "strengthModel": "MiniMax M4",
+   "tier": "strong",
+   "tierModel": "MiniMax M4",
    "hasFlash": false,
    "flashModel": null,
    "flashIndex": null,
@@ -4889,7 +9307,7 @@ window.WIZARD_DATA = {
     "deepseek",
     "minimax"
    ],
-   "scoredModels": 2,
+   "scoredModels": 3,
    "hasLineup": true
   },
   {
@@ -4905,14 +9323,33 @@ window.WIZARD_DATA = {
    "usageValue": null,
    "models": [
     {
-     "name": "MiniMax M3.1 Flash",
+     "name": "MiniMax M4",
      "family": "minimax",
-     "index": 50.9,
+     "index": 67.0,
      "swe": null,
-     "terminal": 25.8,
-     "outputPrice": 0.6,
+     "terminal": 45.0,
+     "outputPrice": 3.1,
      "costPerSolved": null,
-     "tier": "capable",
+     "tier": "strong",
+     "scores": {
+      "coding": 67.0,
+      "reasoning": null,
+      "math": null,
+      "knowledge": null,
+      "agentic": null,
+      "overall": 55.8
+     },
+     "z": {
+      "coding": 0.5422564631604253
+     },
+     "tiers": {
+      "coding": "strong",
+      "reasoning": "unranked",
+      "math": "unranked",
+      "knowledge": "unranked",
+      "agentic": "unranked",
+      "overall": "strong"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": null,
@@ -4928,6 +9365,29 @@ window.WIZARD_DATA = {
      "outputPrice": 0.48,
      "costPerSolved": null,
      "tier": "capable",
+     "scores": {
+      "coding": 50.3,
+      "reasoning": 52.4,
+      "math": 48.0,
+      "knowledge": 49.0,
+      "agentic": 38.5,
+      "overall": 46.1
+     },
+     "z": {
+      "coding": -0.636222822872472,
+      "reasoning": 0.15910591716426395,
+      "math": -0.13067471284860652,
+      "knowledge": -0.06971926205304606,
+      "agentic": -0.7637913080252278
+     },
+     "tiers": {
+      "coding": "capable",
+      "reasoning": "capable",
+      "math": "capable",
+      "knowledge": "capable",
+      "agentic": "budget",
+      "overall": "capable"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": null,
@@ -4935,21 +9395,41 @@ window.WIZARD_DATA = {
      "scored": true
     },
     {
-     "name": "MiniMax M4",
+     "name": "MiniMax M3.1 Flash",
      "family": "minimax",
-     "index": null,
+     "index": 47.7,
      "swe": null,
-     "terminal": null,
-     "outputPrice": 3.1,
+     "terminal": 25.8,
+     "outputPrice": 0.6,
      "costPerSolved": null,
-     "tier": "unranked",
+     "tier": "budget",
+     "scores": {
+      "coding": 47.7,
+      "reasoning": null,
+      "math": null,
+      "knowledge": null,
+      "agentic": null,
+      "overall": 41.3
+     },
+     "z": {
+      "coding": -0.8196986398596293
+     },
+     "tiers": {
+      "coding": "budget",
+      "reasoning": "unranked",
+      "math": "unranked",
+      "knowledge": "unranked",
+      "agentic": "unranked",
+      "overall": "budget"
+     },
      "flash": false,
-     "evidence": "D",
+     "evidence": "A",
      "capacity": null,
      "sharedCapacity": false,
-     "scored": false
+     "scored": true
     }
    ],
+   "freeModels": [],
    "planCapacity": null,
    "capacityBasis": "none",
    "lineupPartial": false,
@@ -4957,10 +9437,11 @@ window.WIZARD_DATA = {
    "capacityModel": null,
    "requestsPerDollar": null,
    "free": false,
-   "strength": 50.9,
-   "strengthModel": "MiniMax M3.1 Flash",
-   "tier": "capable",
-   "tierModel": "MiniMax M3.1 Flash",
+   "hasFreeModels": false,
+   "strength": 67.0,
+   "strengthModel": "MiniMax M4",
+   "tier": "strong",
+   "tierModel": "MiniMax M4",
    "hasFlash": false,
    "flashModel": null,
    "flashIndex": null,
@@ -4968,7 +9449,7 @@ window.WIZARD_DATA = {
     "deepseek",
     "minimax"
    ],
-   "scoredModels": 2,
+   "scoredModels": 3,
    "hasLineup": true
   },
   {
@@ -4984,14 +9465,33 @@ window.WIZARD_DATA = {
    "usageValue": null,
    "models": [
     {
-     "name": "MiniMax M3.1 Flash",
+     "name": "MiniMax M4",
      "family": "minimax",
-     "index": 50.9,
+     "index": 67.0,
      "swe": null,
-     "terminal": 25.8,
-     "outputPrice": 0.6,
+     "terminal": 45.0,
+     "outputPrice": 3.1,
      "costPerSolved": null,
-     "tier": "capable",
+     "tier": "strong",
+     "scores": {
+      "coding": 67.0,
+      "reasoning": null,
+      "math": null,
+      "knowledge": null,
+      "agentic": null,
+      "overall": 55.8
+     },
+     "z": {
+      "coding": 0.5422564631604253
+     },
+     "tiers": {
+      "coding": "strong",
+      "reasoning": "unranked",
+      "math": "unranked",
+      "knowledge": "unranked",
+      "agentic": "unranked",
+      "overall": "strong"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": null,
@@ -5007,6 +9507,29 @@ window.WIZARD_DATA = {
      "outputPrice": 0.48,
      "costPerSolved": null,
      "tier": "capable",
+     "scores": {
+      "coding": 50.3,
+      "reasoning": 52.4,
+      "math": 48.0,
+      "knowledge": 49.0,
+      "agentic": 38.5,
+      "overall": 46.1
+     },
+     "z": {
+      "coding": -0.636222822872472,
+      "reasoning": 0.15910591716426395,
+      "math": -0.13067471284860652,
+      "knowledge": -0.06971926205304606,
+      "agentic": -0.7637913080252278
+     },
+     "tiers": {
+      "coding": "capable",
+      "reasoning": "capable",
+      "math": "capable",
+      "knowledge": "capable",
+      "agentic": "budget",
+      "overall": "capable"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": null,
@@ -5014,21 +9537,41 @@ window.WIZARD_DATA = {
      "scored": true
     },
     {
-     "name": "MiniMax M4",
+     "name": "MiniMax M3.1 Flash",
      "family": "minimax",
-     "index": null,
+     "index": 47.7,
      "swe": null,
-     "terminal": null,
-     "outputPrice": 3.1,
+     "terminal": 25.8,
+     "outputPrice": 0.6,
      "costPerSolved": null,
-     "tier": "unranked",
+     "tier": "budget",
+     "scores": {
+      "coding": 47.7,
+      "reasoning": null,
+      "math": null,
+      "knowledge": null,
+      "agentic": null,
+      "overall": 41.3
+     },
+     "z": {
+      "coding": -0.8196986398596293
+     },
+     "tiers": {
+      "coding": "budget",
+      "reasoning": "unranked",
+      "math": "unranked",
+      "knowledge": "unranked",
+      "agentic": "unranked",
+      "overall": "budget"
+     },
      "flash": false,
-     "evidence": "D",
+     "evidence": "A",
      "capacity": null,
      "sharedCapacity": false,
-     "scored": false
+     "scored": true
     }
    ],
+   "freeModels": [],
    "planCapacity": null,
    "capacityBasis": "none",
    "lineupPartial": false,
@@ -5036,10 +9579,11 @@ window.WIZARD_DATA = {
    "capacityModel": null,
    "requestsPerDollar": null,
    "free": false,
-   "strength": 50.9,
-   "strengthModel": "MiniMax M3.1 Flash",
-   "tier": "capable",
-   "tierModel": "MiniMax M3.1 Flash",
+   "hasFreeModels": false,
+   "strength": 67.0,
+   "strengthModel": "MiniMax M4",
+   "tier": "strong",
+   "tierModel": "MiniMax M4",
    "hasFlash": false,
    "flashModel": null,
    "flashIndex": null,
@@ -5047,7 +9591,7 @@ window.WIZARD_DATA = {
     "deepseek",
     "minimax"
    ],
-   "scoredModels": 2,
+   "scoredModels": 3,
    "hasLineup": true
   },
   {
@@ -5063,14 +9607,33 @@ window.WIZARD_DATA = {
    "usageValue": null,
    "models": [
     {
-     "name": "MiniMax M3.1 Flash",
+     "name": "MiniMax M4",
      "family": "minimax",
-     "index": 50.9,
+     "index": 67.0,
      "swe": null,
-     "terminal": 25.8,
-     "outputPrice": 0.6,
+     "terminal": 45.0,
+     "outputPrice": 3.1,
      "costPerSolved": null,
-     "tier": "capable",
+     "tier": "strong",
+     "scores": {
+      "coding": 67.0,
+      "reasoning": null,
+      "math": null,
+      "knowledge": null,
+      "agentic": null,
+      "overall": 55.8
+     },
+     "z": {
+      "coding": 0.5422564631604253
+     },
+     "tiers": {
+      "coding": "strong",
+      "reasoning": "unranked",
+      "math": "unranked",
+      "knowledge": "unranked",
+      "agentic": "unranked",
+      "overall": "strong"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": null,
@@ -5086,6 +9649,29 @@ window.WIZARD_DATA = {
      "outputPrice": 0.48,
      "costPerSolved": null,
      "tier": "capable",
+     "scores": {
+      "coding": 50.3,
+      "reasoning": 52.4,
+      "math": 48.0,
+      "knowledge": 49.0,
+      "agentic": 38.5,
+      "overall": 46.1
+     },
+     "z": {
+      "coding": -0.636222822872472,
+      "reasoning": 0.15910591716426395,
+      "math": -0.13067471284860652,
+      "knowledge": -0.06971926205304606,
+      "agentic": -0.7637913080252278
+     },
+     "tiers": {
+      "coding": "capable",
+      "reasoning": "capable",
+      "math": "capable",
+      "knowledge": "capable",
+      "agentic": "budget",
+      "overall": "capable"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": null,
@@ -5093,21 +9679,41 @@ window.WIZARD_DATA = {
      "scored": true
     },
     {
-     "name": "MiniMax M4",
+     "name": "MiniMax M3.1 Flash",
      "family": "minimax",
-     "index": null,
+     "index": 47.7,
      "swe": null,
-     "terminal": null,
-     "outputPrice": 3.1,
+     "terminal": 25.8,
+     "outputPrice": 0.6,
      "costPerSolved": null,
-     "tier": "unranked",
+     "tier": "budget",
+     "scores": {
+      "coding": 47.7,
+      "reasoning": null,
+      "math": null,
+      "knowledge": null,
+      "agentic": null,
+      "overall": 41.3
+     },
+     "z": {
+      "coding": -0.8196986398596293
+     },
+     "tiers": {
+      "coding": "budget",
+      "reasoning": "unranked",
+      "math": "unranked",
+      "knowledge": "unranked",
+      "agentic": "unranked",
+      "overall": "budget"
+     },
      "flash": false,
-     "evidence": "D",
+     "evidence": "A",
      "capacity": null,
      "sharedCapacity": false,
-     "scored": false
+     "scored": true
     }
    ],
+   "freeModels": [],
    "planCapacity": null,
    "capacityBasis": "none",
    "lineupPartial": false,
@@ -5115,10 +9721,11 @@ window.WIZARD_DATA = {
    "capacityModel": null,
    "requestsPerDollar": null,
    "free": false,
-   "strength": 50.9,
-   "strengthModel": "MiniMax M3.1 Flash",
-   "tier": "capable",
-   "tierModel": "MiniMax M3.1 Flash",
+   "hasFreeModels": false,
+   "strength": 67.0,
+   "strengthModel": "MiniMax M4",
+   "tier": "strong",
+   "tierModel": "MiniMax M4",
    "hasFlash": false,
    "flashModel": null,
    "flashIndex": null,
@@ -5126,7 +9733,7 @@ window.WIZARD_DATA = {
     "deepseek",
     "minimax"
    ],
-   "scoredModels": 2,
+   "scoredModels": 3,
    "hasLineup": true
   },
   {
@@ -5141,6 +9748,7 @@ window.WIZARD_DATA = {
    "concurrency": null,
    "usageValue": null,
    "models": [],
+   "freeModels": [],
    "planCapacity": null,
    "capacityBasis": "none",
    "lineupPartial": true,
@@ -5148,6 +9756,7 @@ window.WIZARD_DATA = {
    "capacityModel": null,
    "requestsPerDollar": null,
    "free": false,
+   "hasFreeModels": false,
    "strength": null,
    "strengthModel": null,
    "tier": "unranked",
@@ -5171,6 +9780,7 @@ window.WIZARD_DATA = {
    "concurrency": null,
    "usageValue": null,
    "models": [],
+   "freeModels": [],
    "planCapacity": null,
    "capacityBasis": "none",
    "lineupPartial": true,
@@ -5178,6 +9788,7 @@ window.WIZARD_DATA = {
    "capacityModel": null,
    "requestsPerDollar": null,
    "free": false,
+   "hasFreeModels": false,
    "strength": null,
    "strengthModel": null,
    "tier": "unranked",
@@ -5201,6 +9812,7 @@ window.WIZARD_DATA = {
    "concurrency": null,
    "usageValue": null,
    "models": [],
+   "freeModels": [],
    "planCapacity": null,
    "capacityBasis": "none",
    "lineupPartial": true,
@@ -5208,6 +9820,7 @@ window.WIZARD_DATA = {
    "capacityModel": null,
    "requestsPerDollar": null,
    "free": false,
+   "hasFreeModels": false,
    "strength": null,
    "strengthModel": null,
    "tier": "unranked",
@@ -5231,6 +9844,7 @@ window.WIZARD_DATA = {
    "concurrency": null,
    "usageValue": null,
    "models": [],
+   "freeModels": [],
    "planCapacity": null,
    "capacityBasis": "none",
    "lineupPartial": true,
@@ -5238,6 +9852,7 @@ window.WIZARD_DATA = {
    "capacityModel": null,
    "requestsPerDollar": null,
    "free": false,
+   "hasFreeModels": false,
    "strength": null,
    "strengthModel": null,
    "tier": "unranked",
@@ -5264,12 +9879,34 @@ window.WIZARD_DATA = {
     {
      "name": "Kimi K3.1 Pro",
      "family": "kimi",
-     "index": 75.1,
+     "index": 71.5,
      "swe": null,
      "terminal": 63.6,
      "outputPrice": 8.1,
      "costPerSolved": null,
      "tier": "frontier",
+     "scores": {
+      "coding": 71.5,
+      "reasoning": 58.3,
+      "math": 63.1,
+      "knowledge": null,
+      "agentic": 49.6,
+      "overall": 57.6
+     },
+     "z": {
+      "coding": 0.8598107617920443,
+      "reasoning": 0.5518286641600344,
+      "math": 0.8762818514575217,
+      "agentic": -0.028899725695525992
+     },
+     "tiers": {
+      "coding": "frontier",
+      "reasoning": "strong",
+      "math": "frontier",
+      "knowledge": "unranked",
+      "agentic": "capable",
+      "overall": "strong"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": null,
@@ -5281,10 +9918,33 @@ window.WIZARD_DATA = {
      "family": "glm",
      "index": 65.7,
      "swe": 95.4,
-     "terminal": null,
+     "terminal": 41.2,
      "outputPrice": 1.4,
      "costPerSolved": 0.36,
      "tier": "frontier",
+     "scores": {
+      "coding": 65.7,
+      "reasoning": 50.6,
+      "math": 47.0,
+      "knowledge": 48.8,
+      "agentic": 50.1,
+      "overall": 50.6
+     },
+     "z": {
+      "coding": 0.45051855466684665,
+      "reasoning": 0.037861899743713914,
+      "math": -0.1988885588825331,
+      "knowledge": -0.08256693414310605,
+      "agentic": 0.005527267964504337
+     },
+     "tiers": {
+      "coding": "frontier",
+      "reasoning": "capable",
+      "math": "capable",
+      "knowledge": "capable",
+      "agentic": "capable",
+      "overall": "capable"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": null,
@@ -5300,21 +9960,28 @@ window.WIZARD_DATA = {
      "outputPrice": 1.5791,
      "costPerSolved": 0.1,
      "tier": "frontier",
-     "flash": false,
-     "evidence": "A",
-     "capacity": null,
-     "sharedCapacity": false,
-     "scored": true
-    },
-    {
-     "name": "GLM-5.4",
-     "family": "glm",
-     "index": 64.3,
-     "swe": null,
-     "terminal": null,
-     "outputPrice": 4.4,
-     "costPerSolved": null,
-     "tier": "strong",
+     "scores": {
+      "coding": 51.9,
+      "reasoning": 43.9,
+      "math": 37.1,
+      "knowledge": 50.3,
+      "agentic": null,
+      "overall": 44.1
+     },
+     "z": {
+      "coding": -0.5233146278034518,
+      "reasoning": -0.4071902139289871,
+      "math": -0.8580369262703016,
+      "knowledge": 0.01763646979400776
+     },
+     "tiers": {
+      "coding": "frontier",
+      "reasoning": "budget",
+      "math": "budget",
+      "knowledge": "capable",
+      "agentic": "unranked",
+      "overall": "budget"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": null,
@@ -5330,6 +9997,29 @@ window.WIZARD_DATA = {
      "outputPrice": 3.41,
      "costPerSolved": 0.35,
      "tier": "strong",
+     "scores": {
+      "coding": 63.4,
+      "reasoning": 43.4,
+      "math": 41.8,
+      "knowledge": 46.6,
+      "agentic": 24.3,
+      "overall": 42.8
+     },
+     "z": {
+      "coding": 0.28821302425512996,
+      "reasoning": -0.4406521896304549,
+      "math": -0.5496448816546067,
+      "knowledge": -0.2234417148302428,
+      "agentic": -1.7154738891130368
+     },
+     "tiers": {
+      "coding": "strong",
+      "reasoning": "budget",
+      "math": "budget",
+      "knowledge": "capable",
+      "agentic": "budget",
+      "overall": "budget"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": null,
@@ -5339,12 +10029,35 @@ window.WIZARD_DATA = {
     {
      "name": "Kimi K3",
      "family": "kimi",
-     "index": 58.2,
+     "index": 59.1,
      "swe": 93.3,
      "terminal": 17.2,
      "outputPrice": 15.9,
      "costPerSolved": 0.81,
      "tier": "strong",
+     "scores": {
+      "coding": 59.1,
+      "reasoning": 49.0,
+      "math": 53.5,
+      "knowledge": 52.9,
+      "agentic": 42.4,
+      "overall": 49.6
+     },
+     "z": {
+      "coding": -0.015227749992861294,
+      "reasoning": -0.06599298131927021,
+      "math": 0.23320776419588246,
+      "knowledge": 0.195173974999827,
+      "agentic": -0.5098427776315532
+     },
+     "tiers": {
+      "coding": "strong",
+      "reasoning": "capable",
+      "math": "strong",
+      "knowledge": "capable",
+      "agentic": "budget",
+      "overall": "capable"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": null,
@@ -5354,13 +10067,74 @@ window.WIZARD_DATA = {
     {
      "name": "GLM-5.3-Flash",
      "family": "glm",
-     "index": 54.0,
+     "index": 52.9,
      "swe": 92.0,
      "terminal": 37.4,
      "outputPrice": 0.24,
      "costPerSolved": 0.02,
      "tier": "strong",
+     "scores": {
+      "coding": 52.9,
+      "reasoning": 41.0,
+      "math": 40.8,
+      "knowledge": 52.7,
+      "agentic": 47.5,
+      "overall": 45.5
+     },
+     "z": {
+      "coding": -0.4527470058853143,
+      "reasoning": -0.5983382261376676,
+      "math": -0.6144180229900583,
+      "knowledge": 0.1817496537827371,
+      "agentic": -0.16543241558876964
+     },
+     "tiers": {
+      "coding": "strong",
+      "reasoning": "budget",
+      "math": "budget",
+      "knowledge": "capable",
+      "agentic": "capable",
+      "overall": "budget"
+     },
      "flash": true,
+     "evidence": "A",
+     "capacity": null,
+     "sharedCapacity": false,
+     "scored": true
+    },
+    {
+     "name": "GLM-5.4",
+     "family": "glm",
+     "index": 61.2,
+     "swe": null,
+     "terminal": 44.2,
+     "outputPrice": 4.4,
+     "costPerSolved": null,
+     "tier": "capable",
+     "scores": {
+      "coding": 61.2,
+      "reasoning": 49.7,
+      "math": 48.9,
+      "knowledge": 47.2,
+      "agentic": 53.7,
+      "overall": 50.3
+     },
+     "z": {
+      "coding": 0.13296425603522766,
+      "reasoning": -0.016954897860394093,
+      "math": -0.07545036815051072,
+      "knowledge": -0.1841183279520774,
+      "agentic": 0.24846997617178807
+     },
+     "tiers": {
+      "coding": "capable",
+      "reasoning": "capable",
+      "math": "capable",
+      "knowledge": "capable",
+      "agentic": "strong",
+      "overall": "capable"
+     },
+     "flash": false,
      "evidence": "A",
      "capacity": null,
      "sharedCapacity": false,
@@ -5371,10 +10145,32 @@ window.WIZARD_DATA = {
      "family": "hunyuan",
      "index": 60.7,
      "swe": null,
-     "terminal": null,
+     "terminal": 37.9,
      "outputPrice": 1.2505,
      "costPerSolved": null,
      "tier": "capable",
+     "scores": {
+      "coding": 60.7,
+      "reasoning": 51.3,
+      "math": 57.3,
+      "knowledge": 55.8,
+      "agentic": null,
+      "overall": 53.6
+     },
+     "z": {
+      "coding": 0.09768044507615889,
+      "reasoning": 0.08503288125626499,
+      "math": 0.48883168056637605,
+      "knowledge": 0.38808975288719155
+     },
+     "tiers": {
+      "coding": "capable",
+      "reasoning": "capable",
+      "math": "strong",
+      "knowledge": "strong",
+      "agentic": "unranked",
+      "overall": "strong"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": null,
@@ -5384,12 +10180,35 @@ window.WIZARD_DATA = {
     {
      "name": "GLM-5.2",
      "family": "glm",
-     "index": 59.7,
+     "index": 59.8,
      "swe": 82.8,
      "terminal": null,
      "outputPrice": 5.800000000000001,
      "costPerSolved": 0.86,
      "tier": "capable",
+     "scores": {
+      "coding": 59.8,
+      "reasoning": 42.9,
+      "math": 43.1,
+      "knowledge": 46.9,
+      "agentic": 42.4,
+      "overall": 45.6
+     },
+     "z": {
+      "coding": 0.03416958534983469,
+      "reasoning": -0.4753194567196611,
+      "math": -0.4603737372633346,
+      "knowledge": -0.20911599110032775,
+      "agentic": -0.507351782695317
+     },
+     "tiers": {
+      "coding": "capable",
+      "reasoning": "budget",
+      "math": "budget",
+      "knowledge": "capable",
+      "agentic": "budget",
+      "overall": "budget"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": null,
@@ -5405,6 +10224,29 @@ window.WIZARD_DATA = {
      "outputPrice": 3.5,
      "costPerSolved": 0.35,
      "tier": "capable",
+     "scores": {
+      "coding": 56.5,
+      "reasoning": 38.8,
+      "math": 41.3,
+      "knowledge": 46.0,
+      "agentic": 37.3,
+      "overall": 42.8
+     },
+     "z": {
+      "coding": -0.19870356698001904,
+      "reasoning": -0.749859988232074,
+      "math": -0.5812011474631987,
+      "knowledge": -0.2667677265359216,
+      "agentic": -0.8492711498018646
+     },
+     "tiers": {
+      "coding": "capable",
+      "reasoning": "budget",
+      "math": "budget",
+      "knowledge": "capable",
+      "agentic": "budget",
+      "overall": "budget"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": null,
@@ -5414,27 +10256,33 @@ window.WIZARD_DATA = {
     {
      "name": "MiMo-V2.6-Pro",
      "family": "mimo",
-     "index": 55.9,
+     "index": 51.1,
      "swe": null,
-     "terminal": null,
+     "terminal": 27.0,
      "outputPrice": 0.87,
      "costPerSolved": null,
      "tier": "capable",
-     "flash": false,
-     "evidence": "A",
-     "capacity": null,
-     "sharedCapacity": false,
-     "scored": true
-    },
-    {
-     "name": "MiniMax M3.1 Flash",
-     "family": "minimax",
-     "index": 50.9,
-     "swe": null,
-     "terminal": 25.8,
-     "outputPrice": 0.6,
-     "costPerSolved": null,
-     "tier": "capable",
+     "scores": {
+      "coding": 51.1,
+      "reasoning": null,
+      "math": 56.3,
+      "knowledge": null,
+      "agentic": 48.6,
+      "overall": 48.9
+     },
+     "z": {
+      "coding": -0.5797687253379618,
+      "math": 0.41858259928897723,
+      "agentic": -0.09344939093475957
+     },
+     "tiers": {
+      "coding": "capable",
+      "reasoning": "unranked",
+      "math": "strong",
+      "knowledge": "unranked",
+      "agentic": "capable",
+      "overall": "capable"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": null,
@@ -5450,6 +10298,29 @@ window.WIZARD_DATA = {
      "outputPrice": 0.48,
      "costPerSolved": null,
      "tier": "capable",
+     "scores": {
+      "coding": 50.3,
+      "reasoning": 52.4,
+      "math": 48.0,
+      "knowledge": 49.0,
+      "agentic": 38.5,
+      "overall": 46.1
+     },
+     "z": {
+      "coding": -0.636222822872472,
+      "reasoning": 0.15910591716426395,
+      "math": -0.13067471284860652,
+      "knowledge": -0.06971926205304606,
+      "agentic": -0.7637913080252278
+     },
+     "tiers": {
+      "coding": "capable",
+      "reasoning": "capable",
+      "math": "capable",
+      "knowledge": "capable",
+      "agentic": "budget",
+      "overall": "capable"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": null,
@@ -5465,6 +10336,63 @@ window.WIZARD_DATA = {
      "outputPrice": 1.2,
      "costPerSolved": 0.56,
      "tier": "capable",
+     "scores": {
+      "coding": 29.3,
+      "reasoning": 36.1,
+      "math": 39.5,
+      "knowledge": 53.2,
+      "agentic": 37.3,
+      "overall": 38.0
+     },
+     "z": {
+      "coding": -2.1181428831533604,
+      "reasoning": -0.9258791298407246,
+      "math": -0.6981040222853936,
+      "knowledge": 0.21501102833121197,
+      "agentic": -0.8447722107609889
+     },
+     "tiers": {
+      "coding": "capable",
+      "reasoning": "budget",
+      "math": "budget",
+      "knowledge": "strong",
+      "agentic": "budget",
+      "overall": "budget"
+     },
+     "flash": false,
+     "evidence": "A",
+     "capacity": null,
+     "sharedCapacity": false,
+     "scored": true
+    },
+    {
+     "name": "MiniMax M3.1 Flash",
+     "family": "minimax",
+     "index": 47.7,
+     "swe": null,
+     "terminal": 25.8,
+     "outputPrice": 0.6,
+     "costPerSolved": null,
+     "tier": "budget",
+     "scores": {
+      "coding": 47.7,
+      "reasoning": null,
+      "math": null,
+      "knowledge": null,
+      "agentic": null,
+      "overall": 41.3
+     },
+     "z": {
+      "coding": -0.8196986398596293
+     },
+     "tiers": {
+      "coding": "budget",
+      "reasoning": "unranked",
+      "math": "unranked",
+      "knowledge": "unranked",
+      "agentic": "unranked",
+      "overall": "budget"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": null,
@@ -5480,6 +10408,26 @@ window.WIZARD_DATA = {
      "outputPrice": 0.28,
      "costPerSolved": null,
      "tier": "budget",
+     "scores": {
+      "coding": 46.6,
+      "reasoning": null,
+      "math": 54.0,
+      "knowledge": null,
+      "agentic": null,
+      "overall": 46.1
+     },
+     "z": {
+      "coding": -0.8973230239695807,
+      "math": 0.2660161818994623
+     },
+     "tiers": {
+      "coding": "budget",
+      "reasoning": "unranked",
+      "math": "strong",
+      "knowledge": "unranked",
+      "agentic": "unranked",
+      "overall": "capable"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": null,
@@ -5495,6 +10443,25 @@ window.WIZARD_DATA = {
      "outputPrice": 0.4,
      "costPerSolved": null,
      "tier": "budget",
+     "scores": {
+      "coding": 45.0,
+      "reasoning": null,
+      "math": null,
+      "knowledge": null,
+      "agentic": null,
+      "overall": 39.3
+     },
+     "z": {
+      "coding": -1.010231219038601
+     },
+     "tiers": {
+      "coding": "budget",
+      "reasoning": "unranked",
+      "math": "unranked",
+      "knowledge": "unranked",
+      "agentic": "unranked",
+      "overall": "budget"
+     },
      "flash": false,
      "evidence": "C",
      "capacity": null,
@@ -5510,6 +10477,28 @@ window.WIZARD_DATA = {
      "outputPrice": 0.36,
      "costPerSolved": 0.55,
      "tier": "budget",
+     "scores": {
+      "coding": null,
+      "reasoning": 28.0,
+      "math": 50.7,
+      "knowledge": 42.5,
+      "agentic": 14.9,
+      "overall": 35.7
+     },
+     "z": {
+      "reasoning": -1.46554241367008,
+      "math": 0.04563065636610858,
+      "knowledge": -0.5024843369287434,
+      "agentic": -2.3429189113725726
+     },
+     "tiers": {
+      "coding": "budget",
+      "reasoning": "budget",
+      "math": "capable",
+      "knowledge": "budget",
+      "agentic": "budget",
+      "overall": "budget"
+     },
      "flash": false,
      "evidence": "B",
      "capacity": null,
@@ -5517,6 +10506,7 @@ window.WIZARD_DATA = {
      "scored": true
     }
    ],
+   "freeModels": [],
    "planCapacity": null,
    "capacityBasis": "none",
    "lineupPartial": true,
@@ -5524,13 +10514,14 @@ window.WIZARD_DATA = {
    "capacityModel": null,
    "requestsPerDollar": null,
    "free": false,
-   "strength": 75.1,
+   "hasFreeModels": false,
+   "strength": 71.5,
    "strengthModel": "Kimi K3.1 Pro",
    "tier": "frontier",
    "tierModel": "Kimi K3.1 Pro",
    "hasFlash": true,
    "flashModel": "GLM-5.3-Flash",
-   "flashIndex": 54.0,
+   "flashIndex": 52.9,
    "families": [
     "deepseek",
     "glm",
@@ -5557,14 +10548,74 @@ window.WIZARD_DATA = {
    "usageValue": null,
    "models": [
     {
+     "name": "Gemini 4 Argon",
+     "family": "google",
+     "index": 74.5,
+     "swe": null,
+     "terminal": 57.6,
+     "outputPrice": 20.0,
+     "costPerSolved": null,
+     "tier": "frontier",
+     "scores": {
+      "coding": 74.5,
+      "reasoning": 64.3,
+      "math": 61.9,
+      "knowledge": 62.9,
+      "agentic": 65.3,
+      "overall": 62.9
+     },
+     "z": {
+      "coding": 1.071513627546457,
+      "reasoning": 0.9500792053593582,
+      "math": 0.7933796504731381,
+      "knowledge": 0.8608748003973312,
+      "agentic": 1.021146421037119
+     },
+     "tiers": {
+      "coding": "frontier",
+      "reasoning": "frontier",
+      "math": "strong",
+      "knowledge": "frontier",
+      "agentic": "frontier",
+      "overall": "frontier"
+     },
+     "flash": false,
+     "evidence": "A",
+     "capacity": 226.59,
+     "sharedCapacity": false,
+     "scored": true
+    },
+    {
      "name": "Kimi K3.1 Pro",
      "family": "kimi",
-     "index": 75.1,
+     "index": 71.5,
      "swe": null,
      "terminal": 63.6,
      "outputPrice": 8.1,
      "costPerSolved": null,
      "tier": "frontier",
+     "scores": {
+      "coding": 71.5,
+      "reasoning": 58.3,
+      "math": 63.1,
+      "knowledge": null,
+      "agentic": 49.6,
+      "overall": 57.6
+     },
+     "z": {
+      "coding": 0.8598107617920443,
+      "reasoning": 0.5518286641600344,
+      "math": 0.8762818514575217,
+      "agentic": -0.028899725695525992
+     },
+     "tiers": {
+      "coding": "frontier",
+      "reasoning": "strong",
+      "math": "frontier",
+      "knowledge": "unranked",
+      "agentic": "capable",
+      "overall": "strong"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": 1570.68,
@@ -5576,10 +10627,33 @@ window.WIZARD_DATA = {
      "family": "glm",
      "index": 65.7,
      "swe": 95.4,
-     "terminal": null,
+     "terminal": 41.2,
      "outputPrice": 1.4,
      "costPerSolved": 0.36,
      "tier": "frontier",
+     "scores": {
+      "coding": 65.7,
+      "reasoning": 50.6,
+      "math": 47.0,
+      "knowledge": 48.8,
+      "agentic": 50.1,
+      "overall": 50.6
+     },
+     "z": {
+      "coding": 0.45051855466684665,
+      "reasoning": 0.037861899743713914,
+      "math": -0.1988885588825331,
+      "knowledge": -0.08256693414310605,
+      "agentic": 0.005527267964504337
+     },
+     "tiers": {
+      "coding": "frontier",
+      "reasoning": "capable",
+      "math": "capable",
+      "knowledge": "capable",
+      "agentic": "capable",
+      "overall": "capable"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": 6609.39,
@@ -5595,6 +10669,28 @@ window.WIZARD_DATA = {
      "outputPrice": 1.5791,
      "costPerSolved": 0.1,
      "tier": "frontier",
+     "scores": {
+      "coding": 51.9,
+      "reasoning": 43.9,
+      "math": 37.1,
+      "knowledge": 50.3,
+      "agentic": null,
+      "overall": 44.1
+     },
+     "z": {
+      "coding": -0.5233146278034518,
+      "reasoning": -0.4071902139289871,
+      "math": -0.8580369262703016,
+      "knowledge": 0.01763646979400776
+     },
+     "tiers": {
+      "coding": "frontier",
+      "reasoning": "budget",
+      "math": "budget",
+      "knowledge": "capable",
+      "agentic": "unranked",
+      "overall": "budget"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": 1658.93,
@@ -5602,29 +10698,142 @@ window.WIZARD_DATA = {
      "scored": true
     },
     {
-     "name": "GLM-5.4",
-     "family": "glm",
-     "index": 64.3,
+     "name": "DeepSeek V4.1 Flash 1214",
+     "family": "deepseek",
+     "index": 71.0,
      "swe": null,
-     "terminal": null,
-     "outputPrice": 4.4,
+     "terminal": 31.8,
+     "outputPrice": 0.6,
      "costPerSolved": null,
      "tier": "strong",
+     "scores": {
+      "coding": 71.0,
+      "reasoning": null,
+      "math": null,
+      "knowledge": null,
+      "agentic": null,
+      "overall": 58.7
+     },
+     "z": {
+      "coding": 0.8245269508329754
+     },
+     "tiers": {
+      "coding": "strong",
+      "reasoning": "unranked",
+      "math": "unranked",
+      "knowledge": "unranked",
+      "agentic": "unranked",
+      "overall": "strong"
+     },
+     "flash": true,
+     "evidence": "A",
+     "capacity": 47551.12,
+     "sharedCapacity": false,
+     "scored": true
+    },
+    {
+     "name": "MiniMax M4",
+     "family": "minimax",
+     "index": 67.0,
+     "swe": null,
+     "terminal": 45.0,
+     "outputPrice": 3.1,
+     "costPerSolved": null,
+     "tier": "strong",
+     "scores": {
+      "coding": 67.0,
+      "reasoning": null,
+      "math": null,
+      "knowledge": null,
+      "agentic": null,
+      "overall": 55.8
+     },
+     "z": {
+      "coding": 0.5422564631604253
+     },
+     "tiers": {
+      "coding": "strong",
+      "reasoning": "unranked",
+      "math": "unranked",
+      "knowledge": "unranked",
+      "agentic": "unranked",
+      "overall": "strong"
+     },
      "flash": false,
      "evidence": "A",
-     "capacity": 495.7,
+     "capacity": 1167.32,
+     "sharedCapacity": false,
+     "scored": true
+    },
+    {
+     "name": "Qwen4 Max",
+     "family": "qwen",
+     "index": 65.3,
+     "swe": null,
+     "terminal": 48.5,
+     "outputPrice": 4.2749999999999995,
+     "costPerSolved": null,
+     "tier": "strong",
+     "scores": {
+      "coding": 65.3,
+      "reasoning": 47.4,
+      "math": 53.8,
+      "knowledge": 54.5,
+      "agentic": 57.4,
+      "overall": 53.5
+     },
+     "z": {
+      "coding": 0.42229150589959125,
+      "reasoning": -0.17384524882884478,
+      "math": 0.252190138562849,
+      "knowledge": 0.2991198802284603,
+      "agentic": 0.4914126843790721
+     },
+     "tiers": {
+      "coding": "strong",
+      "reasoning": "capable",
+      "math": "strong",
+      "knowledge": "strong",
+      "agentic": "strong",
+      "overall": "strong"
+     },
+     "flash": false,
+     "evidence": "A",
+     "capacity": 687.29,
      "sharedCapacity": false,
      "scored": true
     },
     {
      "name": "Qwen3.8 Max",
      "family": "qwen",
-     "index": 64.1,
+     "index": 64.8,
      "swe": 85.6,
      "terminal": null,
      "outputPrice": 6.0,
      "costPerSolved": null,
      "tier": "strong",
+     "scores": {
+      "coding": 64.8,
+      "reasoning": 47.5,
+      "math": 47.9,
+      "knowledge": 51.5,
+      "agentic": null,
+      "overall": 50.6
+     },
+     "z": {
+      "coding": 0.38700769494052245,
+      "reasoning": -0.16636194882958383,
+      "math": -0.1379527184366946,
+      "knowledge": 0.09850032101011998
+     },
+     "tiers": {
+      "coding": "strong",
+      "reasoning": "capable",
+      "math": "capable",
+      "knowledge": "capable",
+      "agentic": "unranked",
+      "overall": "capable"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": 408.16,
@@ -5632,29 +10841,75 @@ window.WIZARD_DATA = {
      "scored": true
     },
     {
-     "name": "DeepSeek V4.1 Flash 1214",
-     "family": "deepseek",
-     "index": 63.0,
+     "name": "Claude Haiku 5.5",
+     "family": "claude",
+     "index": 63.6,
      "swe": null,
-     "terminal": 31.8,
-     "outputPrice": 0.6,
+     "terminal": 36.4,
+     "outputPrice": 0.5,
      "costPerSolved": null,
      "tier": "strong",
-     "flash": true,
-     "evidence": "C",
-     "capacity": 47551.12,
+     "scores": {
+      "coding": 63.6,
+      "reasoning": 51.8,
+      "math": 55.3,
+      "knowledge": 42.4,
+      "agentic": 44.6,
+      "overall": 49.7
+     },
+     "z": {
+      "coding": 0.3023265486387577,
+      "reasoning": 0.12174010182182284,
+      "math": 0.3516034323871154,
+      "knowledge": -0.5077158493921751,
+      "agentic": -0.36320670990375503
+     },
+     "tiers": {
+      "coding": "strong",
+      "reasoning": "capable",
+      "math": "strong",
+      "knowledge": "budget",
+      "agentic": "budget",
+      "overall": "capable"
+     },
+     "flash": false,
+     "evidence": "A",
+     "capacity": 7853.4,
      "sharedCapacity": false,
      "scored": true
     },
     {
      "name": "Kimi K3",
      "family": "kimi",
-     "index": 58.2,
+     "index": 59.1,
      "swe": 93.3,
      "terminal": 17.2,
      "outputPrice": 15.9,
      "costPerSolved": 0.81,
      "tier": "strong",
+     "scores": {
+      "coding": 59.1,
+      "reasoning": 49.0,
+      "math": 53.5,
+      "knowledge": 52.9,
+      "agentic": 42.4,
+      "overall": 49.6
+     },
+     "z": {
+      "coding": -0.015227749992861294,
+      "reasoning": -0.06599298131927021,
+      "math": 0.23320776419588246,
+      "knowledge": 0.195173974999827,
+      "agentic": -0.5098427776315532
+     },
+     "tiers": {
+      "coding": "strong",
+      "reasoning": "capable",
+      "math": "strong",
+      "knowledge": "capable",
+      "agentic": "budget",
+      "overall": "capable"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": 261.78,
@@ -5664,12 +10919,35 @@ window.WIZARD_DATA = {
     {
      "name": "GLM-5.3-Flash",
      "family": "glm",
-     "index": 54.0,
+     "index": 52.9,
      "swe": 92.0,
      "terminal": 37.4,
      "outputPrice": 0.24,
      "costPerSolved": 0.02,
      "tier": "strong",
+     "scores": {
+      "coding": 52.9,
+      "reasoning": 41.0,
+      "math": 40.8,
+      "knowledge": 52.7,
+      "agentic": 47.5,
+      "overall": 45.5
+     },
+     "z": {
+      "coding": -0.4527470058853143,
+      "reasoning": -0.5983382261376676,
+      "math": -0.6144180229900583,
+      "knowledge": 0.1817496537827371,
+      "agentic": -0.16543241558876964
+     },
+     "tiers": {
+      "coding": "strong",
+      "reasoning": "budget",
+      "math": "budget",
+      "knowledge": "capable",
+      "agentic": "capable",
+      "overall": "budget"
+     },
      "flash": true,
      "evidence": "A",
      "capacity": 17751.48,
@@ -5685,6 +10963,29 @@ window.WIZARD_DATA = {
      "outputPrice": 1.2,
      "costPerSolved": 0.04,
      "tier": "strong",
+     "scores": {
+      "coding": 48.6,
+      "reasoning": 46.2,
+      "math": 55.1,
+      "knowledge": 49.0,
+      "agentic": 37.6,
+      "overall": 45.7
+     },
+     "z": {
+      "coding": -0.7561877801333056,
+      "reasoning": -0.25191962938092566,
+      "math": 0.3382772159873699,
+      "knowledge": -0.06336347059392752,
+      "agentic": -0.8248025942580665
+     },
+     "tiers": {
+      "coding": "strong",
+      "reasoning": "capable",
+      "math": "strong",
+      "knowledge": "capable",
+      "agentic": "budget",
+      "overall": "budget"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": 3731.34,
@@ -5694,15 +10995,72 @@ window.WIZARD_DATA = {
     {
      "name": "Hy4 flash",
      "family": "hunyuan",
-     "index": 43.4,
+     "index": 41.3,
      "swe": 88.8,
-     "terminal": null,
+     "terminal": 11.8,
      "outputPrice": 0.28099999999999997,
      "costPerSolved": null,
      "tier": "strong",
+     "scores": {
+      "coding": 41.3,
+      "reasoning": null,
+      "math": null,
+      "knowledge": null,
+      "agentic": null,
+      "overall": 36.5
+     },
+     "z": {
+      "coding": -1.27133142013571
+     },
+     "tiers": {
+      "coding": "strong",
+      "reasoning": "unranked",
+      "math": "unranked",
+      "knowledge": "unranked",
+      "agentic": "unranked",
+      "overall": "budget"
+     },
      "flash": true,
-     "evidence": "C",
+     "evidence": "A",
      "capacity": 93984.96,
+     "sharedCapacity": false,
+     "scored": true
+    },
+    {
+     "name": "GLM-5.4",
+     "family": "glm",
+     "index": 61.2,
+     "swe": null,
+     "terminal": 44.2,
+     "outputPrice": 4.4,
+     "costPerSolved": null,
+     "tier": "capable",
+     "scores": {
+      "coding": 61.2,
+      "reasoning": 49.7,
+      "math": 48.9,
+      "knowledge": 47.2,
+      "agentic": 53.7,
+      "overall": 50.3
+     },
+     "z": {
+      "coding": 0.13296425603522766,
+      "reasoning": -0.016954897860394093,
+      "math": -0.07545036815051072,
+      "knowledge": -0.1841183279520774,
+      "agentic": 0.24846997617178807
+     },
+     "tiers": {
+      "coding": "capable",
+      "reasoning": "capable",
+      "math": "capable",
+      "knowledge": "capable",
+      "agentic": "strong",
+      "overall": "capable"
+     },
+     "flash": false,
+     "evidence": "A",
+     "capacity": 495.7,
      "sharedCapacity": false,
      "scored": true
     },
@@ -5711,10 +11069,32 @@ window.WIZARD_DATA = {
      "family": "hunyuan",
      "index": 60.7,
      "swe": null,
-     "terminal": null,
+     "terminal": 37.9,
      "outputPrice": 1.2505,
      "costPerSolved": null,
      "tier": "capable",
+     "scores": {
+      "coding": 60.7,
+      "reasoning": 51.3,
+      "math": 57.3,
+      "knowledge": 55.8,
+      "agentic": null,
+      "overall": 53.6
+     },
+     "z": {
+      "coding": 0.09768044507615889,
+      "reasoning": 0.08503288125626499,
+      "math": 0.48883168056637605,
+      "knowledge": 0.38808975288719155
+     },
+     "tiers": {
+      "coding": "capable",
+      "reasoning": "capable",
+      "math": "strong",
+      "knowledge": "strong",
+      "agentic": "unranked",
+      "overall": "strong"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": 4938.68,
@@ -5730,6 +11110,28 @@ window.WIZARD_DATA = {
      "outputPrice": 0.8808,
      "costPerSolved": null,
      "tier": "capable",
+     "scores": {
+      "coding": 59.0,
+      "reasoning": 43.2,
+      "math": 38.7,
+      "knowledge": 51.1,
+      "agentic": null,
+      "overall": 46.1
+     },
+     "z": {
+      "coding": -0.02228451218467515,
+      "reasoning": -0.45616870157090755,
+      "math": -0.754056078982788,
+      "knowledge": 0.07246228026632023
+     },
+     "tiers": {
+      "coding": "capable",
+      "reasoning": "budget",
+      "math": "budget",
+      "knowledge": "capable",
+      "agentic": "unranked",
+      "overall": "capable"
+     },
      "flash": false,
      "evidence": "C",
      "capacity": 8287.29,
@@ -5737,47 +11139,76 @@ window.WIZARD_DATA = {
      "scored": true
     },
     {
+     "name": "Grok 4.7",
+     "family": "xai",
+     "index": 56.7,
+     "swe": null,
+     "terminal": 28.8,
+     "outputPrice": 6.0,
+     "costPerSolved": null,
+     "tier": "capable",
+     "scores": {
+      "coding": 56.7,
+      "reasoning": 51.4,
+      "math": 41.4,
+      "knowledge": 54.6,
+      "agentic": 48.2,
+      "overall": 48.7
+     },
+     "z": {
+      "coding": -0.1845900425963913,
+      "reasoning": 0.09524667793598895,
+      "math": -0.5746351434746888,
+      "knowledge": 0.30648084844732665,
+      "agentic": -0.11765756515634294
+     },
+     "tiers": {
+      "coding": "capable",
+      "reasoning": "capable",
+      "math": "budget",
+      "knowledge": "strong",
+      "agentic": "capable",
+      "overall": "capable"
+     },
+     "flash": false,
+     "evidence": "A",
+     "capacity": 303.03,
+     "sharedCapacity": false,
+     "scored": true
+    },
+    {
      "name": "MiMo-V2.6-Pro",
      "family": "mimo",
-     "index": 55.9,
+     "index": 51.1,
      "swe": null,
-     "terminal": null,
+     "terminal": 27.0,
      "outputPrice": 0.87,
      "costPerSolved": null,
      "tier": "capable",
+     "scores": {
+      "coding": 51.1,
+      "reasoning": null,
+      "math": 56.3,
+      "knowledge": null,
+      "agentic": 48.6,
+      "overall": 48.9
+     },
+     "z": {
+      "coding": -0.5797687253379618,
+      "math": 0.41858259928897723,
+      "agentic": -0.09344939093475957
+     },
+     "tiers": {
+      "coding": "capable",
+      "reasoning": "unranked",
+      "math": "strong",
+      "knowledge": "unranked",
+      "agentic": "capable",
+      "overall": "capable"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": 3018.96,
-     "sharedCapacity": false,
-     "scored": true
-    },
-    {
-     "name": "GPT-6 Luna",
-     "family": "openai",
-     "index": 51.1,
-     "swe": null,
-     "terminal": null,
-     "outputPrice": 0.5,
-     "costPerSolved": null,
-     "tier": "capable",
-     "flash": false,
-     "evidence": "A",
-     "capacity": 7853.4,
-     "sharedCapacity": false,
-     "scored": true
-    },
-    {
-     "name": "MiniMax M3.1 Flash",
-     "family": "minimax",
-     "index": 50.9,
-     "swe": null,
-     "terminal": 25.8,
-     "outputPrice": 0.6,
-     "costPerSolved": null,
-     "tier": "capable",
-     "flash": false,
-     "evidence": "A",
-     "capacity": 7366.48,
      "sharedCapacity": false,
      "scored": true
     },
@@ -5790,9 +11221,104 @@ window.WIZARD_DATA = {
      "outputPrice": 1.2,
      "costPerSolved": 0.56,
      "tier": "capable",
+     "scores": {
+      "coding": 29.3,
+      "reasoning": 36.1,
+      "math": 39.5,
+      "knowledge": 53.2,
+      "agentic": 37.3,
+      "overall": 38.0
+     },
+     "z": {
+      "coding": -2.1181428831533604,
+      "reasoning": -0.9258791298407246,
+      "math": -0.6981040222853936,
+      "knowledge": 0.21501102833121197,
+      "agentic": -0.8447722107609889
+     },
+     "tiers": {
+      "coding": "capable",
+      "reasoning": "budget",
+      "math": "budget",
+      "knowledge": "strong",
+      "agentic": "budget",
+      "overall": "budget"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": 8620.69,
+     "sharedCapacity": false,
+     "scored": true
+    },
+    {
+     "name": "GPT-6 Luna",
+     "family": "openai",
+     "index": 48.9,
+     "swe": null,
+     "terminal": null,
+     "outputPrice": 0.5,
+     "costPerSolved": null,
+     "tier": "budget",
+     "scores": {
+      "coding": 48.9,
+      "reasoning": 46.2,
+      "math": 54.5,
+      "knowledge": 48.7,
+      "agentic": 40.2,
+      "overall": 46.1
+     },
+     "z": {
+      "coding": -0.7350174935578645,
+      "reasoning": -0.25571430674765994,
+      "math": 0.29667607529113926,
+      "knowledge": -0.08448254327883584,
+      "agentic": -0.6522665971971288
+     },
+     "tiers": {
+      "coding": "budget",
+      "reasoning": "capable",
+      "math": "strong",
+      "knowledge": "capable",
+      "agentic": "budget",
+      "overall": "capable"
+     },
+     "flash": false,
+     "evidence": "A",
+     "capacity": 7853.4,
+     "sharedCapacity": false,
+     "scored": true
+    },
+    {
+     "name": "MiniMax M3.1 Flash",
+     "family": "minimax",
+     "index": 47.7,
+     "swe": null,
+     "terminal": 25.8,
+     "outputPrice": 0.6,
+     "costPerSolved": null,
+     "tier": "budget",
+     "scores": {
+      "coding": 47.7,
+      "reasoning": null,
+      "math": null,
+      "knowledge": null,
+      "agentic": null,
+      "overall": 41.3
+     },
+     "z": {
+      "coding": -0.8196986398596293
+     },
+     "tiers": {
+      "coding": "budget",
+      "reasoning": "unranked",
+      "math": "unranked",
+      "knowledge": "unranked",
+      "agentic": "unranked",
+      "overall": "budget"
+     },
+     "flash": false,
+     "evidence": "A",
+     "capacity": 7366.48,
      "sharedCapacity": false,
      "scored": true
     },
@@ -5805,56 +11331,31 @@ window.WIZARD_DATA = {
      "outputPrice": 0.28,
      "costPerSolved": null,
      "tier": "budget",
+     "scores": {
+      "coding": 46.6,
+      "reasoning": null,
+      "math": 54.0,
+      "knowledge": null,
+      "agentic": null,
+      "overall": 46.1
+     },
+     "z": {
+      "coding": -0.8973230239695807,
+      "math": 0.2660161818994623
+     },
+     "tiers": {
+      "coding": "budget",
+      "reasoning": "unranked",
+      "math": "strong",
+      "knowledge": "unranked",
+      "agentic": "unranked",
+      "overall": "capable"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": 35654.86,
      "sharedCapacity": false,
      "scored": true
-    },
-    {
-     "name": "Claude Haiku 5.5",
-     "family": "claude",
-     "index": null,
-     "swe": null,
-     "terminal": null,
-     "outputPrice": 0.5,
-     "costPerSolved": null,
-     "tier": "unranked",
-     "flash": false,
-     "evidence": "D",
-     "capacity": 7853.4,
-     "sharedCapacity": false,
-     "scored": false
-    },
-    {
-     "name": "Gemini 4 Argon",
-     "family": "google",
-     "index": null,
-     "swe": null,
-     "terminal": null,
-     "outputPrice": 20.0,
-     "costPerSolved": null,
-     "tier": "unranked",
-     "flash": false,
-     "evidence": "D",
-     "capacity": 226.59,
-     "sharedCapacity": false,
-     "scored": false
-    },
-    {
-     "name": "Grok 4.7",
-     "family": "xai",
-     "index": null,
-     "swe": null,
-     "terminal": null,
-     "outputPrice": 6.0,
-     "costPerSolved": null,
-     "tier": "unranked",
-     "flash": false,
-     "evidence": "D",
-     "capacity": 303.03,
-     "sharedCapacity": false,
-     "scored": false
     },
     {
      "name": "LongCat 2.5",
@@ -5865,24 +11366,26 @@ window.WIZARD_DATA = {
      "outputPrice": 1.2,
      "costPerSolved": null,
      "tier": "unranked",
+     "scores": {
+      "coding": null,
+      "reasoning": null,
+      "math": null,
+      "knowledge": null,
+      "agentic": null,
+      "overall": null
+     },
+     "z": {},
+     "tiers": {
+      "coding": "unranked",
+      "reasoning": "unranked",
+      "math": "unranked",
+      "knowledge": "unranked",
+      "agentic": "unranked",
+      "overall": "unranked"
+     },
      "flash": false,
      "evidence": "D",
      "capacity": 14265.34,
-     "sharedCapacity": false,
-     "scored": false
-    },
-    {
-     "name": "MiniMax M4",
-     "family": "minimax",
-     "index": null,
-     "swe": null,
-     "terminal": null,
-     "outputPrice": 3.1,
-     "costPerSolved": null,
-     "tier": "unranked",
-     "flash": false,
-     "evidence": "D",
-     "capacity": 1167.32,
      "sharedCapacity": false,
      "scored": false
     },
@@ -5895,6 +11398,28 @@ window.WIZARD_DATA = {
      "outputPrice": 0.19999999999999998,
      "costPerSolved": null,
      "tier": "unranked",
+     "scores": {
+      "coding": null,
+      "reasoning": 52.3,
+      "math": 47.5,
+      "knowledge": 56.0,
+      "agentic": 40.2,
+      "overall": 49.1
+     },
+     "z": {
+      "reasoning": 0.15012558895918954,
+      "math": -0.16988786778486586,
+      "knowledge": 0.398952223345622,
+      "agentic": -0.6562959872832759
+     },
+     "tiers": {
+      "coding": "unranked",
+      "reasoning": "capable",
+      "math": "capable",
+      "knowledge": "strong",
+      "agentic": "budget",
+      "overall": "capable"
+     },
      "flash": false,
      "evidence": "D",
      "capacity": 49916.81,
@@ -5910,6 +11435,27 @@ window.WIZARD_DATA = {
      "outputPrice": 0.19999999999999998,
      "costPerSolved": null,
      "tier": "unranked",
+     "scores": {
+      "coding": null,
+      "reasoning": 54.3,
+      "math": 51.9,
+      "knowledge": null,
+      "agentic": 41.0,
+      "overall": 49.2
+     },
+     "z": {
+      "reasoning": 0.28755694760578776,
+      "math": 0.12708291179499842,
+      "agentic": -0.5991517866242961
+     },
+     "tiers": {
+      "coding": "unranked",
+      "reasoning": "strong",
+      "math": "capable",
+      "knowledge": "unranked",
+      "agentic": "budget",
+      "overall": "capable"
+     },
      "flash": false,
      "evidence": "D",
      "capacity": 49916.81,
@@ -5925,24 +11471,26 @@ window.WIZARD_DATA = {
      "outputPrice": 0.47,
      "costPerSolved": null,
      "tier": "unranked",
+     "scores": {
+      "coding": null,
+      "reasoning": null,
+      "math": null,
+      "knowledge": null,
+      "agentic": null,
+      "overall": null
+     },
+     "z": {},
+     "tiers": {
+      "coding": "unranked",
+      "reasoning": "unranked",
+      "math": "unranked",
+      "knowledge": "unranked",
+      "agentic": "unranked",
+      "overall": "unranked"
+     },
      "flash": false,
      "evidence": "B",
      "capacity": 11380.88,
-     "sharedCapacity": false,
-     "scored": false
-    },
-    {
-     "name": "Qwen4 Max",
-     "family": "qwen",
-     "index": null,
-     "swe": null,
-     "terminal": null,
-     "outputPrice": 4.2749999999999995,
-     "costPerSolved": null,
-     "tier": "unranked",
-     "flash": false,
-     "evidence": "D",
-     "capacity": 687.29,
      "sharedCapacity": false,
      "scored": false
     },
@@ -5955,12 +11503,35 @@ window.WIZARD_DATA = {
      "outputPrice": 2.7,
      "costPerSolved": null,
      "tier": "unranked",
+     "scores": {
+      "coding": null,
+      "reasoning": null,
+      "math": null,
+      "knowledge": null,
+      "agentic": null,
+      "overall": null
+     },
+     "z": {},
+     "tiers": {
+      "coding": "unranked",
+      "reasoning": "unranked",
+      "math": "unranked",
+      "knowledge": "unranked",
+      "agentic": "unranked",
+      "overall": "unranked"
+     },
      "flash": false,
      "evidence": "D",
      "capacity": 3571.43,
      "sharedCapacity": false,
      "scored": false
     }
+   ],
+   "freeModels": [
+    "Beam Contributor",
+    "Iceman Contributor Free",
+    "Muse Ember 1.1 Free",
+    "SubQ Savant 1.4 Free"
    ],
    "planCapacity": 93984.96,
    "capacityBasis": "benchmark estimate",
@@ -5969,13 +11540,14 @@ window.WIZARD_DATA = {
    "capacityModel": "Hy4 flash",
    "requestsPerDollar": 9398.496000000001,
    "free": false,
-   "strength": 75.1,
-   "strengthModel": "Kimi K3.1 Pro",
+   "hasFreeModels": true,
+   "strength": 74.5,
+   "strengthModel": "Gemini 4 Argon",
    "tier": "frontier",
-   "tierModel": "Kimi K3.1 Pro",
+   "tierModel": "Gemini 4 Argon",
    "hasFlash": true,
    "flashModel": "DeepSeek V4.1 Flash 1214",
-   "flashIndex": 63.0,
+   "flashIndex": 71.0,
    "families": [
     "claude",
     "deepseek",
@@ -5992,7 +11564,7 @@ window.WIZARD_DATA = {
     "stepfun",
     "xai"
    ],
-   "scoredModels": 17,
+   "scoredModels": 22,
    "hasLineup": true
   },
   {
@@ -6006,24 +11578,105 @@ window.WIZARD_DATA = {
    "source": "https://openrouter.ai/docs/limits",
    "concurrency": null,
    "usageValue": null,
-   "models": [],
+   "models": [
+    {
+     "name": "GLM-5.3",
+     "family": "glm",
+     "index": 65.7,
+     "swe": 95.4,
+     "terminal": 41.2,
+     "outputPrice": 1.4,
+     "costPerSolved": 0.36,
+     "tier": "frontier",
+     "scores": {
+      "coding": 65.7,
+      "reasoning": 50.6,
+      "math": 47.0,
+      "knowledge": 48.8,
+      "agentic": 50.1,
+      "overall": 50.6
+     },
+     "z": {
+      "coding": 0.45051855466684665,
+      "reasoning": 0.037861899743713914,
+      "math": -0.1988885588825331,
+      "knowledge": -0.08256693414310605,
+      "agentic": 0.005527267964504337
+     },
+     "tiers": {
+      "coding": "frontier",
+      "reasoning": "capable",
+      "math": "capable",
+      "knowledge": "capable",
+      "agentic": "capable",
+      "overall": "capable"
+     },
+     "flash": false,
+     "evidence": "A",
+     "capacity": 1100.0,
+     "sharedCapacity": true,
+     "scored": true
+    },
+    {
+     "name": "Gemma 4 31B",
+     "family": "google",
+     "index": 21.9,
+     "swe": null,
+     "terminal": null,
+     "outputPrice": 0.4,
+     "costPerSolved": null,
+     "tier": "budget",
+     "scores": {
+      "coding": 21.9,
+      "reasoning": 45.1,
+      "math": 43.6,
+      "knowledge": 42.5,
+      "agentic": null,
+      "overall": 36.9
+     },
+     "z": {
+      "coding": -2.6403432853475786,
+      "reasoning": -0.32369195686076296,
+      "math": -0.42764035755863006,
+      "knowledge": -0.5024843369287434
+     },
+     "tiers": {
+      "coding": "budget",
+      "reasoning": "budget",
+      "math": "budget",
+      "knowledge": "budget",
+      "agentic": "unranked",
+      "overall": "budget"
+     },
+     "flash": false,
+     "evidence": "A",
+     "capacity": 1100.0,
+     "sharedCapacity": true,
+     "scored": true
+    }
+   ],
+   "freeModels": [],
    "planCapacity": 1100.0,
    "capacityBasis": "published quota",
    "lineupPartial": true,
    "capacity": 1100.0,
-   "capacityModel": null,
+   "capacityModel": "GLM-5.3",
    "requestsPerDollar": null,
    "free": true,
-   "strength": null,
-   "strengthModel": null,
-   "tier": "unranked",
-   "tierModel": null,
+   "hasFreeModels": false,
+   "strength": 65.7,
+   "strengthModel": "GLM-5.3",
+   "tier": "frontier",
+   "tierModel": "GLM-5.3",
    "hasFlash": false,
    "flashModel": null,
    "flashIndex": null,
-   "families": [],
-   "scoredModels": 0,
-   "hasLineup": false
+   "families": [
+    "glm",
+    "google"
+   ],
+   "scoredModels": 2,
+   "hasLineup": true
   },
   {
    "name": "OpenRouter Free ($10+ credits)",
@@ -6036,24 +11689,105 @@ window.WIZARD_DATA = {
    "source": "https://openrouter.ai/docs/limits",
    "concurrency": null,
    "usageValue": null,
-   "models": [],
+   "models": [
+    {
+     "name": "GLM-5.3",
+     "family": "glm",
+     "index": 65.7,
+     "swe": 95.4,
+     "terminal": 41.2,
+     "outputPrice": 1.4,
+     "costPerSolved": 0.36,
+     "tier": "frontier",
+     "scores": {
+      "coding": 65.7,
+      "reasoning": 50.6,
+      "math": 47.0,
+      "knowledge": 48.8,
+      "agentic": 50.1,
+      "overall": 50.6
+     },
+     "z": {
+      "coding": 0.45051855466684665,
+      "reasoning": 0.037861899743713914,
+      "math": -0.1988885588825331,
+      "knowledge": -0.08256693414310605,
+      "agentic": 0.005527267964504337
+     },
+     "tiers": {
+      "coding": "frontier",
+      "reasoning": "capable",
+      "math": "capable",
+      "knowledge": "capable",
+      "agentic": "capable",
+      "overall": "capable"
+     },
+     "flash": false,
+     "evidence": "A",
+     "capacity": 22000.0,
+     "sharedCapacity": true,
+     "scored": true
+    },
+    {
+     "name": "Gemma 4 31B",
+     "family": "google",
+     "index": 21.9,
+     "swe": null,
+     "terminal": null,
+     "outputPrice": 0.4,
+     "costPerSolved": null,
+     "tier": "budget",
+     "scores": {
+      "coding": 21.9,
+      "reasoning": 45.1,
+      "math": 43.6,
+      "knowledge": 42.5,
+      "agentic": null,
+      "overall": 36.9
+     },
+     "z": {
+      "coding": -2.6403432853475786,
+      "reasoning": -0.32369195686076296,
+      "math": -0.42764035755863006,
+      "knowledge": -0.5024843369287434
+     },
+     "tiers": {
+      "coding": "budget",
+      "reasoning": "budget",
+      "math": "budget",
+      "knowledge": "budget",
+      "agentic": "unranked",
+      "overall": "budget"
+     },
+     "flash": false,
+     "evidence": "A",
+     "capacity": 22000.0,
+     "sharedCapacity": true,
+     "scored": true
+    }
+   ],
+   "freeModels": [],
    "planCapacity": 22000.0,
    "capacityBasis": "published quota",
    "lineupPartial": true,
    "capacity": 22000.0,
-   "capacityModel": null,
+   "capacityModel": "GLM-5.3",
    "requestsPerDollar": null,
    "free": true,
-   "strength": null,
-   "strengthModel": null,
-   "tier": "unranked",
-   "tierModel": null,
+   "hasFreeModels": false,
+   "strength": 65.7,
+   "strengthModel": "GLM-5.3",
+   "tier": "frontier",
+   "tierModel": "GLM-5.3",
    "hasFlash": false,
    "flashModel": null,
    "flashIndex": null,
-   "families": [],
-   "scoredModels": 0,
-   "hasLineup": false
+   "families": [
+    "glm",
+    "google"
+   ],
+   "scoredModels": 2,
+   "hasLineup": true
   },
   {
    "name": "Regolo Boost",
@@ -6072,10 +11806,33 @@ window.WIZARD_DATA = {
      "family": "glm",
      "index": 65.7,
      "swe": 95.4,
-     "terminal": null,
+     "terminal": 41.2,
      "outputPrice": 1.4,
      "costPerSolved": 0.36,
      "tier": "frontier",
+     "scores": {
+      "coding": 65.7,
+      "reasoning": 50.6,
+      "math": 47.0,
+      "knowledge": 48.8,
+      "agentic": 50.1,
+      "overall": 50.6
+     },
+     "z": {
+      "coding": 0.45051855466684665,
+      "reasoning": 0.037861899743713914,
+      "math": -0.1988885588825331,
+      "knowledge": -0.08256693414310605,
+      "agentic": 0.005527267964504337
+     },
+     "tiers": {
+      "coding": "frontier",
+      "reasoning": "capable",
+      "math": "capable",
+      "knowledge": "capable",
+      "agentic": "capable",
+      "overall": "capable"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": 3606.56,
@@ -6085,12 +11842,35 @@ window.WIZARD_DATA = {
     {
      "name": "Qwen3.8-27B",
      "family": "qwen",
-     "index": 72.2,
+     "index": 73.9,
      "swe": 86.0,
      "terminal": null,
      "outputPrice": 1.96,
      "costPerSolved": 1.26,
      "tier": "strong",
+     "scores": {
+      "coding": 73.9,
+      "reasoning": 42.5,
+      "math": 43.7,
+      "knowledge": 37.4,
+      "agentic": 41.0,
+      "overall": 46.3
+     },
+     "z": {
+      "coding": 1.0291730543955748,
+      "reasoning": -0.5003492603853991,
+      "math": -0.4220028688554114,
+      "knowledge": -0.8379766580192688,
+      "agentic": -0.6017492502906133
+     },
+     "tiers": {
+      "coding": "strong",
+      "reasoning": "budget",
+      "math": "budget",
+      "knowledge": "budget",
+      "agentic": "budget",
+      "overall": "capable"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": 9016.39,
@@ -6100,12 +11880,35 @@ window.WIZARD_DATA = {
     {
      "name": "GLM-5.2",
      "family": "glm",
-     "index": 59.7,
+     "index": 59.8,
      "swe": 82.8,
      "terminal": null,
      "outputPrice": 5.800000000000001,
      "costPerSolved": 0.86,
      "tier": "capable",
+     "scores": {
+      "coding": 59.8,
+      "reasoning": 42.9,
+      "math": 43.1,
+      "knowledge": 46.9,
+      "agentic": 42.4,
+      "overall": 45.6
+     },
+     "z": {
+      "coding": 0.03416958534983469,
+      "reasoning": -0.4753194567196611,
+      "math": -0.4603737372633346,
+      "knowledge": -0.20911599110032775,
+      "agentic": -0.507351782695317
+     },
+     "tiers": {
+      "coding": "capable",
+      "reasoning": "budget",
+      "math": "budget",
+      "knowledge": "capable",
+      "agentic": "budget",
+      "overall": "budget"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": 3606.56,
@@ -6121,6 +11924,29 @@ window.WIZARD_DATA = {
      "outputPrice": 0.48,
      "costPerSolved": null,
      "tier": "capable",
+     "scores": {
+      "coding": 50.3,
+      "reasoning": 52.4,
+      "math": 48.0,
+      "knowledge": 49.0,
+      "agentic": 38.5,
+      "overall": 46.1
+     },
+     "z": {
+      "coding": -0.636222822872472,
+      "reasoning": 0.15910591716426395,
+      "math": -0.13067471284860652,
+      "knowledge": -0.06971926205304606,
+      "agentic": -0.7637913080252278
+     },
+     "tiers": {
+      "coding": "capable",
+      "reasoning": "capable",
+      "math": "capable",
+      "knowledge": "capable",
+      "agentic": "budget",
+      "overall": "capable"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": 6010.93,
@@ -6136,6 +11962,28 @@ window.WIZARD_DATA = {
      "outputPrice": 0.4,
      "costPerSolved": null,
      "tier": "budget",
+     "scores": {
+      "coding": 21.9,
+      "reasoning": 45.1,
+      "math": 43.6,
+      "knowledge": 42.5,
+      "agentic": null,
+      "overall": 36.9
+     },
+     "z": {
+      "coding": -2.6403432853475786,
+      "reasoning": -0.32369195686076296,
+      "math": -0.42764035755863006,
+      "knowledge": -0.5024843369287434
+     },
+     "tiers": {
+      "coding": "budget",
+      "reasoning": "budget",
+      "math": "budget",
+      "knowledge": "budget",
+      "agentic": "unranked",
+      "overall": "budget"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": 18032.79,
@@ -6151,6 +11999,28 @@ window.WIZARD_DATA = {
      "outputPrice": 0.36,
      "costPerSolved": 0.55,
      "tier": "budget",
+     "scores": {
+      "coding": null,
+      "reasoning": 28.0,
+      "math": 50.7,
+      "knowledge": 42.5,
+      "agentic": 14.9,
+      "overall": 35.7
+     },
+     "z": {
+      "reasoning": -1.46554241367008,
+      "math": 0.04563065636610858,
+      "knowledge": -0.5024843369287434,
+      "agentic": -2.3429189113725726
+     },
+     "tiers": {
+      "coding": "budget",
+      "reasoning": "budget",
+      "math": "capable",
+      "knowledge": "budget",
+      "agentic": "budget",
+      "overall": "budget"
+     },
      "flash": false,
      "evidence": "B",
      "capacity": 18032.79,
@@ -6166,6 +12036,23 @@ window.WIZARD_DATA = {
      "outputPrice": null,
      "costPerSolved": null,
      "tier": "unranked",
+     "scores": {
+      "coding": null,
+      "reasoning": null,
+      "math": null,
+      "knowledge": null,
+      "agentic": null,
+      "overall": null
+     },
+     "z": {},
+     "tiers": {
+      "coding": "unranked",
+      "reasoning": "unranked",
+      "math": "unranked",
+      "knowledge": "unranked",
+      "agentic": "unranked",
+      "overall": "unranked"
+     },
      "flash": false,
      "evidence": "D",
      "capacity": 9016.39,
@@ -6181,6 +12068,23 @@ window.WIZARD_DATA = {
      "outputPrice": null,
      "costPerSolved": null,
      "tier": "unranked",
+     "scores": {
+      "coding": null,
+      "reasoning": null,
+      "math": null,
+      "knowledge": null,
+      "agentic": null,
+      "overall": null
+     },
+     "z": {},
+     "tiers": {
+      "coding": "unranked",
+      "reasoning": "unranked",
+      "math": "unranked",
+      "knowledge": "unranked",
+      "agentic": "unranked",
+      "overall": "unranked"
+     },
      "flash": false,
      "evidence": "D",
      "capacity": 36065.57,
@@ -6196,6 +12100,27 @@ window.WIZARD_DATA = {
      "outputPrice": 0.13,
      "costPerSolved": null,
      "tier": "unranked",
+     "scores": {
+      "coding": null,
+      "reasoning": 27.3,
+      "math": 33.3,
+      "knowledge": 21.2,
+      "agentic": null,
+      "overall": 30.3
+     },
+     "z": {
+      "reasoning": -1.5165050919234244,
+      "math": -1.1102427814885412,
+      "knowledge": -1.9184685677066677
+     },
+     "tiers": {
+      "coding": "unranked",
+      "reasoning": "budget",
+      "math": "budget",
+      "knowledge": "budget",
+      "agentic": "unranked",
+      "overall": "budget"
+     },
      "flash": false,
      "evidence": "D",
      "capacity": 36065.57,
@@ -6211,6 +12136,25 @@ window.WIZARD_DATA = {
      "outputPrice": null,
      "costPerSolved": null,
      "tier": "unranked",
+     "scores": {
+      "coding": null,
+      "reasoning": 31.3,
+      "math": null,
+      "knowledge": null,
+      "agentic": null,
+      "overall": 36.8
+     },
+     "z": {
+      "reasoning": -1.2491143786431569
+     },
+     "tiers": {
+      "coding": "unranked",
+      "reasoning": "budget",
+      "math": "unranked",
+      "knowledge": "unranked",
+      "agentic": "unranked",
+      "overall": "budget"
+     },
      "flash": false,
      "evidence": "D",
      "capacity": 18032.79,
@@ -6226,6 +12170,25 @@ window.WIZARD_DATA = {
      "outputPrice": 2.08,
      "costPerSolved": null,
      "tier": "unranked",
+     "scores": {
+      "coding": null,
+      "reasoning": 41.8,
+      "math": null,
+      "knowledge": null,
+      "agentic": null,
+      "overall": 44.2
+     },
+     "z": {
+      "reasoning": -0.5480666456859901
+     },
+     "tiers": {
+      "coding": "unranked",
+      "reasoning": "budget",
+      "math": "unranked",
+      "knowledge": "unranked",
+      "agentic": "unranked",
+      "overall": "budget"
+     },
      "flash": false,
      "evidence": "D",
      "capacity": 6010.93,
@@ -6241,6 +12204,27 @@ window.WIZARD_DATA = {
      "outputPrice": 0.125,
      "costPerSolved": null,
      "tier": "unranked",
+     "scores": {
+      "coding": null,
+      "reasoning": 33.0,
+      "math": 29.7,
+      "knowledge": 44.7,
+      "agentic": null,
+      "overall": 37.7
+     },
+     "z": {
+      "reasoning": -1.1360170456854568,
+      "math": -1.3529458655525097,
+      "knowledge": -0.3504323389928588
+     },
+     "tiers": {
+      "coding": "unranked",
+      "reasoning": "budget",
+      "math": "budget",
+      "knowledge": "budget",
+      "agentic": "unranked",
+      "overall": "budget"
+     },
      "flash": false,
      "evidence": "D",
      "capacity": 36065.57,
@@ -6248,6 +12232,7 @@ window.WIZARD_DATA = {
      "scored": false
     }
    ],
+   "freeModels": [],
    "planCapacity": 36065.57,
    "capacityBasis": "benchmark estimate",
    "lineupPartial": false,
@@ -6255,6 +12240,7 @@ window.WIZARD_DATA = {
    "capacityModel": "Brick v1 Beta",
    "requestsPerDollar": 368.0160204081633,
    "free": false,
+   "hasFreeModels": false,
    "strength": 65.7,
    "strengthModel": "GLM-5.3",
    "tier": "frontier",
@@ -6292,10 +12278,33 @@ window.WIZARD_DATA = {
      "family": "glm",
      "index": 65.7,
      "swe": 95.4,
-     "terminal": null,
+     "terminal": 41.2,
      "outputPrice": 1.4,
      "costPerSolved": 0.36,
      "tier": "frontier",
+     "scores": {
+      "coding": 65.7,
+      "reasoning": 50.6,
+      "math": 47.0,
+      "knowledge": 48.8,
+      "agentic": 50.1,
+      "overall": 50.6
+     },
+     "z": {
+      "coding": 0.45051855466684665,
+      "reasoning": 0.037861899743713914,
+      "math": -0.1988885588825331,
+      "knowledge": -0.08256693414310605,
+      "agentic": 0.005527267964504337
+     },
+     "tiers": {
+      "coding": "frontier",
+      "reasoning": "capable",
+      "math": "capable",
+      "knowledge": "capable",
+      "agentic": "capable",
+      "overall": "capable"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": 1442.62,
@@ -6305,12 +12314,35 @@ window.WIZARD_DATA = {
     {
      "name": "Qwen3.8-27B",
      "family": "qwen",
-     "index": 72.2,
+     "index": 73.9,
      "swe": 86.0,
      "terminal": null,
      "outputPrice": 1.96,
      "costPerSolved": 1.26,
      "tier": "strong",
+     "scores": {
+      "coding": 73.9,
+      "reasoning": 42.5,
+      "math": 43.7,
+      "knowledge": 37.4,
+      "agentic": 41.0,
+      "overall": 46.3
+     },
+     "z": {
+      "coding": 1.0291730543955748,
+      "reasoning": -0.5003492603853991,
+      "math": -0.4220028688554114,
+      "knowledge": -0.8379766580192688,
+      "agentic": -0.6017492502906133
+     },
+     "tiers": {
+      "coding": "strong",
+      "reasoning": "budget",
+      "math": "budget",
+      "knowledge": "budget",
+      "agentic": "budget",
+      "overall": "capable"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": 3606.56,
@@ -6320,12 +12352,35 @@ window.WIZARD_DATA = {
     {
      "name": "GLM-5.2",
      "family": "glm",
-     "index": 59.7,
+     "index": 59.8,
      "swe": 82.8,
      "terminal": null,
      "outputPrice": 5.800000000000001,
      "costPerSolved": 0.86,
      "tier": "capable",
+     "scores": {
+      "coding": 59.8,
+      "reasoning": 42.9,
+      "math": 43.1,
+      "knowledge": 46.9,
+      "agentic": 42.4,
+      "overall": 45.6
+     },
+     "z": {
+      "coding": 0.03416958534983469,
+      "reasoning": -0.4753194567196611,
+      "math": -0.4603737372633346,
+      "knowledge": -0.20911599110032775,
+      "agentic": -0.507351782695317
+     },
+     "tiers": {
+      "coding": "capable",
+      "reasoning": "budget",
+      "math": "budget",
+      "knowledge": "capable",
+      "agentic": "budget",
+      "overall": "budget"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": 1442.62,
@@ -6341,6 +12396,29 @@ window.WIZARD_DATA = {
      "outputPrice": 0.48,
      "costPerSolved": null,
      "tier": "capable",
+     "scores": {
+      "coding": 50.3,
+      "reasoning": 52.4,
+      "math": 48.0,
+      "knowledge": 49.0,
+      "agentic": 38.5,
+      "overall": 46.1
+     },
+     "z": {
+      "coding": -0.636222822872472,
+      "reasoning": 0.15910591716426395,
+      "math": -0.13067471284860652,
+      "knowledge": -0.06971926205304606,
+      "agentic": -0.7637913080252278
+     },
+     "tiers": {
+      "coding": "capable",
+      "reasoning": "capable",
+      "math": "capable",
+      "knowledge": "capable",
+      "agentic": "budget",
+      "overall": "capable"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": 2404.37,
@@ -6356,6 +12434,28 @@ window.WIZARD_DATA = {
      "outputPrice": 0.4,
      "costPerSolved": null,
      "tier": "budget",
+     "scores": {
+      "coding": 21.9,
+      "reasoning": 45.1,
+      "math": 43.6,
+      "knowledge": 42.5,
+      "agentic": null,
+      "overall": 36.9
+     },
+     "z": {
+      "coding": -2.6403432853475786,
+      "reasoning": -0.32369195686076296,
+      "math": -0.42764035755863006,
+      "knowledge": -0.5024843369287434
+     },
+     "tiers": {
+      "coding": "budget",
+      "reasoning": "budget",
+      "math": "budget",
+      "knowledge": "budget",
+      "agentic": "unranked",
+      "overall": "budget"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": 7213.11,
@@ -6371,6 +12471,28 @@ window.WIZARD_DATA = {
      "outputPrice": 0.36,
      "costPerSolved": 0.55,
      "tier": "budget",
+     "scores": {
+      "coding": null,
+      "reasoning": 28.0,
+      "math": 50.7,
+      "knowledge": 42.5,
+      "agentic": 14.9,
+      "overall": 35.7
+     },
+     "z": {
+      "reasoning": -1.46554241367008,
+      "math": 0.04563065636610858,
+      "knowledge": -0.5024843369287434,
+      "agentic": -2.3429189113725726
+     },
+     "tiers": {
+      "coding": "budget",
+      "reasoning": "budget",
+      "math": "capable",
+      "knowledge": "budget",
+      "agentic": "budget",
+      "overall": "budget"
+     },
      "flash": false,
      "evidence": "B",
      "capacity": 7213.11,
@@ -6386,6 +12508,23 @@ window.WIZARD_DATA = {
      "outputPrice": null,
      "costPerSolved": null,
      "tier": "unranked",
+     "scores": {
+      "coding": null,
+      "reasoning": null,
+      "math": null,
+      "knowledge": null,
+      "agentic": null,
+      "overall": null
+     },
+     "z": {},
+     "tiers": {
+      "coding": "unranked",
+      "reasoning": "unranked",
+      "math": "unranked",
+      "knowledge": "unranked",
+      "agentic": "unranked",
+      "overall": "unranked"
+     },
      "flash": false,
      "evidence": "D",
      "capacity": 3606.56,
@@ -6401,6 +12540,23 @@ window.WIZARD_DATA = {
      "outputPrice": null,
      "costPerSolved": null,
      "tier": "unranked",
+     "scores": {
+      "coding": null,
+      "reasoning": null,
+      "math": null,
+      "knowledge": null,
+      "agentic": null,
+      "overall": null
+     },
+     "z": {},
+     "tiers": {
+      "coding": "unranked",
+      "reasoning": "unranked",
+      "math": "unranked",
+      "knowledge": "unranked",
+      "agentic": "unranked",
+      "overall": "unranked"
+     },
      "flash": false,
      "evidence": "D",
      "capacity": 14426.23,
@@ -6416,6 +12572,27 @@ window.WIZARD_DATA = {
      "outputPrice": 0.13,
      "costPerSolved": null,
      "tier": "unranked",
+     "scores": {
+      "coding": null,
+      "reasoning": 27.3,
+      "math": 33.3,
+      "knowledge": 21.2,
+      "agentic": null,
+      "overall": 30.3
+     },
+     "z": {
+      "reasoning": -1.5165050919234244,
+      "math": -1.1102427814885412,
+      "knowledge": -1.9184685677066677
+     },
+     "tiers": {
+      "coding": "unranked",
+      "reasoning": "budget",
+      "math": "budget",
+      "knowledge": "budget",
+      "agentic": "unranked",
+      "overall": "budget"
+     },
      "flash": false,
      "evidence": "D",
      "capacity": 14426.23,
@@ -6431,6 +12608,25 @@ window.WIZARD_DATA = {
      "outputPrice": null,
      "costPerSolved": null,
      "tier": "unranked",
+     "scores": {
+      "coding": null,
+      "reasoning": 31.3,
+      "math": null,
+      "knowledge": null,
+      "agentic": null,
+      "overall": 36.8
+     },
+     "z": {
+      "reasoning": -1.2491143786431569
+     },
+     "tiers": {
+      "coding": "unranked",
+      "reasoning": "budget",
+      "math": "unranked",
+      "knowledge": "unranked",
+      "agentic": "unranked",
+      "overall": "budget"
+     },
      "flash": false,
      "evidence": "D",
      "capacity": 7213.11,
@@ -6446,6 +12642,25 @@ window.WIZARD_DATA = {
      "outputPrice": 2.08,
      "costPerSolved": null,
      "tier": "unranked",
+     "scores": {
+      "coding": null,
+      "reasoning": 41.8,
+      "math": null,
+      "knowledge": null,
+      "agentic": null,
+      "overall": 44.2
+     },
+     "z": {
+      "reasoning": -0.5480666456859901
+     },
+     "tiers": {
+      "coding": "unranked",
+      "reasoning": "budget",
+      "math": "unranked",
+      "knowledge": "unranked",
+      "agentic": "unranked",
+      "overall": "budget"
+     },
      "flash": false,
      "evidence": "D",
      "capacity": 2404.37,
@@ -6461,6 +12676,27 @@ window.WIZARD_DATA = {
      "outputPrice": 0.125,
      "costPerSolved": null,
      "tier": "unranked",
+     "scores": {
+      "coding": null,
+      "reasoning": 33.0,
+      "math": 29.7,
+      "knowledge": 44.7,
+      "agentic": null,
+      "overall": 37.7
+     },
+     "z": {
+      "reasoning": -1.1360170456854568,
+      "math": -1.3529458655525097,
+      "knowledge": -0.3504323389928588
+     },
+     "tiers": {
+      "coding": "unranked",
+      "reasoning": "budget",
+      "math": "budget",
+      "knowledge": "budget",
+      "agentic": "unranked",
+      "overall": "budget"
+     },
      "flash": false,
      "evidence": "D",
      "capacity": 14426.23,
@@ -6468,6 +12704,7 @@ window.WIZARD_DATA = {
      "scored": false
     }
    ],
+   "freeModels": [],
    "planCapacity": 14426.23,
    "capacityBasis": "benchmark estimate",
    "lineupPartial": false,
@@ -6475,6 +12712,7 @@ window.WIZARD_DATA = {
    "capacityModel": "Brick v1 Beta",
    "requestsPerDollar": 335.49372093023254,
    "free": false,
+   "hasFreeModels": false,
    "strength": 65.7,
    "strengthModel": "GLM-5.3",
    "tier": "frontier",
@@ -6512,10 +12750,33 @@ window.WIZARD_DATA = {
      "family": "glm",
      "index": 65.7,
      "swe": 95.4,
-     "terminal": null,
+     "terminal": 41.2,
      "outputPrice": 1.4,
      "costPerSolved": 0.36,
      "tier": "frontier",
+     "scores": {
+      "coding": 65.7,
+      "reasoning": 50.6,
+      "math": 47.0,
+      "knowledge": 48.8,
+      "agentic": 50.1,
+      "overall": 50.6
+     },
+     "z": {
+      "coding": 0.45051855466684665,
+      "reasoning": 0.037861899743713914,
+      "math": -0.1988885588825331,
+      "knowledge": -0.08256693414310605,
+      "agentic": 0.005527267964504337
+     },
+     "tiers": {
+      "coding": "frontier",
+      "reasoning": "capable",
+      "math": "capable",
+      "knowledge": "capable",
+      "agentic": "capable",
+      "overall": "capable"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": 7213.11,
@@ -6525,12 +12786,35 @@ window.WIZARD_DATA = {
     {
      "name": "Qwen3.8-27B",
      "family": "qwen",
-     "index": 72.2,
+     "index": 73.9,
      "swe": 86.0,
      "terminal": null,
      "outputPrice": 1.96,
      "costPerSolved": 1.26,
      "tier": "strong",
+     "scores": {
+      "coding": 73.9,
+      "reasoning": 42.5,
+      "math": 43.7,
+      "knowledge": 37.4,
+      "agentic": 41.0,
+      "overall": 46.3
+     },
+     "z": {
+      "coding": 1.0291730543955748,
+      "reasoning": -0.5003492603853991,
+      "math": -0.4220028688554114,
+      "knowledge": -0.8379766580192688,
+      "agentic": -0.6017492502906133
+     },
+     "tiers": {
+      "coding": "strong",
+      "reasoning": "budget",
+      "math": "budget",
+      "knowledge": "budget",
+      "agentic": "budget",
+      "overall": "capable"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": 18032.79,
@@ -6540,12 +12824,35 @@ window.WIZARD_DATA = {
     {
      "name": "GLM-5.2",
      "family": "glm",
-     "index": 59.7,
+     "index": 59.8,
      "swe": 82.8,
      "terminal": null,
      "outputPrice": 5.800000000000001,
      "costPerSolved": 0.86,
      "tier": "capable",
+     "scores": {
+      "coding": 59.8,
+      "reasoning": 42.9,
+      "math": 43.1,
+      "knowledge": 46.9,
+      "agentic": 42.4,
+      "overall": 45.6
+     },
+     "z": {
+      "coding": 0.03416958534983469,
+      "reasoning": -0.4753194567196611,
+      "math": -0.4603737372633346,
+      "knowledge": -0.20911599110032775,
+      "agentic": -0.507351782695317
+     },
+     "tiers": {
+      "coding": "capable",
+      "reasoning": "budget",
+      "math": "budget",
+      "knowledge": "capable",
+      "agentic": "budget",
+      "overall": "budget"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": 7213.11,
@@ -6561,6 +12868,29 @@ window.WIZARD_DATA = {
      "outputPrice": 0.48,
      "costPerSolved": null,
      "tier": "capable",
+     "scores": {
+      "coding": 50.3,
+      "reasoning": 52.4,
+      "math": 48.0,
+      "knowledge": 49.0,
+      "agentic": 38.5,
+      "overall": 46.1
+     },
+     "z": {
+      "coding": -0.636222822872472,
+      "reasoning": 0.15910591716426395,
+      "math": -0.13067471284860652,
+      "knowledge": -0.06971926205304606,
+      "agentic": -0.7637913080252278
+     },
+     "tiers": {
+      "coding": "capable",
+      "reasoning": "capable",
+      "math": "capable",
+      "knowledge": "capable",
+      "agentic": "budget",
+      "overall": "capable"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": 12021.86,
@@ -6576,6 +12906,28 @@ window.WIZARD_DATA = {
      "outputPrice": 0.4,
      "costPerSolved": null,
      "tier": "budget",
+     "scores": {
+      "coding": 21.9,
+      "reasoning": 45.1,
+      "math": 43.6,
+      "knowledge": 42.5,
+      "agentic": null,
+      "overall": 36.9
+     },
+     "z": {
+      "coding": -2.6403432853475786,
+      "reasoning": -0.32369195686076296,
+      "math": -0.42764035755863006,
+      "knowledge": -0.5024843369287434
+     },
+     "tiers": {
+      "coding": "budget",
+      "reasoning": "budget",
+      "math": "budget",
+      "knowledge": "budget",
+      "agentic": "unranked",
+      "overall": "budget"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": 36065.57,
@@ -6591,6 +12943,28 @@ window.WIZARD_DATA = {
      "outputPrice": 0.36,
      "costPerSolved": 0.55,
      "tier": "budget",
+     "scores": {
+      "coding": null,
+      "reasoning": 28.0,
+      "math": 50.7,
+      "knowledge": 42.5,
+      "agentic": 14.9,
+      "overall": 35.7
+     },
+     "z": {
+      "reasoning": -1.46554241367008,
+      "math": 0.04563065636610858,
+      "knowledge": -0.5024843369287434,
+      "agentic": -2.3429189113725726
+     },
+     "tiers": {
+      "coding": "budget",
+      "reasoning": "budget",
+      "math": "capable",
+      "knowledge": "budget",
+      "agentic": "budget",
+      "overall": "budget"
+     },
      "flash": false,
      "evidence": "B",
      "capacity": 36065.57,
@@ -6606,6 +12980,23 @@ window.WIZARD_DATA = {
      "outputPrice": null,
      "costPerSolved": null,
      "tier": "unranked",
+     "scores": {
+      "coding": null,
+      "reasoning": null,
+      "math": null,
+      "knowledge": null,
+      "agentic": null,
+      "overall": null
+     },
+     "z": {},
+     "tiers": {
+      "coding": "unranked",
+      "reasoning": "unranked",
+      "math": "unranked",
+      "knowledge": "unranked",
+      "agentic": "unranked",
+      "overall": "unranked"
+     },
      "flash": false,
      "evidence": "D",
      "capacity": 18032.79,
@@ -6621,6 +13012,23 @@ window.WIZARD_DATA = {
      "outputPrice": null,
      "costPerSolved": null,
      "tier": "unranked",
+     "scores": {
+      "coding": null,
+      "reasoning": null,
+      "math": null,
+      "knowledge": null,
+      "agentic": null,
+      "overall": null
+     },
+     "z": {},
+     "tiers": {
+      "coding": "unranked",
+      "reasoning": "unranked",
+      "math": "unranked",
+      "knowledge": "unranked",
+      "agentic": "unranked",
+      "overall": "unranked"
+     },
      "flash": false,
      "evidence": "D",
      "capacity": 72131.15,
@@ -6636,6 +13044,27 @@ window.WIZARD_DATA = {
      "outputPrice": 0.13,
      "costPerSolved": null,
      "tier": "unranked",
+     "scores": {
+      "coding": null,
+      "reasoning": 27.3,
+      "math": 33.3,
+      "knowledge": 21.2,
+      "agentic": null,
+      "overall": 30.3
+     },
+     "z": {
+      "reasoning": -1.5165050919234244,
+      "math": -1.1102427814885412,
+      "knowledge": -1.9184685677066677
+     },
+     "tiers": {
+      "coding": "unranked",
+      "reasoning": "budget",
+      "math": "budget",
+      "knowledge": "budget",
+      "agentic": "unranked",
+      "overall": "budget"
+     },
      "flash": false,
      "evidence": "D",
      "capacity": 72131.15,
@@ -6651,6 +13080,25 @@ window.WIZARD_DATA = {
      "outputPrice": null,
      "costPerSolved": null,
      "tier": "unranked",
+     "scores": {
+      "coding": null,
+      "reasoning": 31.3,
+      "math": null,
+      "knowledge": null,
+      "agentic": null,
+      "overall": 36.8
+     },
+     "z": {
+      "reasoning": -1.2491143786431569
+     },
+     "tiers": {
+      "coding": "unranked",
+      "reasoning": "budget",
+      "math": "unranked",
+      "knowledge": "unranked",
+      "agentic": "unranked",
+      "overall": "budget"
+     },
      "flash": false,
      "evidence": "D",
      "capacity": 36065.57,
@@ -6666,6 +13114,25 @@ window.WIZARD_DATA = {
      "outputPrice": 2.08,
      "costPerSolved": null,
      "tier": "unranked",
+     "scores": {
+      "coding": null,
+      "reasoning": 41.8,
+      "math": null,
+      "knowledge": null,
+      "agentic": null,
+      "overall": 44.2
+     },
+     "z": {
+      "reasoning": -0.5480666456859901
+     },
+     "tiers": {
+      "coding": "unranked",
+      "reasoning": "budget",
+      "math": "unranked",
+      "knowledge": "unranked",
+      "agentic": "unranked",
+      "overall": "budget"
+     },
      "flash": false,
      "evidence": "D",
      "capacity": 12021.86,
@@ -6681,6 +13148,27 @@ window.WIZARD_DATA = {
      "outputPrice": 0.125,
      "costPerSolved": null,
      "tier": "unranked",
+     "scores": {
+      "coding": null,
+      "reasoning": 33.0,
+      "math": 29.7,
+      "knowledge": 44.7,
+      "agentic": null,
+      "overall": 37.7
+     },
+     "z": {
+      "reasoning": -1.1360170456854568,
+      "math": -1.3529458655525097,
+      "knowledge": -0.3504323389928588
+     },
+     "tiers": {
+      "coding": "unranked",
+      "reasoning": "budget",
+      "math": "budget",
+      "knowledge": "budget",
+      "agentic": "unranked",
+      "overall": "budget"
+     },
      "flash": false,
      "evidence": "D",
      "capacity": 72131.15,
@@ -6688,6 +13176,7 @@ window.WIZARD_DATA = {
      "scored": false
     }
    ],
+   "freeModels": [],
    "planCapacity": 72131.15,
    "capacityBasis": "benchmark estimate",
    "lineupPartial": false,
@@ -6695,6 +13184,7 @@ window.WIZARD_DATA = {
    "capacityModel": "Brick v1 Beta",
    "requestsPerDollar": 387.80188172043006,
    "free": false,
+   "hasFreeModels": false,
    "strength": 65.7,
    "strengthModel": "GLM-5.3",
    "tier": "frontier",
@@ -6732,10 +13222,33 @@ window.WIZARD_DATA = {
      "family": "glm",
      "index": 65.7,
      "swe": 95.4,
-     "terminal": null,
+     "terminal": 41.2,
      "outputPrice": 1.4,
      "costPerSolved": 0.36,
      "tier": "frontier",
+     "scores": {
+      "coding": 65.7,
+      "reasoning": 50.6,
+      "math": 47.0,
+      "knowledge": 48.8,
+      "agentic": 50.1,
+      "overall": 50.6
+     },
+     "z": {
+      "coding": 0.45051855466684665,
+      "reasoning": 0.037861899743713914,
+      "math": -0.1988885588825331,
+      "knowledge": -0.08256693414310605,
+      "agentic": 0.005527267964504337
+     },
+     "tiers": {
+      "coding": "frontier",
+      "reasoning": "capable",
+      "math": "capable",
+      "knowledge": "capable",
+      "agentic": "capable",
+      "overall": "capable"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": 14426.23,
@@ -6745,12 +13258,35 @@ window.WIZARD_DATA = {
     {
      "name": "Qwen3.8-27B",
      "family": "qwen",
-     "index": 72.2,
+     "index": 73.9,
      "swe": 86.0,
      "terminal": null,
      "outputPrice": 1.96,
      "costPerSolved": 1.26,
      "tier": "strong",
+     "scores": {
+      "coding": 73.9,
+      "reasoning": 42.5,
+      "math": 43.7,
+      "knowledge": 37.4,
+      "agentic": 41.0,
+      "overall": 46.3
+     },
+     "z": {
+      "coding": 1.0291730543955748,
+      "reasoning": -0.5003492603853991,
+      "math": -0.4220028688554114,
+      "knowledge": -0.8379766580192688,
+      "agentic": -0.6017492502906133
+     },
+     "tiers": {
+      "coding": "strong",
+      "reasoning": "budget",
+      "math": "budget",
+      "knowledge": "budget",
+      "agentic": "budget",
+      "overall": "capable"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": 36065.57,
@@ -6760,12 +13296,35 @@ window.WIZARD_DATA = {
     {
      "name": "GLM-5.2",
      "family": "glm",
-     "index": 59.7,
+     "index": 59.8,
      "swe": 82.8,
      "terminal": null,
      "outputPrice": 5.800000000000001,
      "costPerSolved": 0.86,
      "tier": "capable",
+     "scores": {
+      "coding": 59.8,
+      "reasoning": 42.9,
+      "math": 43.1,
+      "knowledge": 46.9,
+      "agentic": 42.4,
+      "overall": 45.6
+     },
+     "z": {
+      "coding": 0.03416958534983469,
+      "reasoning": -0.4753194567196611,
+      "math": -0.4603737372633346,
+      "knowledge": -0.20911599110032775,
+      "agentic": -0.507351782695317
+     },
+     "tiers": {
+      "coding": "capable",
+      "reasoning": "budget",
+      "math": "budget",
+      "knowledge": "capable",
+      "agentic": "budget",
+      "overall": "budget"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": 14426.23,
@@ -6781,6 +13340,29 @@ window.WIZARD_DATA = {
      "outputPrice": 0.48,
      "costPerSolved": null,
      "tier": "capable",
+     "scores": {
+      "coding": 50.3,
+      "reasoning": 52.4,
+      "math": 48.0,
+      "knowledge": 49.0,
+      "agentic": 38.5,
+      "overall": 46.1
+     },
+     "z": {
+      "coding": -0.636222822872472,
+      "reasoning": 0.15910591716426395,
+      "math": -0.13067471284860652,
+      "knowledge": -0.06971926205304606,
+      "agentic": -0.7637913080252278
+     },
+     "tiers": {
+      "coding": "capable",
+      "reasoning": "capable",
+      "math": "capable",
+      "knowledge": "capable",
+      "agentic": "budget",
+      "overall": "capable"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": 24043.72,
@@ -6796,6 +13378,28 @@ window.WIZARD_DATA = {
      "outputPrice": 0.4,
      "costPerSolved": null,
      "tier": "budget",
+     "scores": {
+      "coding": 21.9,
+      "reasoning": 45.1,
+      "math": 43.6,
+      "knowledge": 42.5,
+      "agentic": null,
+      "overall": 36.9
+     },
+     "z": {
+      "coding": -2.6403432853475786,
+      "reasoning": -0.32369195686076296,
+      "math": -0.42764035755863006,
+      "knowledge": -0.5024843369287434
+     },
+     "tiers": {
+      "coding": "budget",
+      "reasoning": "budget",
+      "math": "budget",
+      "knowledge": "budget",
+      "agentic": "unranked",
+      "overall": "budget"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": 72131.15,
@@ -6811,6 +13415,28 @@ window.WIZARD_DATA = {
      "outputPrice": 0.36,
      "costPerSolved": 0.55,
      "tier": "budget",
+     "scores": {
+      "coding": null,
+      "reasoning": 28.0,
+      "math": 50.7,
+      "knowledge": 42.5,
+      "agentic": 14.9,
+      "overall": 35.7
+     },
+     "z": {
+      "reasoning": -1.46554241367008,
+      "math": 0.04563065636610858,
+      "knowledge": -0.5024843369287434,
+      "agentic": -2.3429189113725726
+     },
+     "tiers": {
+      "coding": "budget",
+      "reasoning": "budget",
+      "math": "capable",
+      "knowledge": "budget",
+      "agentic": "budget",
+      "overall": "budget"
+     },
      "flash": false,
      "evidence": "B",
      "capacity": 72131.15,
@@ -6826,6 +13452,23 @@ window.WIZARD_DATA = {
      "outputPrice": null,
      "costPerSolved": null,
      "tier": "unranked",
+     "scores": {
+      "coding": null,
+      "reasoning": null,
+      "math": null,
+      "knowledge": null,
+      "agentic": null,
+      "overall": null
+     },
+     "z": {},
+     "tiers": {
+      "coding": "unranked",
+      "reasoning": "unranked",
+      "math": "unranked",
+      "knowledge": "unranked",
+      "agentic": "unranked",
+      "overall": "unranked"
+     },
      "flash": false,
      "evidence": "D",
      "capacity": 36065.57,
@@ -6841,6 +13484,23 @@ window.WIZARD_DATA = {
      "outputPrice": null,
      "costPerSolved": null,
      "tier": "unranked",
+     "scores": {
+      "coding": null,
+      "reasoning": null,
+      "math": null,
+      "knowledge": null,
+      "agentic": null,
+      "overall": null
+     },
+     "z": {},
+     "tiers": {
+      "coding": "unranked",
+      "reasoning": "unranked",
+      "math": "unranked",
+      "knowledge": "unranked",
+      "agentic": "unranked",
+      "overall": "unranked"
+     },
      "flash": false,
      "evidence": "D",
      "capacity": 144262.3,
@@ -6856,6 +13516,27 @@ window.WIZARD_DATA = {
      "outputPrice": 0.13,
      "costPerSolved": null,
      "tier": "unranked",
+     "scores": {
+      "coding": null,
+      "reasoning": 27.3,
+      "math": 33.3,
+      "knowledge": 21.2,
+      "agentic": null,
+      "overall": 30.3
+     },
+     "z": {
+      "reasoning": -1.5165050919234244,
+      "math": -1.1102427814885412,
+      "knowledge": -1.9184685677066677
+     },
+     "tiers": {
+      "coding": "unranked",
+      "reasoning": "budget",
+      "math": "budget",
+      "knowledge": "budget",
+      "agentic": "unranked",
+      "overall": "budget"
+     },
      "flash": false,
      "evidence": "D",
      "capacity": 144262.3,
@@ -6871,6 +13552,25 @@ window.WIZARD_DATA = {
      "outputPrice": null,
      "costPerSolved": null,
      "tier": "unranked",
+     "scores": {
+      "coding": null,
+      "reasoning": 31.3,
+      "math": null,
+      "knowledge": null,
+      "agentic": null,
+      "overall": 36.8
+     },
+     "z": {
+      "reasoning": -1.2491143786431569
+     },
+     "tiers": {
+      "coding": "unranked",
+      "reasoning": "budget",
+      "math": "unranked",
+      "knowledge": "unranked",
+      "agentic": "unranked",
+      "overall": "budget"
+     },
      "flash": false,
      "evidence": "D",
      "capacity": 72131.15,
@@ -6886,6 +13586,25 @@ window.WIZARD_DATA = {
      "outputPrice": 2.08,
      "costPerSolved": null,
      "tier": "unranked",
+     "scores": {
+      "coding": null,
+      "reasoning": 41.8,
+      "math": null,
+      "knowledge": null,
+      "agentic": null,
+      "overall": 44.2
+     },
+     "z": {
+      "reasoning": -0.5480666456859901
+     },
+     "tiers": {
+      "coding": "unranked",
+      "reasoning": "budget",
+      "math": "unranked",
+      "knowledge": "unranked",
+      "agentic": "unranked",
+      "overall": "budget"
+     },
      "flash": false,
      "evidence": "D",
      "capacity": 24043.72,
@@ -6901,6 +13620,27 @@ window.WIZARD_DATA = {
      "outputPrice": 0.125,
      "costPerSolved": null,
      "tier": "unranked",
+     "scores": {
+      "coding": null,
+      "reasoning": 33.0,
+      "math": 29.7,
+      "knowledge": 44.7,
+      "agentic": null,
+      "overall": 37.7
+     },
+     "z": {
+      "reasoning": -1.1360170456854568,
+      "math": -1.3529458655525097,
+      "knowledge": -0.3504323389928588
+     },
+     "tiers": {
+      "coding": "unranked",
+      "reasoning": "budget",
+      "math": "budget",
+      "knowledge": "budget",
+      "agentic": "unranked",
+      "overall": "budget"
+     },
      "flash": false,
      "evidence": "D",
      "capacity": 144262.3,
@@ -6908,6 +13648,7 @@ window.WIZARD_DATA = {
      "scored": false
     }
    ],
+   "freeModels": [],
    "planCapacity": 144262.3,
    "capacityBasis": "benchmark estimate",
    "lineupPartial": false,
@@ -6915,6 +13656,7 @@ window.WIZARD_DATA = {
    "capacityModel": "Brick v1 Beta",
    "requestsPerDollar": 409.83607954545454,
    "free": false,
+   "hasFreeModels": false,
    "strength": 65.7,
    "strengthModel": "GLM-5.3",
    "tier": "frontier",
@@ -6936,36 +13678,6 @@ window.WIZARD_DATA = {
    "hasLineup": true
   },
   {
-   "name": "routing.run Basic",
-   "retrieved": "2026-12-15",
-   "provider": "routing.run",
-   "cost": 0.0,
-   "estimate": true,
-   "quotaBasis": "variable_usage",
-   "notes": "Prepaid credits, pay-as-you-go from $5 minimum top-up; every model priced under list (30-80% below on the 2026-12-15 page); credits do not expire",
-   "source": "https://routing.run/pricing",
-   "concurrency": null,
-   "usageValue": null,
-   "models": [],
-   "planCapacity": null,
-   "capacityBasis": "none",
-   "lineupPartial": true,
-   "capacity": null,
-   "capacityModel": null,
-   "requestsPerDollar": null,
-   "free": true,
-   "strength": null,
-   "strengthModel": null,
-   "tier": "unranked",
-   "tierModel": null,
-   "hasFlash": false,
-   "flashModel": null,
-   "flashIndex": null,
-   "families": [],
-   "scoredModels": 0,
-   "hasLineup": false
-  },
-  {
    "name": "Standard Compute Economy",
    "retrieved": "2026-12-13",
    "provider": "Standard Compute",
@@ -6977,6 +13689,7 @@ window.WIZARD_DATA = {
    "concurrency": null,
    "usageValue": null,
    "models": [],
+   "freeModels": [],
    "planCapacity": null,
    "capacityBasis": "none",
    "lineupPartial": true,
@@ -6984,6 +13697,7 @@ window.WIZARD_DATA = {
    "capacityModel": null,
    "requestsPerDollar": null,
    "free": false,
+   "hasFreeModels": false,
    "strength": null,
    "strengthModel": null,
    "tier": "unranked",
@@ -7007,6 +13721,7 @@ window.WIZARD_DATA = {
    "concurrency": null,
    "usageValue": null,
    "models": [],
+   "freeModels": [],
    "planCapacity": null,
    "capacityBasis": "none",
    "lineupPartial": true,
@@ -7014,6 +13729,7 @@ window.WIZARD_DATA = {
    "capacityModel": null,
    "requestsPerDollar": null,
    "free": false,
+   "hasFreeModels": false,
    "strength": null,
    "strengthModel": null,
    "tier": "unranked",
@@ -7037,6 +13753,7 @@ window.WIZARD_DATA = {
    "concurrency": null,
    "usageValue": null,
    "models": [],
+   "freeModels": [],
    "planCapacity": null,
    "capacityBasis": "none",
    "lineupPartial": true,
@@ -7044,6 +13761,7 @@ window.WIZARD_DATA = {
    "capacityModel": null,
    "requestsPerDollar": null,
    "free": false,
+   "hasFreeModels": false,
    "strength": null,
    "strengthModel": null,
    "tier": "unranked",
@@ -7068,6 +13786,41 @@ window.WIZARD_DATA = {
    "usageValue": 2857.14,
    "models": [
     {
+     "name": "Step 5 Preview",
+     "family": "stepfun",
+     "index": 49.7,
+     "swe": null,
+     "terminal": 31.8,
+     "outputPrice": null,
+     "costPerSolved": null,
+     "tier": "budget",
+     "scores": {
+      "coding": 49.7,
+      "reasoning": null,
+      "math": 47.1,
+      "knowledge": null,
+      "agentic": null,
+      "overall": 44.7
+     },
+     "z": {
+      "coding": -0.6785633960233541,
+      "math": -0.19168307026908227
+     },
+     "tiers": {
+      "coding": "budget",
+      "reasoning": "unranked",
+      "math": "capable",
+      "knowledge": "unranked",
+      "agentic": "unranked",
+      "overall": "budget"
+     },
+     "flash": false,
+     "evidence": "A",
+     "capacity": 71073.21,
+     "sharedCapacity": true,
+     "scored": true
+    },
+    {
      "name": "Step 3.7 Flash",
      "family": "stepfun",
      "index": null,
@@ -7076,6 +13829,23 @@ window.WIZARD_DATA = {
      "outputPrice": 1.15,
      "costPerSolved": null,
      "tier": "unranked",
+     "scores": {
+      "coding": null,
+      "reasoning": null,
+      "math": null,
+      "knowledge": null,
+      "agentic": null,
+      "overall": null
+     },
+     "z": {},
+     "tiers": {
+      "coding": "unranked",
+      "reasoning": "unranked",
+      "math": "unranked",
+      "knowledge": "unranked",
+      "agentic": "unranked",
+      "overall": "unranked"
+     },
      "flash": false,
      "evidence": "B",
      "capacity": 71073.21,
@@ -7091,21 +13861,23 @@ window.WIZARD_DATA = {
      "outputPrice": 2.7,
      "costPerSolved": null,
      "tier": "unranked",
-     "flash": false,
-     "evidence": "D",
-     "capacity": 71073.21,
-     "sharedCapacity": true,
-     "scored": false
-    },
-    {
-     "name": "Step 5 Preview",
-     "family": "stepfun",
-     "index": null,
-     "swe": null,
-     "terminal": null,
-     "outputPrice": null,
-     "costPerSolved": null,
-     "tier": "unranked",
+     "scores": {
+      "coding": null,
+      "reasoning": null,
+      "math": null,
+      "knowledge": null,
+      "agentic": null,
+      "overall": null
+     },
+     "z": {},
+     "tiers": {
+      "coding": "unranked",
+      "reasoning": "unranked",
+      "math": "unranked",
+      "knowledge": "unranked",
+      "agentic": "unranked",
+      "overall": "unranked"
+     },
      "flash": false,
      "evidence": "D",
      "capacity": 71073.21,
@@ -7113,6 +13885,7 @@ window.WIZARD_DATA = {
      "scored": false
     }
    ],
+   "freeModels": [],
    "planCapacity": 71073.21,
    "capacityBasis": "benchmark estimate",
    "lineupPartial": false,
@@ -7120,17 +13893,18 @@ window.WIZARD_DATA = {
    "capacityModel": "Step 5",
    "requestsPerDollar": 1204.6306779661018,
    "free": false,
-   "strength": null,
-   "strengthModel": null,
-   "tier": "unranked",
-   "tierModel": null,
+   "hasFreeModels": false,
+   "strength": 49.7,
+   "strengthModel": "Step 5 Preview",
+   "tier": "budget",
+   "tierModel": "Step 5 Preview",
    "hasFlash": false,
    "flashModel": null,
    "flashIndex": null,
    "families": [
     "stepfun"
    ],
-   "scoredModels": 0,
+   "scoredModels": 1,
    "hasLineup": true
   },
   {
@@ -7146,6 +13920,41 @@ window.WIZARD_DATA = {
    "usageValue": 57.14,
    "models": [
     {
+     "name": "Step 5 Preview",
+     "family": "stepfun",
+     "index": 49.7,
+     "swe": null,
+     "terminal": 31.8,
+     "outputPrice": null,
+     "costPerSolved": null,
+     "tier": "budget",
+     "scores": {
+      "coding": 49.7,
+      "reasoning": null,
+      "math": 47.1,
+      "knowledge": null,
+      "agentic": null,
+      "overall": 44.7
+     },
+     "z": {
+      "coding": -0.6785633960233541,
+      "math": -0.19168307026908227
+     },
+     "tiers": {
+      "coding": "budget",
+      "reasoning": "unranked",
+      "math": "capable",
+      "knowledge": "unranked",
+      "agentic": "unranked",
+      "overall": "budget"
+     },
+     "flash": false,
+     "evidence": "A",
+     "capacity": 1421.46,
+     "sharedCapacity": true,
+     "scored": true
+    },
+    {
      "name": "Step 3.7 Flash",
      "family": "stepfun",
      "index": null,
@@ -7154,6 +13963,23 @@ window.WIZARD_DATA = {
      "outputPrice": 1.15,
      "costPerSolved": null,
      "tier": "unranked",
+     "scores": {
+      "coding": null,
+      "reasoning": null,
+      "math": null,
+      "knowledge": null,
+      "agentic": null,
+      "overall": null
+     },
+     "z": {},
+     "tiers": {
+      "coding": "unranked",
+      "reasoning": "unranked",
+      "math": "unranked",
+      "knowledge": "unranked",
+      "agentic": "unranked",
+      "overall": "unranked"
+     },
      "flash": false,
      "evidence": "B",
      "capacity": 1421.46,
@@ -7169,21 +13995,23 @@ window.WIZARD_DATA = {
      "outputPrice": 2.7,
      "costPerSolved": null,
      "tier": "unranked",
-     "flash": false,
-     "evidence": "D",
-     "capacity": 1421.46,
-     "sharedCapacity": true,
-     "scored": false
-    },
-    {
-     "name": "Step 5 Preview",
-     "family": "stepfun",
-     "index": null,
-     "swe": null,
-     "terminal": null,
-     "outputPrice": null,
-     "costPerSolved": null,
-     "tier": "unranked",
+     "scores": {
+      "coding": null,
+      "reasoning": null,
+      "math": null,
+      "knowledge": null,
+      "agentic": null,
+      "overall": null
+     },
+     "z": {},
+     "tiers": {
+      "coding": "unranked",
+      "reasoning": "unranked",
+      "math": "unranked",
+      "knowledge": "unranked",
+      "agentic": "unranked",
+      "overall": "unranked"
+     },
      "flash": false,
      "evidence": "D",
      "capacity": 1421.46,
@@ -7191,6 +14019,7 @@ window.WIZARD_DATA = {
      "scored": false
     }
    ],
+   "freeModels": [],
    "planCapacity": 1421.46,
    "capacityBasis": "benchmark estimate",
    "lineupPartial": false,
@@ -7198,17 +14027,18 @@ window.WIZARD_DATA = {
    "capacityModel": "Step 5",
    "requestsPerDollar": 203.35622317596565,
    "free": false,
-   "strength": null,
-   "strengthModel": null,
-   "tier": "unranked",
-   "tierModel": null,
+   "hasFreeModels": false,
+   "strength": 49.7,
+   "strengthModel": "Step 5 Preview",
+   "tier": "budget",
+   "tierModel": "Step 5 Preview",
    "hasFlash": false,
    "flashModel": null,
    "flashIndex": null,
    "families": [
     "stepfun"
    ],
-   "scoredModels": 0,
+   "scoredModels": 1,
    "hasLineup": true
   },
   {
@@ -7224,6 +14054,41 @@ window.WIZARD_DATA = {
    "usageValue": 228.57,
    "models": [
     {
+     "name": "Step 5 Preview",
+     "family": "stepfun",
+     "index": 49.7,
+     "swe": null,
+     "terminal": 31.8,
+     "outputPrice": null,
+     "costPerSolved": null,
+     "tier": "budget",
+     "scores": {
+      "coding": 49.7,
+      "reasoning": null,
+      "math": 47.1,
+      "knowledge": null,
+      "agentic": null,
+      "overall": 44.7
+     },
+     "z": {
+      "coding": -0.6785633960233541,
+      "math": -0.19168307026908227
+     },
+     "tiers": {
+      "coding": "budget",
+      "reasoning": "unranked",
+      "math": "capable",
+      "knowledge": "unranked",
+      "agentic": "unranked",
+      "overall": "budget"
+     },
+     "flash": false,
+     "evidence": "A",
+     "capacity": 5685.86,
+     "sharedCapacity": true,
+     "scored": true
+    },
+    {
      "name": "Step 3.7 Flash",
      "family": "stepfun",
      "index": null,
@@ -7232,6 +14097,23 @@ window.WIZARD_DATA = {
      "outputPrice": 1.15,
      "costPerSolved": null,
      "tier": "unranked",
+     "scores": {
+      "coding": null,
+      "reasoning": null,
+      "math": null,
+      "knowledge": null,
+      "agentic": null,
+      "overall": null
+     },
+     "z": {},
+     "tiers": {
+      "coding": "unranked",
+      "reasoning": "unranked",
+      "math": "unranked",
+      "knowledge": "unranked",
+      "agentic": "unranked",
+      "overall": "unranked"
+     },
      "flash": false,
      "evidence": "B",
      "capacity": 5685.86,
@@ -7247,21 +14129,23 @@ window.WIZARD_DATA = {
      "outputPrice": 2.7,
      "costPerSolved": null,
      "tier": "unranked",
-     "flash": false,
-     "evidence": "D",
-     "capacity": 5685.86,
-     "sharedCapacity": true,
-     "scored": false
-    },
-    {
-     "name": "Step 5 Preview",
-     "family": "stepfun",
-     "index": null,
-     "swe": null,
-     "terminal": null,
-     "outputPrice": null,
-     "costPerSolved": null,
-     "tier": "unranked",
+     "scores": {
+      "coding": null,
+      "reasoning": null,
+      "math": null,
+      "knowledge": null,
+      "agentic": null,
+      "overall": null
+     },
+     "z": {},
+     "tiers": {
+      "coding": "unranked",
+      "reasoning": "unranked",
+      "math": "unranked",
+      "knowledge": "unranked",
+      "agentic": "unranked",
+      "overall": "unranked"
+     },
      "flash": false,
      "evidence": "D",
      "capacity": 5685.86,
@@ -7269,6 +14153,7 @@ window.WIZARD_DATA = {
      "scored": false
     }
    ],
+   "freeModels": [],
    "planCapacity": 5685.86,
    "capacityBasis": "benchmark estimate",
    "lineupPartial": false,
@@ -7276,17 +14161,18 @@ window.WIZARD_DATA = {
    "capacityModel": "Step 5",
    "requestsPerDollar": 569.1551551551551,
    "free": false,
-   "strength": null,
-   "strengthModel": null,
-   "tier": "unranked",
-   "tierModel": null,
+   "hasFreeModels": false,
+   "strength": 49.7,
+   "strengthModel": "Step 5 Preview",
+   "tier": "budget",
+   "tierModel": "Step 5 Preview",
    "hasFlash": false,
    "flashModel": null,
    "flashIndex": null,
    "families": [
     "stepfun"
    ],
-   "scoredModels": 0,
+   "scoredModels": 1,
    "hasLineup": true
   },
   {
@@ -7302,6 +14188,41 @@ window.WIZARD_DATA = {
    "usageValue": 1142.86,
    "models": [
     {
+     "name": "Step 5 Preview",
+     "family": "stepfun",
+     "index": 49.7,
+     "swe": null,
+     "terminal": 31.8,
+     "outputPrice": null,
+     "costPerSolved": null,
+     "tier": "budget",
+     "scores": {
+      "coding": 49.7,
+      "reasoning": null,
+      "math": 47.1,
+      "knowledge": null,
+      "agentic": null,
+      "overall": 44.7
+     },
+     "z": {
+      "coding": -0.6785633960233541,
+      "math": -0.19168307026908227
+     },
+     "tiers": {
+      "coding": "budget",
+      "reasoning": "unranked",
+      "math": "capable",
+      "knowledge": "unranked",
+      "agentic": "unranked",
+      "overall": "budget"
+     },
+     "flash": false,
+     "evidence": "A",
+     "capacity": 28429.28,
+     "sharedCapacity": true,
+     "scored": true
+    },
+    {
      "name": "Step 3.7 Flash",
      "family": "stepfun",
      "index": null,
@@ -7310,6 +14231,23 @@ window.WIZARD_DATA = {
      "outputPrice": 1.15,
      "costPerSolved": null,
      "tier": "unranked",
+     "scores": {
+      "coding": null,
+      "reasoning": null,
+      "math": null,
+      "knowledge": null,
+      "agentic": null,
+      "overall": null
+     },
+     "z": {},
+     "tiers": {
+      "coding": "unranked",
+      "reasoning": "unranked",
+      "math": "unranked",
+      "knowledge": "unranked",
+      "agentic": "unranked",
+      "overall": "unranked"
+     },
      "flash": false,
      "evidence": "B",
      "capacity": 28429.28,
@@ -7325,21 +14263,23 @@ window.WIZARD_DATA = {
      "outputPrice": 2.7,
      "costPerSolved": null,
      "tier": "unranked",
-     "flash": false,
-     "evidence": "D",
-     "capacity": 28429.28,
-     "sharedCapacity": true,
-     "scored": false
-    },
-    {
-     "name": "Step 5 Preview",
-     "family": "stepfun",
-     "index": null,
-     "swe": null,
-     "terminal": null,
-     "outputPrice": null,
-     "costPerSolved": null,
-     "tier": "unranked",
+     "scores": {
+      "coding": null,
+      "reasoning": null,
+      "math": null,
+      "knowledge": null,
+      "agentic": null,
+      "overall": null
+     },
+     "z": {},
+     "tiers": {
+      "coding": "unranked",
+      "reasoning": "unranked",
+      "math": "unranked",
+      "knowledge": "unranked",
+      "agentic": "unranked",
+      "overall": "unranked"
+     },
      "flash": false,
      "evidence": "D",
      "capacity": 28429.28,
@@ -7347,6 +14287,7 @@ window.WIZARD_DATA = {
      "scored": false
     }
    ],
+   "freeModels": [],
    "planCapacity": 28429.28,
    "capacityBasis": "benchmark estimate",
    "lineupPartial": false,
@@ -7354,17 +14295,18 @@ window.WIZARD_DATA = {
    "capacityModel": "Step 5",
    "requestsPerDollar": 980.3199999999999,
    "free": false,
-   "strength": null,
-   "strengthModel": null,
-   "tier": "unranked",
-   "tierModel": null,
+   "hasFreeModels": false,
+   "strength": 49.7,
+   "strengthModel": "Step 5 Preview",
+   "tier": "budget",
+   "tierModel": "Step 5 Preview",
    "hasFlash": false,
    "flashModel": null,
    "flashIndex": null,
    "families": [
     "stepfun"
    ],
-   "scoredModels": 0,
+   "scoredModels": 1,
    "hasLineup": true
   },
   {
@@ -7384,10 +14326,33 @@ window.WIZARD_DATA = {
      "family": "glm",
      "index": 65.7,
      "swe": 95.4,
-     "terminal": null,
+     "terminal": 41.2,
      "outputPrice": 1.4,
      "costPerSolved": 0.36,
      "tier": "frontier",
+     "scores": {
+      "coding": 65.7,
+      "reasoning": 50.6,
+      "math": 47.0,
+      "knowledge": 48.8,
+      "agentic": 50.1,
+      "overall": 50.6
+     },
+     "z": {
+      "coding": 0.45051855466684665,
+      "reasoning": 0.037861899743713914,
+      "math": -0.1988885588825331,
+      "knowledge": -0.08256693414310605,
+      "agentic": 0.005527267964504337
+     },
+     "tiers": {
+      "coding": "frontier",
+      "reasoning": "capable",
+      "math": "capable",
+      "knowledge": "capable",
+      "agentic": "capable",
+      "overall": "capable"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": 12193.47,
@@ -7397,12 +14362,35 @@ window.WIZARD_DATA = {
     {
      "name": "Qwen3.8-27B",
      "family": "qwen",
-     "index": 72.2,
+     "index": 73.9,
      "swe": 86.0,
      "terminal": null,
      "outputPrice": 1.96,
      "costPerSolved": 1.26,
      "tier": "strong",
+     "scores": {
+      "coding": 73.9,
+      "reasoning": 42.5,
+      "math": 43.7,
+      "knowledge": 37.4,
+      "agentic": 41.0,
+      "overall": 46.3
+     },
+     "z": {
+      "coding": 1.0291730543955748,
+      "reasoning": -0.5003492603853991,
+      "math": -0.4220028688554114,
+      "knowledge": -0.8379766580192688,
+      "agentic": -0.6017492502906133
+     },
+     "tiers": {
+      "coding": "strong",
+      "reasoning": "budget",
+      "math": "budget",
+      "knowledge": "budget",
+      "agentic": "budget",
+      "overall": "capable"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": 19236.11,
@@ -7410,29 +14398,37 @@ window.WIZARD_DATA = {
      "scored": true
     },
     {
-     "name": "DeepSeek V4.1 Flash-1017",
-     "family": "deepseek",
-     "index": 63.0,
-     "swe": null,
-     "terminal": 31.8,
-     "outputPrice": 0.25,
-     "costPerSolved": null,
-     "tier": "strong",
-     "flash": true,
-     "evidence": "A",
-     "capacity": 132919.81,
-     "sharedCapacity": false,
-     "scored": true
-    },
-    {
      "name": "Kimi K3",
      "family": "kimi",
-     "index": 58.2,
+     "index": 59.1,
      "swe": 93.3,
      "terminal": 17.2,
      "outputPrice": 15.9,
      "costPerSolved": 0.81,
      "tier": "strong",
+     "scores": {
+      "coding": 59.1,
+      "reasoning": 49.0,
+      "math": 53.5,
+      "knowledge": 52.9,
+      "agentic": 42.4,
+      "overall": 49.6
+     },
+     "z": {
+      "coding": -0.015227749992861294,
+      "reasoning": -0.06599298131927021,
+      "math": 0.23320776419588246,
+      "knowledge": 0.195173974999827,
+      "agentic": -0.5098427776315532
+     },
+     "tiers": {
+      "coding": "strong",
+      "reasoning": "capable",
+      "math": "strong",
+      "knowledge": "capable",
+      "agentic": "budget",
+      "overall": "capable"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": 3538.15,
@@ -7442,15 +14438,76 @@ window.WIZARD_DATA = {
     {
      "name": "GLM-5.3-Flash",
      "family": "glm",
-     "index": 54.0,
+     "index": 52.9,
      "swe": 92.0,
      "terminal": 37.4,
      "outputPrice": 0.24,
      "costPerSolved": 0.02,
      "tier": "strong",
+     "scores": {
+      "coding": 52.9,
+      "reasoning": 41.0,
+      "math": 40.8,
+      "knowledge": 52.7,
+      "agentic": 47.5,
+      "overall": 45.5
+     },
+     "z": {
+      "coding": -0.4527470058853143,
+      "reasoning": -0.5983382261376676,
+      "math": -0.6144180229900583,
+      "knowledge": 0.1817496537827371,
+      "agentic": -0.16543241558876964
+     },
+     "tiers": {
+      "coding": "strong",
+      "reasoning": "budget",
+      "math": "budget",
+      "knowledge": "capable",
+      "agentic": "capable",
+      "overall": "budget"
+     },
      "flash": true,
      "evidence": "A",
      "capacity": 50013.89,
+     "sharedCapacity": false,
+     "scored": true
+    },
+    {
+     "name": "DeepSeek V4.1 Flash-1017",
+     "family": "deepseek",
+     "index": 59.5,
+     "swe": null,
+     "terminal": 31.8,
+     "outputPrice": 0.25,
+     "costPerSolved": null,
+     "tier": "capable",
+     "scores": {
+      "coding": 59.5,
+      "reasoning": 54.1,
+      "math": 50.5,
+      "knowledge": 50.2,
+      "agentic": 50.5,
+      "overall": 51.0
+     },
+     "z": {
+      "coding": 0.012999298774393627,
+      "reasoning": 0.2726455561704283,
+      "math": 0.03517548021544428,
+      "knowledge": 0.014496905150593091,
+      "agentic": 0.030138179627125703
+     },
+     "tiers": {
+      "coding": "capable",
+      "reasoning": "strong",
+      "math": "capable",
+      "knowledge": "capable",
+      "agentic": "capable",
+      "overall": "capable"
+     },
+     "flash": false,
+     "evidence": "A",
+     "capacity": 132919.81,
      "sharedCapacity": false,
      "scored": true
     },
@@ -7463,6 +14520,29 @@ window.WIZARD_DATA = {
      "outputPrice": 0.48,
      "costPerSolved": null,
      "tier": "capable",
+     "scores": {
+      "coding": 50.3,
+      "reasoning": 52.4,
+      "math": 48.0,
+      "knowledge": 49.0,
+      "agentic": 38.5,
+      "overall": 46.1
+     },
+     "z": {
+      "coding": -0.636222822872472,
+      "reasoning": 0.15910591716426395,
+      "math": -0.13067471284860652,
+      "knowledge": -0.06971926205304606,
+      "agentic": -0.7637913080252278
+     },
+     "tiers": {
+      "coding": "capable",
+      "reasoning": "capable",
+      "math": "capable",
+      "knowledge": "capable",
+      "agentic": "budget",
+      "overall": "capable"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": 132919.81,
@@ -7478,6 +14558,25 @@ window.WIZARD_DATA = {
      "outputPrice": 0.4,
      "costPerSolved": null,
      "tier": "budget",
+     "scores": {
+      "coding": 45.0,
+      "reasoning": null,
+      "math": null,
+      "knowledge": null,
+      "agentic": null,
+      "overall": 39.3
+     },
+     "z": {
+      "coding": -1.010231219038601
+     },
+     "tiers": {
+      "coding": "budget",
+      "reasoning": "unranked",
+      "math": "unranked",
+      "knowledge": "unranked",
+      "agentic": "unranked",
+      "overall": "budget"
+     },
      "flash": false,
      "evidence": "C",
      "capacity": 47593.87,
@@ -7493,6 +14592,26 @@ window.WIZARD_DATA = {
      "outputPrice": 0.39999999999999997,
      "costPerSolved": null,
      "tier": "budget",
+     "scores": {
+      "coding": null,
+      "reasoning": null,
+      "math": 21.6,
+      "knowledge": 20.6,
+      "agentic": null,
+      "overall": 26.4
+     },
+     "z": {
+      "math": -1.8929602275948394,
+      "knowledge": -1.9612331921261352
+     },
+     "tiers": {
+      "coding": "budget",
+      "reasoning": "unranked",
+      "math": "budget",
+      "knowledge": "budget",
+      "agentic": "unranked",
+      "overall": "budget"
+     },
      "flash": false,
      "evidence": "B",
      "capacity": 359856.06,
@@ -7508,6 +14627,28 @@ window.WIZARD_DATA = {
      "outputPrice": 0.36,
      "costPerSolved": 0.55,
      "tier": "budget",
+     "scores": {
+      "coding": null,
+      "reasoning": 28.0,
+      "math": 50.7,
+      "knowledge": 42.5,
+      "agentic": 14.9,
+      "overall": 35.7
+     },
+     "z": {
+      "reasoning": -1.46554241367008,
+      "math": 0.04563065636610858,
+      "knowledge": -0.5024843369287434,
+      "agentic": -2.3429189113725726
+     },
+     "tiers": {
+      "coding": "budget",
+      "reasoning": "budget",
+      "math": "capable",
+      "knowledge": "budget",
+      "agentic": "budget",
+      "overall": "budget"
+     },
      "flash": false,
      "evidence": "B",
      "capacity": 359856.06,
@@ -7515,6 +14656,7 @@ window.WIZARD_DATA = {
      "scored": true
     }
    ],
+   "freeModels": [],
    "planCapacity": 359856.06,
    "capacityBasis": "benchmark estimate",
    "lineupPartial": false,
@@ -7522,13 +14664,14 @@ window.WIZARD_DATA = {
    "capacityModel": "gpt-oss-120b",
    "requestsPerDollar": 3998.4006666666664,
    "free": false,
+   "hasFreeModels": false,
    "strength": 65.7,
    "strengthModel": "GLM-5.3",
    "tier": "frontier",
    "tierModel": "GLM-5.3",
    "hasFlash": true,
-   "flashModel": "DeepSeek V4.1 Flash-1017",
-   "flashIndex": 63.0,
+   "flashModel": "GLM-5.3-Flash",
+   "flashIndex": 52.9,
    "families": [
     "deepseek",
     "glm",
@@ -7557,10 +14700,33 @@ window.WIZARD_DATA = {
      "family": "glm",
      "index": 65.7,
      "swe": 95.4,
-     "terminal": null,
+     "terminal": 41.2,
      "outputPrice": 1.4,
      "costPerSolved": 0.36,
      "tier": "frontier",
+     "scores": {
+      "coding": 65.7,
+      "reasoning": 50.6,
+      "math": 47.0,
+      "knowledge": 48.8,
+      "agentic": 50.1,
+      "overall": 50.6
+     },
+     "z": {
+      "coding": 0.45051855466684665,
+      "reasoning": 0.037861899743713914,
+      "math": -0.1988885588825331,
+      "knowledge": -0.08256693414310605,
+      "agentic": 0.005527267964504337
+     },
+     "tiers": {
+      "coding": "frontier",
+      "reasoning": "capable",
+      "math": "capable",
+      "knowledge": "capable",
+      "agentic": "capable",
+      "overall": "capable"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": 1219.35,
@@ -7570,12 +14736,35 @@ window.WIZARD_DATA = {
     {
      "name": "Qwen3.8-27B",
      "family": "qwen",
-     "index": 72.2,
+     "index": 73.9,
      "swe": 86.0,
      "terminal": null,
      "outputPrice": 1.96,
      "costPerSolved": 1.26,
      "tier": "strong",
+     "scores": {
+      "coding": 73.9,
+      "reasoning": 42.5,
+      "math": 43.7,
+      "knowledge": 37.4,
+      "agentic": 41.0,
+      "overall": 46.3
+     },
+     "z": {
+      "coding": 1.0291730543955748,
+      "reasoning": -0.5003492603853991,
+      "math": -0.4220028688554114,
+      "knowledge": -0.8379766580192688,
+      "agentic": -0.6017492502906133
+     },
+     "tiers": {
+      "coding": "strong",
+      "reasoning": "budget",
+      "math": "budget",
+      "knowledge": "budget",
+      "agentic": "budget",
+      "overall": "capable"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": 1923.61,
@@ -7583,29 +14772,37 @@ window.WIZARD_DATA = {
      "scored": true
     },
     {
-     "name": "DeepSeek V4.1 Flash-1017",
-     "family": "deepseek",
-     "index": 63.0,
-     "swe": null,
-     "terminal": 31.8,
-     "outputPrice": 0.25,
-     "costPerSolved": null,
-     "tier": "strong",
-     "flash": true,
-     "evidence": "A",
-     "capacity": 13291.98,
-     "sharedCapacity": false,
-     "scored": true
-    },
-    {
      "name": "Kimi K3",
      "family": "kimi",
-     "index": 58.2,
+     "index": 59.1,
      "swe": 93.3,
      "terminal": 17.2,
      "outputPrice": 15.9,
      "costPerSolved": 0.81,
      "tier": "strong",
+     "scores": {
+      "coding": 59.1,
+      "reasoning": 49.0,
+      "math": 53.5,
+      "knowledge": 52.9,
+      "agentic": 42.4,
+      "overall": 49.6
+     },
+     "z": {
+      "coding": -0.015227749992861294,
+      "reasoning": -0.06599298131927021,
+      "math": 0.23320776419588246,
+      "knowledge": 0.195173974999827,
+      "agentic": -0.5098427776315532
+     },
+     "tiers": {
+      "coding": "strong",
+      "reasoning": "capable",
+      "math": "strong",
+      "knowledge": "capable",
+      "agentic": "budget",
+      "overall": "capable"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": 353.82,
@@ -7615,15 +14812,76 @@ window.WIZARD_DATA = {
     {
      "name": "GLM-5.3-Flash",
      "family": "glm",
-     "index": 54.0,
+     "index": 52.9,
      "swe": 92.0,
      "terminal": 37.4,
      "outputPrice": 0.24,
      "costPerSolved": 0.02,
      "tier": "strong",
+     "scores": {
+      "coding": 52.9,
+      "reasoning": 41.0,
+      "math": 40.8,
+      "knowledge": 52.7,
+      "agentic": 47.5,
+      "overall": 45.5
+     },
+     "z": {
+      "coding": -0.4527470058853143,
+      "reasoning": -0.5983382261376676,
+      "math": -0.6144180229900583,
+      "knowledge": 0.1817496537827371,
+      "agentic": -0.16543241558876964
+     },
+     "tiers": {
+      "coding": "strong",
+      "reasoning": "budget",
+      "math": "budget",
+      "knowledge": "capable",
+      "agentic": "capable",
+      "overall": "budget"
+     },
      "flash": true,
      "evidence": "A",
      "capacity": 5001.39,
+     "sharedCapacity": false,
+     "scored": true
+    },
+    {
+     "name": "DeepSeek V4.1 Flash-1017",
+     "family": "deepseek",
+     "index": 59.5,
+     "swe": null,
+     "terminal": 31.8,
+     "outputPrice": 0.25,
+     "costPerSolved": null,
+     "tier": "capable",
+     "scores": {
+      "coding": 59.5,
+      "reasoning": 54.1,
+      "math": 50.5,
+      "knowledge": 50.2,
+      "agentic": 50.5,
+      "overall": 51.0
+     },
+     "z": {
+      "coding": 0.012999298774393627,
+      "reasoning": 0.2726455561704283,
+      "math": 0.03517548021544428,
+      "knowledge": 0.014496905150593091,
+      "agentic": 0.030138179627125703
+     },
+     "tiers": {
+      "coding": "capable",
+      "reasoning": "strong",
+      "math": "capable",
+      "knowledge": "capable",
+      "agentic": "capable",
+      "overall": "capable"
+     },
+     "flash": false,
+     "evidence": "A",
+     "capacity": 13291.98,
      "sharedCapacity": false,
      "scored": true
     },
@@ -7636,6 +14894,29 @@ window.WIZARD_DATA = {
      "outputPrice": 0.48,
      "costPerSolved": null,
      "tier": "capable",
+     "scores": {
+      "coding": 50.3,
+      "reasoning": 52.4,
+      "math": 48.0,
+      "knowledge": 49.0,
+      "agentic": 38.5,
+      "overall": 46.1
+     },
+     "z": {
+      "coding": -0.636222822872472,
+      "reasoning": 0.15910591716426395,
+      "math": -0.13067471284860652,
+      "knowledge": -0.06971926205304606,
+      "agentic": -0.7637913080252278
+     },
+     "tiers": {
+      "coding": "capable",
+      "reasoning": "capable",
+      "math": "capable",
+      "knowledge": "capable",
+      "agentic": "budget",
+      "overall": "capable"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": 13291.98,
@@ -7651,6 +14932,25 @@ window.WIZARD_DATA = {
      "outputPrice": 0.4,
      "costPerSolved": null,
      "tier": "budget",
+     "scores": {
+      "coding": 45.0,
+      "reasoning": null,
+      "math": null,
+      "knowledge": null,
+      "agentic": null,
+      "overall": 39.3
+     },
+     "z": {
+      "coding": -1.010231219038601
+     },
+     "tiers": {
+      "coding": "budget",
+      "reasoning": "unranked",
+      "math": "unranked",
+      "knowledge": "unranked",
+      "agentic": "unranked",
+      "overall": "budget"
+     },
      "flash": false,
      "evidence": "C",
      "capacity": 4759.39,
@@ -7666,6 +14966,26 @@ window.WIZARD_DATA = {
      "outputPrice": 0.39999999999999997,
      "costPerSolved": null,
      "tier": "budget",
+     "scores": {
+      "coding": null,
+      "reasoning": null,
+      "math": 21.6,
+      "knowledge": 20.6,
+      "agentic": null,
+      "overall": 26.4
+     },
+     "z": {
+      "math": -1.8929602275948394,
+      "knowledge": -1.9612331921261352
+     },
+     "tiers": {
+      "coding": "budget",
+      "reasoning": "unranked",
+      "math": "budget",
+      "knowledge": "budget",
+      "agentic": "unranked",
+      "overall": "budget"
+     },
      "flash": false,
      "evidence": "B",
      "capacity": 35985.61,
@@ -7681,6 +15001,28 @@ window.WIZARD_DATA = {
      "outputPrice": 0.36,
      "costPerSolved": 0.55,
      "tier": "budget",
+     "scores": {
+      "coding": null,
+      "reasoning": 28.0,
+      "math": 50.7,
+      "knowledge": 42.5,
+      "agentic": 14.9,
+      "overall": 35.7
+     },
+     "z": {
+      "reasoning": -1.46554241367008,
+      "math": 0.04563065636610858,
+      "knowledge": -0.5024843369287434,
+      "agentic": -2.3429189113725726
+     },
+     "tiers": {
+      "coding": "budget",
+      "reasoning": "budget",
+      "math": "capable",
+      "knowledge": "budget",
+      "agentic": "budget",
+      "overall": "budget"
+     },
      "flash": false,
      "evidence": "B",
      "capacity": 35985.61,
@@ -7688,6 +15030,7 @@ window.WIZARD_DATA = {
      "scored": true
     }
    ],
+   "freeModels": [],
    "planCapacity": 35985.61,
    "capacityBasis": "benchmark estimate",
    "lineupPartial": false,
@@ -7695,13 +15038,14 @@ window.WIZARD_DATA = {
    "capacityModel": "gpt-oss-120b",
    "requestsPerDollar": 3998.4011111111113,
    "free": false,
+   "hasFreeModels": false,
    "strength": 65.7,
    "strengthModel": "GLM-5.3",
    "tier": "frontier",
    "tierModel": "GLM-5.3",
    "hasFlash": true,
-   "flashModel": "DeepSeek V4.1 Flash-1017",
-   "flashIndex": 63.0,
+   "flashModel": "GLM-5.3-Flash",
+   "flashIndex": 52.9,
    "families": [
     "deepseek",
     "glm",
@@ -7730,10 +15074,33 @@ window.WIZARD_DATA = {
      "family": "glm",
      "index": 65.7,
      "swe": 95.4,
-     "terminal": null,
+     "terminal": 41.2,
      "outputPrice": 1.4,
      "costPerSolved": 0.36,
      "tier": "frontier",
+     "scores": {
+      "coding": 65.7,
+      "reasoning": 50.6,
+      "math": 47.0,
+      "knowledge": 48.8,
+      "agentic": 50.1,
+      "overall": 50.6
+     },
+     "z": {
+      "coding": 0.45051855466684665,
+      "reasoning": 0.037861899743713914,
+      "math": -0.1988885588825331,
+      "knowledge": -0.08256693414310605,
+      "agentic": 0.005527267964504337
+     },
+     "tiers": {
+      "coding": "frontier",
+      "reasoning": "capable",
+      "math": "capable",
+      "knowledge": "capable",
+      "agentic": "capable",
+      "overall": "capable"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": 4064.49,
@@ -7743,12 +15110,35 @@ window.WIZARD_DATA = {
     {
      "name": "Qwen3.8-27B",
      "family": "qwen",
-     "index": 72.2,
+     "index": 73.9,
      "swe": 86.0,
      "terminal": null,
      "outputPrice": 1.96,
      "costPerSolved": 1.26,
      "tier": "strong",
+     "scores": {
+      "coding": 73.9,
+      "reasoning": 42.5,
+      "math": 43.7,
+      "knowledge": 37.4,
+      "agentic": 41.0,
+      "overall": 46.3
+     },
+     "z": {
+      "coding": 1.0291730543955748,
+      "reasoning": -0.5003492603853991,
+      "math": -0.4220028688554114,
+      "knowledge": -0.8379766580192688,
+      "agentic": -0.6017492502906133
+     },
+     "tiers": {
+      "coding": "strong",
+      "reasoning": "budget",
+      "math": "budget",
+      "knowledge": "budget",
+      "agentic": "budget",
+      "overall": "capable"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": 6412.04,
@@ -7756,29 +15146,37 @@ window.WIZARD_DATA = {
      "scored": true
     },
     {
-     "name": "DeepSeek V4.1 Flash-1017",
-     "family": "deepseek",
-     "index": 63.0,
-     "swe": null,
-     "terminal": 31.8,
-     "outputPrice": 0.25,
-     "costPerSolved": null,
-     "tier": "strong",
-     "flash": true,
-     "evidence": "A",
-     "capacity": 44306.6,
-     "sharedCapacity": false,
-     "scored": true
-    },
-    {
      "name": "Kimi K3",
      "family": "kimi",
-     "index": 58.2,
+     "index": 59.1,
      "swe": 93.3,
      "terminal": 17.2,
      "outputPrice": 15.9,
      "costPerSolved": 0.81,
      "tier": "strong",
+     "scores": {
+      "coding": 59.1,
+      "reasoning": 49.0,
+      "math": 53.5,
+      "knowledge": 52.9,
+      "agentic": 42.4,
+      "overall": 49.6
+     },
+     "z": {
+      "coding": -0.015227749992861294,
+      "reasoning": -0.06599298131927021,
+      "math": 0.23320776419588246,
+      "knowledge": 0.195173974999827,
+      "agentic": -0.5098427776315532
+     },
+     "tiers": {
+      "coding": "strong",
+      "reasoning": "capable",
+      "math": "strong",
+      "knowledge": "capable",
+      "agentic": "budget",
+      "overall": "capable"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": 1179.38,
@@ -7788,15 +15186,76 @@ window.WIZARD_DATA = {
     {
      "name": "GLM-5.3-Flash",
      "family": "glm",
-     "index": 54.0,
+     "index": 52.9,
      "swe": 92.0,
      "terminal": 37.4,
      "outputPrice": 0.24,
      "costPerSolved": 0.02,
      "tier": "strong",
+     "scores": {
+      "coding": 52.9,
+      "reasoning": 41.0,
+      "math": 40.8,
+      "knowledge": 52.7,
+      "agentic": 47.5,
+      "overall": 45.5
+     },
+     "z": {
+      "coding": -0.4527470058853143,
+      "reasoning": -0.5983382261376676,
+      "math": -0.6144180229900583,
+      "knowledge": 0.1817496537827371,
+      "agentic": -0.16543241558876964
+     },
+     "tiers": {
+      "coding": "strong",
+      "reasoning": "budget",
+      "math": "budget",
+      "knowledge": "capable",
+      "agentic": "capable",
+      "overall": "budget"
+     },
      "flash": true,
      "evidence": "A",
      "capacity": 16671.3,
+     "sharedCapacity": false,
+     "scored": true
+    },
+    {
+     "name": "DeepSeek V4.1 Flash-1017",
+     "family": "deepseek",
+     "index": 59.5,
+     "swe": null,
+     "terminal": 31.8,
+     "outputPrice": 0.25,
+     "costPerSolved": null,
+     "tier": "capable",
+     "scores": {
+      "coding": 59.5,
+      "reasoning": 54.1,
+      "math": 50.5,
+      "knowledge": 50.2,
+      "agentic": 50.5,
+      "overall": 51.0
+     },
+     "z": {
+      "coding": 0.012999298774393627,
+      "reasoning": 0.2726455561704283,
+      "math": 0.03517548021544428,
+      "knowledge": 0.014496905150593091,
+      "agentic": 0.030138179627125703
+     },
+     "tiers": {
+      "coding": "capable",
+      "reasoning": "strong",
+      "math": "capable",
+      "knowledge": "capable",
+      "agentic": "capable",
+      "overall": "capable"
+     },
+     "flash": false,
+     "evidence": "A",
+     "capacity": 44306.6,
      "sharedCapacity": false,
      "scored": true
     },
@@ -7809,6 +15268,29 @@ window.WIZARD_DATA = {
      "outputPrice": 0.48,
      "costPerSolved": null,
      "tier": "capable",
+     "scores": {
+      "coding": 50.3,
+      "reasoning": 52.4,
+      "math": 48.0,
+      "knowledge": 49.0,
+      "agentic": 38.5,
+      "overall": 46.1
+     },
+     "z": {
+      "coding": -0.636222822872472,
+      "reasoning": 0.15910591716426395,
+      "math": -0.13067471284860652,
+      "knowledge": -0.06971926205304606,
+      "agentic": -0.7637913080252278
+     },
+     "tiers": {
+      "coding": "capable",
+      "reasoning": "capable",
+      "math": "capable",
+      "knowledge": "capable",
+      "agentic": "budget",
+      "overall": "capable"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": 44306.6,
@@ -7824,6 +15306,25 @@ window.WIZARD_DATA = {
      "outputPrice": 0.4,
      "costPerSolved": null,
      "tier": "budget",
+     "scores": {
+      "coding": 45.0,
+      "reasoning": null,
+      "math": null,
+      "knowledge": null,
+      "agentic": null,
+      "overall": 39.3
+     },
+     "z": {
+      "coding": -1.010231219038601
+     },
+     "tiers": {
+      "coding": "budget",
+      "reasoning": "unranked",
+      "math": "unranked",
+      "knowledge": "unranked",
+      "agentic": "unranked",
+      "overall": "budget"
+     },
      "flash": false,
      "evidence": "C",
      "capacity": 15864.62,
@@ -7839,6 +15340,26 @@ window.WIZARD_DATA = {
      "outputPrice": 0.39999999999999997,
      "costPerSolved": null,
      "tier": "budget",
+     "scores": {
+      "coding": null,
+      "reasoning": null,
+      "math": 21.6,
+      "knowledge": 20.6,
+      "agentic": null,
+      "overall": 26.4
+     },
+     "z": {
+      "math": -1.8929602275948394,
+      "knowledge": -1.9612331921261352
+     },
+     "tiers": {
+      "coding": "budget",
+      "reasoning": "unranked",
+      "math": "budget",
+      "knowledge": "budget",
+      "agentic": "unranked",
+      "overall": "budget"
+     },
      "flash": false,
      "evidence": "B",
      "capacity": 119952.02,
@@ -7854,6 +15375,28 @@ window.WIZARD_DATA = {
      "outputPrice": 0.36,
      "costPerSolved": 0.55,
      "tier": "budget",
+     "scores": {
+      "coding": null,
+      "reasoning": 28.0,
+      "math": 50.7,
+      "knowledge": 42.5,
+      "agentic": 14.9,
+      "overall": 35.7
+     },
+     "z": {
+      "reasoning": -1.46554241367008,
+      "math": 0.04563065636610858,
+      "knowledge": -0.5024843369287434,
+      "agentic": -2.3429189113725726
+     },
+     "tiers": {
+      "coding": "budget",
+      "reasoning": "budget",
+      "math": "capable",
+      "knowledge": "budget",
+      "agentic": "budget",
+      "overall": "budget"
+     },
      "flash": false,
      "evidence": "B",
      "capacity": 119952.02,
@@ -7861,6 +15404,7 @@ window.WIZARD_DATA = {
      "scored": true
     }
    ],
+   "freeModels": [],
    "planCapacity": 119952.02,
    "capacityBasis": "benchmark estimate",
    "lineupPartial": false,
@@ -7868,13 +15412,14 @@ window.WIZARD_DATA = {
    "capacityModel": "gpt-oss-120b",
    "requestsPerDollar": 3998.400666666667,
    "free": false,
+   "hasFreeModels": false,
    "strength": 65.7,
    "strengthModel": "GLM-5.3",
    "tier": "frontier",
    "tierModel": "GLM-5.3",
    "hasFlash": true,
-   "flashModel": "DeepSeek V4.1 Flash-1017",
-   "flashIndex": 63.0,
+   "flashModel": "GLM-5.3-Flash",
+   "flashIndex": 52.9,
    "families": [
     "deepseek",
     "glm",
@@ -7903,10 +15448,33 @@ window.WIZARD_DATA = {
      "family": "glm",
      "index": 65.7,
      "swe": 95.4,
-     "terminal": null,
+     "terminal": 41.2,
      "outputPrice": 1.4,
      "costPerSolved": 0.36,
      "tier": "frontier",
+     "scores": {
+      "coding": 65.7,
+      "reasoning": 50.6,
+      "math": 47.0,
+      "knowledge": 48.8,
+      "agentic": 50.1,
+      "overall": 50.6
+     },
+     "z": {
+      "coding": 0.45051855466684665,
+      "reasoning": 0.037861899743713914,
+      "math": -0.1988885588825331,
+      "knowledge": -0.08256693414310605,
+      "agentic": 0.005527267964504337
+     },
+     "tiers": {
+      "coding": "frontier",
+      "reasoning": "capable",
+      "math": "capable",
+      "knowledge": "capable",
+      "agentic": "capable",
+      "overall": "capable"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": 4074.07,
@@ -7914,36 +15482,83 @@ window.WIZARD_DATA = {
      "scored": true
     },
     {
-     "name": "GLM-5.4",
+     "name": "GLM-5.3-Flash",
      "family": "glm",
-     "index": 64.3,
-     "swe": null,
-     "terminal": null,
-     "outputPrice": 4.4,
-     "costPerSolved": null,
+     "index": 52.9,
+     "swe": 92.0,
+     "terminal": 37.4,
+     "outputPrice": 0.24,
+     "costPerSolved": 0.02,
      "tier": "strong",
-     "flash": false,
+     "scores": {
+      "coding": 52.9,
+      "reasoning": 41.0,
+      "math": 40.8,
+      "knowledge": 52.7,
+      "agentic": 47.5,
+      "overall": 45.5
+     },
+     "z": {
+      "coding": -0.4527470058853143,
+      "reasoning": -0.5983382261376676,
+      "math": -0.6144180229900583,
+      "knowledge": 0.1817496537827371,
+      "agentic": -0.16543241558876964
+     },
+     "tiers": {
+      "coding": "strong",
+      "reasoning": "budget",
+      "math": "budget",
+      "knowledge": "capable",
+      "agentic": "capable",
+      "overall": "budget"
+     },
+     "flash": true,
      "evidence": "A",
      "capacity": 4074.07,
      "sharedCapacity": true,
      "scored": true
     },
     {
-     "name": "GLM-5.3-Flash",
+     "name": "GLM-5.4",
      "family": "glm",
-     "index": 54.0,
-     "swe": 92.0,
-     "terminal": 37.4,
-     "outputPrice": 0.24,
-     "costPerSolved": 0.02,
-     "tier": "strong",
-     "flash": true,
+     "index": 61.2,
+     "swe": null,
+     "terminal": 44.2,
+     "outputPrice": 4.4,
+     "costPerSolved": null,
+     "tier": "capable",
+     "scores": {
+      "coding": 61.2,
+      "reasoning": 49.7,
+      "math": 48.9,
+      "knowledge": 47.2,
+      "agentic": 53.7,
+      "overall": 50.3
+     },
+     "z": {
+      "coding": 0.13296425603522766,
+      "reasoning": -0.016954897860394093,
+      "math": -0.07545036815051072,
+      "knowledge": -0.1841183279520774,
+      "agentic": 0.24846997617178807
+     },
+     "tiers": {
+      "coding": "capable",
+      "reasoning": "capable",
+      "math": "capable",
+      "knowledge": "capable",
+      "agentic": "strong",
+      "overall": "capable"
+     },
+     "flash": false,
      "evidence": "A",
      "capacity": 4074.07,
      "sharedCapacity": true,
      "scored": true
     }
    ],
+   "freeModels": [],
    "planCapacity": 4074.07,
    "capacityBasis": "benchmark estimate",
    "lineupPartial": false,
@@ -7951,13 +15566,14 @@ window.WIZARD_DATA = {
    "capacityModel": "GLM-5.4",
    "requestsPerDollar": 226.33722222222224,
    "free": false,
+   "hasFreeModels": false,
    "strength": 65.7,
    "strengthModel": "GLM-5.3",
    "tier": "frontier",
    "tierModel": "GLM-5.3",
    "hasFlash": true,
    "flashModel": "GLM-5.3-Flash",
-   "flashIndex": 54.0,
+   "flashIndex": 52.9,
    "families": [
     "glm"
    ],
@@ -7981,10 +15597,33 @@ window.WIZARD_DATA = {
      "family": "glm",
      "index": 65.7,
      "swe": 95.4,
-     "terminal": null,
+     "terminal": 41.2,
      "outputPrice": 1.4,
      "costPerSolved": 0.36,
      "tier": "frontier",
+     "scores": {
+      "coding": 65.7,
+      "reasoning": 50.6,
+      "math": 47.0,
+      "knowledge": 48.8,
+      "agentic": 50.1,
+      "overall": 50.6
+     },
+     "z": {
+      "coding": 0.45051855466684665,
+      "reasoning": 0.037861899743713914,
+      "math": -0.1988885588825331,
+      "knowledge": -0.08256693414310605,
+      "agentic": 0.005527267964504337
+     },
+     "tiers": {
+      "coding": "frontier",
+      "reasoning": "capable",
+      "math": "capable",
+      "knowledge": "capable",
+      "agentic": "capable",
+      "overall": "capable"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": 57037.04,
@@ -7992,36 +15631,83 @@ window.WIZARD_DATA = {
      "scored": true
     },
     {
-     "name": "GLM-5.4",
+     "name": "GLM-5.3-Flash",
      "family": "glm",
-     "index": 64.3,
-     "swe": null,
-     "terminal": null,
-     "outputPrice": 4.4,
-     "costPerSolved": null,
+     "index": 52.9,
+     "swe": 92.0,
+     "terminal": 37.4,
+     "outputPrice": 0.24,
+     "costPerSolved": 0.02,
      "tier": "strong",
-     "flash": false,
+     "scores": {
+      "coding": 52.9,
+      "reasoning": 41.0,
+      "math": 40.8,
+      "knowledge": 52.7,
+      "agentic": 47.5,
+      "overall": 45.5
+     },
+     "z": {
+      "coding": -0.4527470058853143,
+      "reasoning": -0.5983382261376676,
+      "math": -0.6144180229900583,
+      "knowledge": 0.1817496537827371,
+      "agentic": -0.16543241558876964
+     },
+     "tiers": {
+      "coding": "strong",
+      "reasoning": "budget",
+      "math": "budget",
+      "knowledge": "capable",
+      "agentic": "capable",
+      "overall": "budget"
+     },
+     "flash": true,
      "evidence": "A",
      "capacity": 57037.04,
      "sharedCapacity": true,
      "scored": true
     },
     {
-     "name": "GLM-5.3-Flash",
+     "name": "GLM-5.4",
      "family": "glm",
-     "index": 54.0,
-     "swe": 92.0,
-     "terminal": 37.4,
-     "outputPrice": 0.24,
-     "costPerSolved": 0.02,
-     "tier": "strong",
-     "flash": true,
+     "index": 61.2,
+     "swe": null,
+     "terminal": 44.2,
+     "outputPrice": 4.4,
+     "costPerSolved": null,
+     "tier": "capable",
+     "scores": {
+      "coding": 61.2,
+      "reasoning": 49.7,
+      "math": 48.9,
+      "knowledge": 47.2,
+      "agentic": 53.7,
+      "overall": 50.3
+     },
+     "z": {
+      "coding": 0.13296425603522766,
+      "reasoning": -0.016954897860394093,
+      "math": -0.07545036815051072,
+      "knowledge": -0.1841183279520774,
+      "agentic": 0.24846997617178807
+     },
+     "tiers": {
+      "coding": "capable",
+      "reasoning": "capable",
+      "math": "capable",
+      "knowledge": "capable",
+      "agentic": "strong",
+      "overall": "capable"
+     },
+     "flash": false,
      "evidence": "A",
      "capacity": 57037.04,
      "sharedCapacity": true,
      "scored": true
     }
    ],
+   "freeModels": [],
    "planCapacity": 57037.04,
    "capacityBasis": "benchmark estimate",
    "lineupPartial": false,
@@ -8029,13 +15715,14 @@ window.WIZARD_DATA = {
    "capacityModel": "GLM-5.4",
    "requestsPerDollar": 356.4815,
    "free": false,
+   "hasFreeModels": false,
    "strength": 65.7,
    "strengthModel": "GLM-5.3",
    "tier": "frontier",
    "tierModel": "GLM-5.3",
    "hasFlash": true,
    "flashModel": "GLM-5.3-Flash",
-   "flashIndex": 54.0,
+   "flashIndex": 52.9,
    "families": [
     "glm"
    ],
@@ -8059,10 +15746,33 @@ window.WIZARD_DATA = {
      "family": "glm",
      "index": 65.7,
      "swe": 95.4,
-     "terminal": null,
+     "terminal": 41.2,
      "outputPrice": 1.4,
      "costPerSolved": 0.36,
      "tier": "frontier",
+     "scores": {
+      "coding": 65.7,
+      "reasoning": 50.6,
+      "math": 47.0,
+      "knowledge": 48.8,
+      "agentic": 50.1,
+      "overall": 50.6
+     },
+     "z": {
+      "coding": 0.45051855466684665,
+      "reasoning": 0.037861899743713914,
+      "math": -0.1988885588825331,
+      "knowledge": -0.08256693414310605,
+      "agentic": 0.005527267964504337
+     },
+     "tiers": {
+      "coding": "frontier",
+      "reasoning": "capable",
+      "math": "capable",
+      "knowledge": "capable",
+      "agentic": "capable",
+      "overall": "capable"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": 24444.44,
@@ -8070,36 +15780,83 @@ window.WIZARD_DATA = {
      "scored": true
     },
     {
-     "name": "GLM-5.4",
+     "name": "GLM-5.3-Flash",
      "family": "glm",
-     "index": 64.3,
-     "swe": null,
-     "terminal": null,
-     "outputPrice": 4.4,
-     "costPerSolved": null,
+     "index": 52.9,
+     "swe": 92.0,
+     "terminal": 37.4,
+     "outputPrice": 0.24,
+     "costPerSolved": 0.02,
      "tier": "strong",
-     "flash": false,
+     "scores": {
+      "coding": 52.9,
+      "reasoning": 41.0,
+      "math": 40.8,
+      "knowledge": 52.7,
+      "agentic": 47.5,
+      "overall": 45.5
+     },
+     "z": {
+      "coding": -0.4527470058853143,
+      "reasoning": -0.5983382261376676,
+      "math": -0.6144180229900583,
+      "knowledge": 0.1817496537827371,
+      "agentic": -0.16543241558876964
+     },
+     "tiers": {
+      "coding": "strong",
+      "reasoning": "budget",
+      "math": "budget",
+      "knowledge": "capable",
+      "agentic": "capable",
+      "overall": "budget"
+     },
+     "flash": true,
      "evidence": "A",
      "capacity": 24444.44,
      "sharedCapacity": true,
      "scored": true
     },
     {
-     "name": "GLM-5.3-Flash",
+     "name": "GLM-5.4",
      "family": "glm",
-     "index": 54.0,
-     "swe": 92.0,
-     "terminal": 37.4,
-     "outputPrice": 0.24,
-     "costPerSolved": 0.02,
-     "tier": "strong",
-     "flash": true,
+     "index": 61.2,
+     "swe": null,
+     "terminal": 44.2,
+     "outputPrice": 4.4,
+     "costPerSolved": null,
+     "tier": "capable",
+     "scores": {
+      "coding": 61.2,
+      "reasoning": 49.7,
+      "math": 48.9,
+      "knowledge": 47.2,
+      "agentic": 53.7,
+      "overall": 50.3
+     },
+     "z": {
+      "coding": 0.13296425603522766,
+      "reasoning": -0.016954897860394093,
+      "math": -0.07545036815051072,
+      "knowledge": -0.1841183279520774,
+      "agentic": 0.24846997617178807
+     },
+     "tiers": {
+      "coding": "capable",
+      "reasoning": "capable",
+      "math": "capable",
+      "knowledge": "capable",
+      "agentic": "strong",
+      "overall": "capable"
+     },
+     "flash": false,
      "evidence": "A",
      "capacity": 24444.44,
      "sharedCapacity": true,
      "scored": true
     }
    ],
+   "freeModels": [],
    "planCapacity": 24444.44,
    "capacityBasis": "benchmark estimate",
    "lineupPartial": false,
@@ -8107,13 +15864,14 @@ window.WIZARD_DATA = {
    "capacityModel": "GLM-5.4",
    "requestsPerDollar": 339.50611111111107,
    "free": false,
+   "hasFreeModels": false,
    "strength": 65.7,
    "strengthModel": "GLM-5.3",
    "tier": "frontier",
    "tierModel": "GLM-5.3",
    "hasFlash": true,
    "flashModel": "GLM-5.3-Flash",
-   "flashIndex": 54.0,
+   "flashIndex": 52.9,
    "families": [
     "glm"
    ],
