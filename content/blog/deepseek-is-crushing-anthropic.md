@@ -39,7 +39,6 @@ If you don't use a subscription (there are reasons why you wouldn't; ToS, rate l
 
 But for this model, unlike almost any other model in the world, the next cheapest DeepSeek provider isn't a subscription plan. It's an API endpoint.
 
-
 | Model              | Provider   | Cost per request (approx) | Price vs Sonnet |
 | ------------------ | ---------- | ------------------------- | --------------- |
 | Claude Sonnet 5.5  | Anthropic  | $0.033100                 |                 |
@@ -139,5 +138,6 @@ I think we also need to **give our government representatives a call** and remin
     >
   * > Providers of closed systems will be limited in how many harnesses they will build for their models. [..] open-weight systems allow anyone to develop (and potentially monetize) a harness to optimize the model for use in a specific task. More harnesses mean that AI can be useful to more people and for a greater variety of applications.
     >
-  * > Protectionist U.S. EV policies have [resulted](https://www.ft.com/content/072d7dc3-c290-47d5-b8f1-7ec5ba2c2629?syn-25a6b1a6=1) in higher prices and less choice for American EV buyers, less EV innovation in the U.S., and the rapid acceleration of market dominance by Chinese EVs in countries outside the U.S.
+  * Regarding the use of protectionist regulation against Chinese models:
+    * > Protectionist U.S. EV policies have [resulted](https://www.ft.com/content/072d7dc3-c290-47d5-b8f1-7ec5ba2c2629?syn-25a6b1a6=1) in higher prices and less choice for American EV buyers, less EV innovation in the U.S., and the rapid acceleration of market dominance by Chinese EVs in countries outside the U.S.
     >
