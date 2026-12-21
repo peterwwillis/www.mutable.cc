@@ -9,6 +9,10 @@
     {% if page.music %}&middot; listening to <i>{{ page.music }}</i>{% endif %}
   </p>
 
+  {% if page.has_summary %}
+  <p class="post-lede">{{ page.summary }}</p>
+  {% endif %}
+
   {% if page.youtube_id %}
   <figure class="video">
     <iframe src="https://www.youtube.com/embed/{{ page.youtube_id }}"

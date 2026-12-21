@@ -310,6 +310,13 @@ tbody tr:last-child td {
   opacity: 0.85;
 }
 
+.post-lede {
+  margin: 0 0 1.5rem;
+  color: var(--heading);
+  font-size: 1.05rem;
+  font-style: italic;
+}
+
 .post-list {
   margin: 0;
   padding: 0;

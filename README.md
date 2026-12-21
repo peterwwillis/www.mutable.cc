@@ -68,7 +68,7 @@ The body, in normal markdown.
 | --- | --- | --- |
 | `title` | yes | Page heading and post list title |
 | `date` | yes | `YYYY-MM-DD`. Sorts the blog list |
-| `summary` | no | One line under the title in lists. Defaults to the first paragraph |
+| `summary` | no | One line under the title in lists, and at the top of the post. Lists default to the first paragraph |
 | `tags` | no | List for the tag cloud on `/blog/`, for example `[devops, web]` |
 | `music` | no | Shows "listening to" under the title |
 | `youtube_id` | no | Embeds a video at the top of the post |

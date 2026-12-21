@@ -295,6 +295,7 @@ def make_page(path: Path, url: str, kind: str) -> dict:
         "summary": clean_summary(meta["summary"])
         if meta.get("summary")
         else first_paragraph(body_html),
+        "has_summary": bool(meta.get("summary")),
         "tags": clean_tags(meta.get("tags")),
         "music": meta.get("music"),
         "youtube_id": meta.get("youtube_id"),
@@ -340,6 +341,7 @@ def blank_page(url: str, title: str) -> dict:
         "words": 0,
         "reading": 1,
         "summary": "",
+        "has_summary": False,
         "tags": [],
         "music": None,
         "youtube_id": None,
