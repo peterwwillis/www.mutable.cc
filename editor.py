@@ -39,6 +39,7 @@ PORT = 8001
 MAX_BODY = 2 * 1024 * 1024
 SLUG = re.compile(r"^[a-z0-9][a-z0-9-]{0,79}$")
 TEXT_FIELDS = ("summary", "music", "youtube_id", "youtube_title")
+TAG_FIELD = "tags"
 BUILD_LOCK = threading.Lock()
 
 CONTENT_TYPES = {
@@ -94,6 +95,15 @@ def dump_value(value) -> str:
     return text
 
 
+def split_tags(value) -> list[str]:
+    """Accept "a, b" or a list, and return clean tag names."""
+    if isinstance(value, list):
+        raw = value
+    else:
+        raw = str(value or "").replace(",", " ").split()
+    return build.clean_tags(raw)
+
+
 def dump_document(fields: dict, body: str) -> str:
     lines = ["---", f"title: {dump_value(fields['title'])}"]
     lines.append(f"date: {dump_value(fields['date'])}")
@@ -101,6 +111,9 @@ def dump_document(fields: dict, body: str) -> str:
         value = dump_value(fields.get(key))
         if value:
             lines.append(f"{key}: {value}")
+    tags = split_tags(fields.get(TAG_FIELD))
+    if tags:
+        lines.append(f"{TAG_FIELD}: [{', '.join(tags)}]")
     if fields.get("draft"):
         lines.append("draft: true")
     lines.append("---")
@@ -118,6 +131,7 @@ def read_post(slug: str) -> dict:
         "title": meta.get("title") or "",
         "date": str(meta.get("date") or ""),
         "summary": meta.get("summary") or "",
+        TAG_FIELD: ", ".join(meta.get(TAG_FIELD) or []),
         "music": meta.get("music") or "",
         "youtube_id": meta.get("youtube_id") or "",
         "youtube_title": meta.get("youtube_title") or "",
@@ -155,6 +169,7 @@ def save_post(payload: dict) -> dict:
     build.parse_date(raw_date, f"content/blog/{slug}.md")
 
     fields = {"title": title, "date": raw_date, "draft": bool(payload.get("draft"))}
+    fields[TAG_FIELD] = split_tags(payload.get(TAG_FIELD))
     for key in TEXT_FIELDS:
         fields[key] = payload.get(key) or ""
 

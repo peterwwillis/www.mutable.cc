@@ -16,6 +16,7 @@ const el = {
   title: document.getElementById("f-title"),
   date: document.getElementById("f-date"),
   summary: document.getElementById("f-summary"),
+  tags: document.getElementById("f-tags"),
   music: document.getElementById("f-music"),
   youtubeId: document.getElementById("f-youtube-id"),
   youtubeTitle: document.getElementById("f-youtube-title"),
@@ -211,6 +212,7 @@ async function openPost(slug) {
     el.title.value = post.title;
     el.date.value = post.date;
     el.summary.value = post.summary;
+    el.tags.value = post.tags;
     el.music.value = post.music;
     el.youtubeId.value = post.youtube_id;
     el.youtubeTitle.value = post.youtube_title;
@@ -237,6 +239,7 @@ async function save() {
       title: el.title.value,
       date: el.date.value,
       summary: el.summary.value,
+      tags: el.tags.value,
       music: el.music.value,
       youtube_id: el.youtubeId.value,
       youtube_title: el.youtubeTitle.value,
@@ -303,7 +306,7 @@ document.addEventListener("DOMContentLoaded", async function () {
     });
   });
 
-  [el.title, el.date, el.summary, el.music, el.youtubeId, el.youtubeTitle, el.draft]
+  [el.title, el.date, el.summary, el.tags, el.music, el.youtubeId, el.youtubeTitle, el.draft]
     .forEach(function (field) {
       field.addEventListener("input", markDirty);
       field.addEventListener("change", markDirty);
