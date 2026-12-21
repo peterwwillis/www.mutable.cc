@@ -28,9 +28,11 @@ import build  # noqa: E402  (needs the path above)
 ROOT = build.ROOT
 EDITOR_DIR = ROOT / "editor"
 BLOG_DIR = build.CONTENT / "blog"
-# The editor builds its own copy of the site there. It includes drafts, and it
-# stays separate from the public _site/ build that make serve and deploy use.
+# The editor builds its own copy of the site there. It includes drafts, so the
+# preview pane can show a post before it is published. It also rebuilds the
+# public _site/ so `make serve` shows saved posts, but without drafts.
 OUTPUT = ROOT / "_site-editor"
+PUBLIC_OUTPUT = ROOT / "_site"
 
 HOST = "127.0.0.1"
 PORT = 8001
@@ -66,8 +68,7 @@ CONTENT_TYPES = {
 
 def rebuild() -> None:
     with BUILD_LOCK:
-        # Include drafts so the preview pane can show a post before it is
-        # published. The public build leaves drafts out.
+        build.build_site(PUBLIC_OUTPUT)
         build.build_site(OUTPUT, include_drafts=True)
 
 

@@ -36,8 +36,9 @@ real built page. Save (or `Ctrl+S`) writes `content/blog/<slug>.md` and rebuilds
 - The **Preview** button in the top bar shows or hides the preview pane, and
   remembers your choice.
 - The server listens on loopback only. No accounts, no network.
-- The preview is built into `_site-editor/`, with drafts included, so the
-  public `_site/` build and `make serve` never change it.
+- The preview is built into `_site-editor/`, with drafts included. Saving
+  also rebuilds the public `_site/`, without drafts, so `make serve` shows
+  published posts right away.
 - If the port is taken: `make edit EDIT_PORT=8002`.
 - The editor is [Vditor](https://github.com/Vanessa219/vditor) (MIT), vendored
   under `editor/vendor/` so it works offline. It is not part of the published
