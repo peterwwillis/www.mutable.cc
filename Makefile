@@ -11,7 +11,7 @@ help:
 	@echo "  build     Build the site into $(OUTPUT)"
 	@echo "  check     Build, then check tag balance and local links"
 	@echo "  serve     Build, then serve the site on http://127.0.0.1:8000"
-	@echo "  edit      Local browser editor for blog posts on http://127.0.0.1:$(EDIT_PORT)"
+	@echo "  edit      Restart the local browser editor for blog posts on http://127.0.0.1:$(EDIT_PORT)"
 	@echo "  cv-pull   Refresh content/cv/cv.html from the CV repository"
 	@echo "  push      Push the branch, but only when all changes are committed"
 	@echo "  deps      Create $(VENV) and install Python dependencies"
@@ -36,6 +36,15 @@ serve: build
 	$(PYTHON) -m http.server 8000 --bind 127.0.0.1 --directory $(OUTPUT)
 
 edit: deps
+	@pid=$$(ss -ltnp "sport = :$(EDIT_PORT)" 2>/dev/null | sed -n 's/.*pid=\([0-9]*\).*/\1/p' | head -n 1); \
+	if [ -n "$$pid" ]; then \
+		echo "Stopping editor on port $(EDIT_PORT) (pid $$pid)"; \
+		kill "$$pid"; \
+		n=0; \
+		while [ $$n -lt 20 ] && ss -ltn "sport = :$(EDIT_PORT)" | grep -q ':$(EDIT_PORT)'; do \
+			sleep 0.1; n=$$((n + 1)); \
+		done; \
+	fi
 	$(PYTHON) editor.py --port $(EDIT_PORT)
 
 cv-pull: deps

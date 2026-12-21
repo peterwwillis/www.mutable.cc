@@ -36,6 +36,8 @@ real built page. Save (or `Ctrl+S`) writes `content/blog/<slug>.md` and rebuilds
 - Three modes: **Instant** (Typora-like), **WYSIWYG**, and **Markdown**.
 - The **Preview** button in the top bar shows or hides the preview pane, and
   remembers your choice.
+- `make edit` stops an editor already listening on the port, then starts a
+  fresh one.
 - The server listens on loopback only. No accounts, no network.
 - The preview is built into `_site-editor/`, with drafts included. Saving
   also rebuilds the public `_site/`, without drafts, so `make serve` shows
