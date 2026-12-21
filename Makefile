@@ -41,4 +41,4 @@ cv-pull: deps
 	$(PYTHON) build.py --pull-cv
 
 clean:
-	rm -rf $(OUTPUT) $(VENV)
+	rm -rf $(OUTPUT) $(OUTPUT)-editor $(VENV)

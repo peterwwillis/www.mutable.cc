@@ -351,7 +351,7 @@ def blank_page(url: str, title: str) -> dict:
     }
 
 
-def load_site() -> tuple[list[dict], list[dict], list[dict]]:
+def load_site(include_drafts: bool = False) -> tuple[list[dict], list[dict], list[dict]]:
     pages: list[dict] = []
     posts: list[dict] = []
     projects: list[dict] = []
@@ -421,9 +421,9 @@ def load_site() -> tuple[list[dict], list[dict], list[dict]]:
         seen[item["url"]] = item["source"]
 
     return (
-        [page for page in pages if not page["draft"]],
-        [post for post in posts if not post["draft"]],
-        [project for project in projects if not project["draft"]],
+        [page for page in pages if include_drafts or not page["draft"]],
+        [post for post in posts if include_drafts or not post["draft"]],
+        [project for project in projects if include_drafts or not project["draft"]],
     )
 
 
@@ -507,8 +507,8 @@ def render(env: Environment, template: str, context: dict) -> str:
     return env.get_template(template).render(**context)
 
 
-def build_site(output: Path) -> None:
-    pages, posts, projects = load_site()
+def build_site(output: Path, include_drafts: bool = False) -> None:
+    pages, posts, projects = load_site(include_drafts=include_drafts)
     env = Environment(
         loader=FileSystemLoader(str(TEMPLATES)),
         autoescape=select_autoescape(["html", "xml"]),

@@ -34,6 +34,8 @@ real built page. Save (or `Ctrl+S`) writes `content/blog/<slug>.md` and rebuilds
 
 - Three modes: **Instant** (Typora-like), **WYSIWYG**, and **Markdown**.
 - The server listens on loopback only. No accounts, no network.
+- The preview is built into `_site-editor/`, with drafts included, so the
+  public `_site/` build and `make serve` never change it.
 - If the port is taken: `make edit EDIT_PORT=8002`.
 - The editor is [Vditor](https://github.com/Vanessa219/vditor) (MIT), vendored
   under `editor/vendor/` so it works offline. It is not part of the published
