@@ -312,8 +312,12 @@ tbody tr:last-child td {
 
 .post-lede {
   margin: 0 0 1.5rem;
+  padding: 0.6rem 0.85rem;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  background: var(--code-bg);
   color: var(--heading);
-  font-size: 1.05rem;
+  font-size: 1rem;
   font-style: italic;
 }
 
