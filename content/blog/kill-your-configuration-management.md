@@ -4,7 +4,7 @@ date: 2023-02-05
 summary: Why Configuration Management is an anti-pattern, and what to do instead
 youtube_id: 1zGaTE2AmsU
 youtube_title: Intelligent Drum & Bass - Selected Works (1994-2000)
-tags: [devops, operations]
+tags: [devops]
 ---
 
 Working in IT Operations for nearly two decades, I haven't seen many transformational practices. We mostly re-learn the same lessons people've been learning since IT became a thing.
@@ -233,7 +233,6 @@ That was a bit complicated. How about with Immutable Infrastructure?
   2. Snapshot the VM using [Packer](https://www.packer.io/).
   3. Update the autoscaling group to use the AMI of the snapshot you just made.
   4. Refresh the instances on the autoscaling group.
-
 - **If the server has a problem:** refresh the autoscaling instances. You'll have a brand new instance that works the same as the first one.
 - **Rollback is the same as deployment:**
 

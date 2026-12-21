@@ -2,6 +2,7 @@
 title: AI open model economics cause Anthropic to capture market
 date: 2026-12-20
 summary: DeepSeek's low open model prices may be hurting Anthropic's ability to compete, causing Anthropic to lobby for "frontier" control of the entire AI market
+tags: [ai]
 ---
 
 ## Tracking AI cost
@@ -37,6 +38,7 @@ But it gets worse. Much worse...
 If you don't use a subscription (there are reasons why you wouldn't; ToS, rate limits, etc), the way you'd use an AI model is paying the API listed price (kinda like MSRP). Normally API prices are >10x more expensive than subscriptions.
 
 But for this model, unlike almost any other model in the world, the next cheapest DeepSeek provider isn't a subscription plan. It's an API endpoint.
+
 
 | Model              | Provider   | Cost per request (approx) | Price vs Sonnet |
 | ------------------ | ---------- | ------------------------- | --------------- |
