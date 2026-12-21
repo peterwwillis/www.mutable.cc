@@ -24,6 +24,8 @@ const el = {
   save: document.getElementById("save"),
   preview: document.getElementById("preview"),
   reloadPreview: document.getElementById("reload-preview"),
+  togglePreview: document.getElementById("toggle-preview"),
+  grid: document.querySelector(".editor-grid"),
   vditor: document.getElementById("vditor"),
 };
 
@@ -82,6 +84,26 @@ function applyEditorTheme() {
   }
   // Vditor takes the editor chrome theme and the content theme separately.
   state.vditor.setTheme(isDark() ? "dark" : "classic", isDark() ? "dark" : "light");
+}
+
+/* ---------- preview visibility ------------------------------------------ */
+
+function setPreviewHidden(hidden) {
+  el.grid.classList.toggle("preview-hidden", hidden);
+  el.togglePreview.setAttribute("aria-pressed", hidden ? "false" : "true");
+  try {
+    window.localStorage.setItem("editor.previewHidden", hidden ? "1" : "0");
+  } catch (error) {
+    /* Private mode may block storage; the toggle still works this session. */
+  }
+}
+
+function readPreviewHidden() {
+  try {
+    return window.localStorage.getItem("editor.previewHidden") === "1";
+  } catch (error) {
+    return false;
+  }
 }
 
 /* ---------- editor ----------------------------------------------------- */
@@ -255,6 +277,10 @@ async function createPost() {
 /* ---------- start ------------------------------------------------------ */
 
 document.addEventListener("DOMContentLoaded", async function () {
+  setPreviewHidden(readPreviewHidden());
+  el.togglePreview.addEventListener("click", function () {
+    setPreviewHidden(!el.grid.classList.contains("preview-hidden"));
+  });
   document.querySelectorAll("[data-mode]").forEach(function (button) {
     button.addEventListener("click", function () { switchMode(button.dataset.mode); });
   });

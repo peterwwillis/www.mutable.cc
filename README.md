@@ -33,6 +33,8 @@ real built page. Save (or `Ctrl+S`) writes `content/blog/<slug>.md` and rebuilds
 `_site`. "New" creates a draft with today's date.
 
 - Three modes: **Instant** (Typora-like), **WYSIWYG**, and **Markdown**.
+- The **Preview** button in the top bar shows or hides the preview pane, and
+  remembers your choice.
 - The server listens on loopback only. No accounts, no network.
 - The preview is built into `_site-editor/`, with drafts included, so the
   public `_site/` build and `make serve` never change it.

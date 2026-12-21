@@ -63,6 +63,11 @@ button:hover {
   color: var(--link-hover);
 }
 
+button[aria-pressed="true"] {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
 button.active,
 button.primary {
   border-color: var(--accent);
@@ -82,6 +87,14 @@ button.primary {
   flex: 1;
   min-height: 0;
   padding: 0.75rem;
+}
+
+.editor-grid.preview-hidden {
+  grid-template-columns: 230px minmax(380px, 1fr);
+}
+
+.editor-grid.preview-hidden .preview {
+  display: none;
 }
 
 /* ---- post list -------------------------------------------------------- */
@@ -279,7 +292,15 @@ button.primary {
     grid-template-columns: 200px minmax(0, 1fr);
   }
 
+  .editor-grid.preview-hidden {
+    grid-template-columns: 200px minmax(0, 1fr);
+  }
+
   .preview {
+    display: none;
+  }
+
+  #toggle-preview {
     display: none;
   }
 }
@@ -288,6 +309,10 @@ button.primary {
   .editor-grid {
     grid-template-columns: 1fr;
     overflow-y: auto;
+  }
+
+  .editor-grid.preview-hidden {
+    grid-template-columns: 1fr;
   }
 
   .posts {
