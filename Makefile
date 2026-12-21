@@ -4,7 +4,7 @@ VENV ?= .venv
 PYTHON ?= $(VENV)/bin/python
 PIP ?= $(VENV)/bin/pip
 
-.PHONY: help deps build check serve edit cv-pull clean
+.PHONY: help deps build check serve edit cv-pull push clean
 
 help:
 	@echo "Targets:"
@@ -13,6 +13,7 @@ help:
 	@echo "  serve     Build, then serve the site on http://127.0.0.1:8000"
 	@echo "  edit      Local browser editor for blog posts on http://127.0.0.1:$(EDIT_PORT)"
 	@echo "  cv-pull   Refresh content/cv/cv.html from the CV repository"
+	@echo "  push      Push the branch, but only when all changes are committed"
 	@echo "  deps      Create $(VENV) and install Python dependencies"
 	@echo "  clean     Remove $(OUTPUT) and $(VENV)"
 
@@ -39,6 +40,15 @@ edit: deps
 
 cv-pull: deps
 	$(PYTHON) build.py --pull-cv
+
+push:
+	@dirty=$$(git status --porcelain); \
+	if [ -n "$$dirty" ]; then \
+		echo "error: commit or remove these files before pushing:" >&2; \
+		echo "$$dirty" >&2; \
+		exit 1; \
+	fi
+	git push
 
 clean:
 	rm -rf $(OUTPUT) $(OUTPUT)-editor $(VENV)

@@ -17,6 +17,7 @@ You need Python 3 and Make. Everything else is installed into `.venv/`:
 make build          # writes the site to _site/
 make check          # builds, then checks tags and local links
 make serve          # builds, then serves on http://127.0.0.1:8000
+make push           # pushes the branch, only if all files are committed
 make clean          # removes _site/ and .venv/
 ```
 
